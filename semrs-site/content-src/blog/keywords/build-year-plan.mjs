@@ -72,6 +72,7 @@ for (const a of Object.values(groups)) a.sort((x, y) => y.value - x.value);
 // Articles already written (any status other than Planned) keep their slot, so a rebuild never moves them.
 const prevPlan = (() => { try { return JSON.parse(fs.readFileSync(path.join(DIR, 'plan-12-month.json'), 'utf8')); } catch (e) { return []; } })();
 const prev = Object.fromEntries(prevPlan.map((p) => [p.kw, p.st]));
+const prevNote = Object.fromEntries(prevPlan.filter((p) => p.note).map((p) => [p.kw, p.note]));
 const pinned = new Map(prevPlan.filter((p) => p.st !== 'Planned' && topics.some((t) => t.kw === p.kw)).map((p) => [p.n - 1, p.kw]));
 const pinnedKw = new Set(pinned.values());
 for (const c of Object.keys(groups)) groups[c] = groups[c].filter((t) => !pinnedKw.has(t.kw));
@@ -92,7 +93,7 @@ for (let d = 0; d < ONE_A_DAY + TWO_A_DAY; d++) {
 	for (const time of d < ONE_A_DAY ? TIMES.one : TIMES.two) {
 		const t = order[n++];
 		const catId = t.cat === 'Business Finance' && /insurance/.test(t.kw) ? 299 : CAT_ID[t.cat];
-		plan.push({ n, date, time, month: date.slice(0, 7), cat: t.cat, catId, title: t.title, slug: slugify(t.kw), kw: t.kw, vol: t.vol, comp: t.comp, cpcPkr: t.cpcPkr, cpcUsd: t.cpcPkr === '' ? '' : Math.round(t.cpcPkr / 280 * 100) / 100, poolMatch: t.matched, supporting: t.supporting, st: prev[t.kw] || 'Planned' });
+		plan.push({ n, date, time, month: date.slice(0, 7), cat: t.cat, catId, title: t.title, slug: slugify(t.kw), kw: t.kw, vol: t.vol, comp: t.comp, cpcPkr: t.cpcPkr, cpcUsd: t.cpcPkr === '' ? '' : Math.round(t.cpcPkr / 280 * 100) / 100, poolMatch: t.matched, supporting: t.supporting, st: prev[t.kw] || 'Planned', ...(prevNote[t.kw] ? { note: prevNote[t.kw] } : {}) });
 	}
 }
 fs.writeFileSync(path.join(DIR, 'plan-12-month.json'), JSON.stringify(plan, null, 1) + '\n');

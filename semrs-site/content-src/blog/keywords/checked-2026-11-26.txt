@@ -1,0 +1,325 @@
+# Keyword Planner check of keywords-to-check.txt, 2026-11-26, from the SEMRS OS Keyword Research panel (os.semrs.com/dashboard).
+# Format: seed|monthly searches|competition index (0-100)|avg CPC (PKR)|12-month trend|top 3 close variants with 50+ searches (keyword~searches~competition index~CPC PKR)
+# Empty searches = Google returned no row for the exact keyword.
+ai image generator|2240000|39|539|-33%|free ai image generator~368000~38~502;free ai images generator~368000~38~502;ai image generator free~301000~37~348
+ai chatbot for website|2400|35|5089|+0%|ai chatbot website~5400~17~1336;chatbot ai website~1300~33~1003;website ai chatbot~320~47~2608
+ai email marketing|1300|24|14385|-12%|ai for email marketing~1300~24~14385;ai email marketing tools~260~24~8998;email marketing ai~210~45~5322
+ai social media tools|210|42|3311|-33%|social media ai tools~480~40~3408;ai tools for social media~390~21~666;ai tool for social media~390~21~666
+family law marketing|210|16|11836|-71%|family law digital marketing~170~5~;family law firm marketing~50~5~44291;family law attorney marketing~50~15~
+ai video generator|1500000|48|384|+50%|ai video generators~1500000~48~384;free ai video generator~673000~44~328;ai video generator free~673000~42~235
+google search console|3350000|2|2311|+82%|google google search console~3350000~2~2311;google search console webmaster tools~3350000~2~2311;webmaster tools google search console~3350000~2~2311
+local citations|1300|7|8817|+173%|local citations seo~720~4~11315;local citation building~480~3~8606;local citation site~480~10~6039
+criminal defense marketing|390|13|26932|-86%|criminal defense attorney marketing~390~13~26932;criminal defense lawyer marketing~390~13~26932;marketing for criminal defense attorneys~70~14~
+quality score|1900|3|550|-21%|score quality~1900~3~550;google ads quality score~1600~10~1683;google quality score~1600~10~1683
+ai customer service|9900|27|18331|+0%|ai and customer service~9900~27~18331;ai customer service agent~2400~32~29530;ai customer service software~1000~6~30748
+insurance agent website|320|24|5048|+50%|life insurance websites for agents~50~33~4876
+nap consistency|720|5|6910|+22%|nap consistency checker~140~15~2300
+schema markup|18100|3|2134|-33%|schema markup validation~22200~1~3308;schema markup language~18100~3~2134;schema markup checker~4400~1~2301
+wordpress security|1600|17|1433|+140%|wordpress and security~1600~17~1433;wordpress wp security~1600~17~1433;all in one security wordpress~480~8~2844
+immigration lawyer marketing|210|13|21133|-85%|marketing for immigration lawyers~210~13~21133;digital marketing for immigration lawyers~70~9~
+google business profile posts|880|11|1751|-66%|google business profile post~880~11~1751
+keyword match types|1000|1|591|-23%|keyword match type tool~4400~3~1396;google ads keyword match types~260~3~2322;negative keyword match types~210~1~
+ai lead scoring|260|21|2625|-33%|lead scoring ai~260~21~2625
+insurance seo|320|10||-35%|seo for insurance agencies~880~5~9058;insurance broker seo~880~5~9058;insurance seo agency~880~5~9058
+meta description|12100|5|821|+0%|yoast meta description~2900~0~;meta description example~2400~2~1490;meta description generator~1900~9~1588
+wordpress speed optimization|590|15|2338|-34%|speed optimization in wordpress~590~15~2338;wordpress site speed optimization~170~27~2071;wordpress page speed optimization~70~46~1019
+estate planning marketing|70|21|15683|+0%|marketing for estate planning~70~21~15683;marketing for estate planning attorneys~50~9~4302;estate planning lawyer marketing~50~9~4302
+google business profile suspended|1900|15|3149|-55%|suspended google business profile~210~11~4055
+performance max|8100|20|4737|-19%|google performance max~3600~22~4882;googles performance max~3600~22~4882;performance max campaigns~1600~13~6151
+ai personalization|1000|21|3218|-18%|personalization ai~480~26~2151;ai driven personalization~390~12~2568;ai powered personalization~390~17~2285
+financial advisor seo|590|19|19548|-46%|local seo for financial advisors~110~11~
+wordpress backup|2400|17|902|-17%|wordpress backup plugin~3600~13~589;backup on wordpress~2400~17~902;backup your wordpress~2400~17~902
+bing places|22200|26|7551|+83%|bing for places~22200~26~7551;bing places for business~14800~34~8365;bing places of business~14800~34~8365
+bankruptcy lawyer marketing|||||
+remarketing ads|480|12|5313|-33%|google ads remarketing~2900~21~13538;remarketing on facebook ads~2400~1~3074;remarketing with facebook ads~2400~1~3074
+ai prompts for marketing|170|23|3265|+21%|
+wordpress plugins|33100|17|594|-33%|wordpress seo plugins~14800~12~789;wordpress page builder plugin~6600~11~2193;wordpress security plugins~5400~17~481
+apple business connect|40500|19|973|+22%|apple connect business~260~29~1034;apple maps business connect~210~22~7656;business connect apple maps~70~24~6751
+law firm google ads|20|29|44559|+200%|google ads for law firms~390~27~26484
+ai content detection|74000|29|164|-33%|ai content detection tool~18100~7~347;ai content detection tools~18100~7~347
+bookkeeping marketing|140|37|7506|-22%|marketing for bookkeeping business~70~8~7464;bookkeeping for marketing agencies~70~6~
+website navigation|4400|2|598|+23%|website page navigation~4400~2~598;website with navigation bar~1900~2~540;website navigation bar design~720~5~369
+local business schema|1000|8|4120|-55%|local business schema generator~390~11~5104;local business schema markup~210~3~1824;schema org local business~140~6~
+homepage design|2400|17|1010|-34%|best homepage design~22200~29~825;ecommerce homepage design~9900~21~1325;ecommerce website homepage design~9900~21~1325
+facebook ads for small business|1000|31|3594|-68%|
+ai copyright|2400|1|1553|+0%|ai and copyright~1000~3~519;copyright ai~720~3~1784;copyright and ai~720~4~1215
+tax preparer marketing|10|42|7894|+0%|
+law firm social media|390|25|12207|-64%|social media marketing for law firms~390~16~8123;law firms on social media~390~25~12207;law firms and social media~390~25~12207
+image seo|6600|3|1113|-33%|images and seo~6600~3~1113;seo image optimization~880~6~1177;image optimisation for seo~880~6~1177
+respond to negative reviews|320|3||+23%|how to respond to a negative review~720~3~1003;how to respond to a negative google review~590~4~753;how do i respond to a negative review on google~590~4~753
+about us page|6600|6|927|-45%|about us page design~4400~7~642;about us web page design~4400~7~642;about us website page design~4400~7~642
+linkedin ads|49500|22|6599|-18%|linkedin ads library~27100~7~12421;linkedin ad library~27100~7~12421;linkedin ads management~12100~13~3984
+ai marketing strategy|720|14|2778|-33%|marketing strategy ai~140~12~4828
+mortgage broker seo|210|19|4223|-33%|seo for mortgage brokers~210~19~4223
+legal intake|480|24|13821|+125%|legal intake services~590~15~68275;legal aid intake~110~4~802;intake legal~50~28~8904
+content audit|1300|7|3657|-18%|content audit tools~390~11~2163;website content audit~390~13~3312;site content audit~390~13~3312
+contact page|6600|5|2017|-18%|contact us page~8100~8~1235;website contact us page~8100~8~1235;contact us website pages~8100~8~1235
+duplicate content|1300|2|679|-12%|duplicate content checker~3600~4~1322;duplicate content and seo~390~2~355;check website for duplicate content~320~7~2037
+tiktok ads|301000|39|872|+0%|tiktok ads manager~301000~38~589;ads tiktok~60500~34~517;ads manager tiktok~14800~34~369
+ai for small business|5400|20|5903|+83%|best ai for small business~1000~17~10589;ai solutions for small business~320~33~5668;ai for small business marketing~210~31~13861
+loan officer social media|10|37|3068|+0%|
+chiropractic marketing|590|14|15676|+49%|chiropractic practice marketing~320~16~3451;chiropractic marketing companies~140~28~28643;chiropractic internet marketing~140~4~
+ssl certificate|368000|5|1692|+508%|ssl digital certificate~368000~5~1692;free ssl certificate~22200~11~1345;let's encrypt ssl certificate~18100~15~2239
+xml sitemap|12100|5|1482|+0%|xml sitemap generator~14800~4~1105;create xml sitemap~14800~4~1105;make xml sitemap~14800~4~1105
+ppc landing page|260|13|3446|-19%|ppc landing page design~90~24~1012;ppc landing page examples~50~27~872
+ai search engines|27100|27|1325|-18%|best ai search engine~2900~34~1976;free ai search engine~1900~29~689;ai driven search engine~390~12~5637
+insurance facebook ads|210|1|3027|+86%|car insurance facebook ads~590~0~;facebook ads for life insurance~320~4~2663;life insurance facebook ads~320~4~2663
+customer lifetime value|22200|6|1534|-18%|ltv customer lifetime value~22200~6~1534;customer lifetime value formula~6600~5~1232;customer lifetime value calculation~6600~5~1232
+physical therapy marketing|210|15|8821|+50%|physical therapy marketing ideas~50~38~1148;physical therapy digital marketing~50~14~
+local seo for salons||||—|
+robots txt|49500|3|1011|+0%|* robots txt~49500~3~1011;robots txt robots txt~49500~3~1011;checking robots txt~9900~2~1396
+domain name|165000|48|2375|+0%|domain name services~3350000~3~153;dns domain name server~3350000~3~153;domain name search~110000~48~2110
+conversion tracking|1600|15|11005|+0%|google ads conversion tracking~2400~22~3820;google ads conversions tracking~2400~22~3820;offline conversion tracking~390~21~2073
+ai agents|301000|37|1722|+83%|intelligent agent in ai~301000~37~1722;ai intelligent agent~301000~37~1722;ai agents examples~6600~32~1289
+auto insurance marketing|40|24|1362|+0%|
+301 redirect|8100|10|678|+50%|301 permanent redirect~8100~10~678;301 redirect url~8100~10~678;301 redirect checker~3600~2~1329
+local seo for auto repair||||—|
+dermatology marketing|320|27|6782|-72%|
+move wordpress site|720|40|3356|-64%|move wordpress site to new host~880~58~4526;move wordpress site to another host~880~58~4526;move wordpress site to new domain~260~49~3862
+broken links|9900|1|2449|+22%|broken link checker~27100~5~2116;find broken links~27100~5~2116;test broken links~27100~5~2116
+google ads bidding strategies|1000|6|2521|-18%|bidding strategy google ads~210~7~1761;types of bidding strategies in google ads~140~2~;portfolio bidding strategy google ads~140~3~
+ai transcription|18100|54|1084|-18%|transcription ai~18100~45~589;otter ai transcription~8100~44~1411;otter ai video transcription~8100~42~2569
+buyer persona|49500|6|1418|-18%|buyer persona meaning~720~1~;hubspot buyer persona~590~24~2012;buyer persona marketing~590~7~1089
+commercial insurance marketing|20|20||+100%|
+local seo for cleaning companies||||—|
+website maintenance checklist|210|3||+0%|
+linkedin ads cost|1000|17|6699|+30%|linkedin job ad cost~1600~23~40475;cost for linkedin ads~1300~21~8023;linkedin ads cost per click~110~15~10962
+plastic surgery marketing|320|18|10650|-46%|plastic surgery marketing agency~260~27~11778;plastic surgery digital marketing~170~23~;plastic surgery internet marketing~50~4~
+seo vs ppc|880|5|184|+22%|seo vs ppc which is better~50~6~297
+return on ad spend|1600|7|18819|+46%|return on ad spend formula~390~9~761;roas return on ad spend~390~10~2277;calculate return on ad spend~210~29~4042
+ai translation|110000|38|381|-19%|ai for translation~110000~38~381;deepl ai translation~27100~10~270;ai translation tool~6600~42~1193
+unique selling proposition|550000|4|228|+0%|marketing unique selling proposition~5400~5~966;unique selling proposition example~3600~1~1704;examples of usp unique selling proposition~3600~1~1704
+insurance referral program|140|8|2637|+0%|life insurance referral program~50~17~13799
+website color scheme|22200|10|353|+0%|color scheme for a website~22200~10~353;website theme color schemes~22200~10~353;best website color schemes~4400~13~339
+search intent|2400|4|2682|+313%|search intent in seo~320~6~253;search intent seo~210~6~542;types of search intent~210~5~
+tiktok ads cost|1300|27|6290|-19%|cost of tiktok ads~70~33~5594
+website fonts|22200|7|596|+0%|fonts website~22200~7~596;font from website~22200~7~596;font to website~22200~7~596
+local seo for pest control|210|5||-94%|
+ad extensions|880|12|75|+14%|google ads extensions~590~5~1211;extensions google ads~590~5~1211;promotion extension google ads~590~0~
+blog post ideas|590|4|1774|+0%|212 blog post ideas~70~0~;first blog post ideas~50~0~;blog post ideas lifestyle~50~6~
+ai sales assistant|1000|29|7003|+22%|sales assistant ai~1000~29~7003;ai powered sales assistant~480~27~789;ai sales assistant software~170~23~4014
+conversion rate optimization|40500|21|3215|-19%|conversion rate optimization marketing~6600~7~1255;conversion rate optimization agencies~1600~11~6839;conversion rate optimization services~1300~8~14580
+finra social media|30|0||+0%|
+logo design cost|2400|20|1136|-21%|low cost logo design~480~21~2722;average cost of logo design~260~18~1404;freelance logo design cost~210~33~1713
+seo competitor analysis|3600|9|2197|+81%|seo analysis competitors~3600~9~2197;competitor analysis seo report~260~2~;free seo competitor analysis~210~33~1869
+free stock photos|74000|30|535|-33%|free stock photos for websites~74000~30~535;free stock photo sites~74000~30~535;free photo stock images~74000~30~535
+local seo for moving companies|90|7||-91%|
+geo targeting|3600|17|8038|-18%|geo location targeting~3600~17~8038;google ads geo targeting~260~6~1918;facebook geo targeting~140~5~
+how often should you blog|140|0|349|+271%|how often should i blog~140~0~349
+ai in google ads|50|23||-71%|
+lead magnet|12100|19|2298|-45%|lead magnet examples~880~23~2137;lead magnet funnel~390~27~1386;lead magnet landing page~210~32~1417
+eeat|22200|0|576|+0%|
+optometry marketing|260|19|11742|+21%|optometry digital marketing~50~9~
+branding cost|590|10|319|+49%|branding package cost~50~54~807
+website footer|9900|3|1379|-18%|footer in a website~9900~3~1379;footer of the website~9900~3~1379;website footer design~5400~5~639
+local seo checklist|590|4|2836|+51%|local seo audit checklist~140~4~3466
+ad testing|18100|12|539|+0%|admob testing ads~3600~1~290;online ad testing~390~31~690;testing ads on facebook~140~20~2875
+email subject lines|6600|1|1504|+124%|business email subject lines~12100~0~;subject line of the email~6600~1~1504;sales email subject lines~2900~0~1074
+marketing automation workflows|480|17|4513|+0%|email marketing automation workflow~110~34~16813;marketing automation workflow examples~70~10~2704
+referral program|9900|15|3028|-33%|referral program amazon~1600~3~1368;business referral program~1300~2~8007;samsung referral program~1300~7~533
+credit repair marketing|20|17||-50%|
+google algorithm update|3600|1|11251|+83%|google latest algorithm update~1000~1~7647;recent google algorithm update~1000~1~7647;google search algorithm update~480~1~
+invoice factoring|5400|38|33207|+50%|invoice factoring companies~1600~31~41582;invoice factoring service~720~10~30580;factoring and invoice discounting~720~30~3742
+call to action|49500|1|1115|-18%|action to call~49500~1~1115;call to action cta~49500~1~1115;call_to_action~49500~1~1115
+home care marketing|2900|13|5892|-65%|home health care marketing~2900~13~5892;home care marketing agency~480~22~13664;home care marketing strategies~320~14~1692
+google business profile categories|260|3|2167|+0%|google business profile categories list~90~10~
+copywriting rates|320|4|991|-19%|website copywriting rates~70~2~1002;web copywriting rates~70~2~1002
+website migration seo|720|7|1697|-19%|website migration seo checklist~390~4~799;seo for website redesign and migration~70~7~1089
+click fraud|1000|27|8752|-23%|click fraud protection~170~32~13581;click fraud protection software~110~14~8266;click fraud software~110~9~9512
+ai policy for business|110|46|6392|+33%|
+brand awareness|18100|3|3389|-33%|brand name awareness~18100~3~3389;social media marketing for brand awareness~1600~5~68;brand awareness social media marketing~1600~5~68
+financial planner leads|70|36|8654|+29%|
+website forms|9900|7|2238|+0%|free form builder for website~3600~36~1882;form website~1300~20~2212;google forms website~1000~8~358
+hreflang|6600|3|1006|+22%|canonical hreflang~1900~1~;hreflang tags~1600~3~4676;hreflang seo~590~4~
+google business profile photos|170|0|769|-19%|google business profile photo~170~0~769;google my business profile photo~170~0~769
+video production cost|90|29|462|+0%|corporate video production cost~110~13~2814;music video production cost~110~11~984;video production cost estimate~90~14~4310
+ppc for plumbers|140|40|14930|-90%|plumber ppc agency~170~11~11939;ppc plumbers~170~9~10113;plumber ppc company~110~18~
+tiktok for business|40500|40|653|+0%|tiktok business~90500~37~466;tiktok business account~18100~28~887;business tiktok~18100~33~624
+ai phone answering|720|49|11918|+49%|ai phone answering service~3600~29~16916
+utm parameters|12100|10|5527|-18%|facebook utm parameters~12100~0~;google utm parameter builder~8100~2~4885;google utm parameters~3600~2~1828
+insurance google ads|10|32|3863|+0%|google ads for insurance agents~50~34~7553
+cookie consent|18100|29|6279|+0%|onetrust cookie consent~1900~49~5014;one trust cookie consent~1900~49~5014;cookie consent banner~1600~26~8910
+online directories|12100|8|1495|-87%|online phone directory~18100~2~606;online telephone directory~18100~2~606;online tel directory~18100~2~606
+patient reviews|5400|0||+1710%|reviews from patients~5400~0~;doctor reviews by patients~1900~11~1022;dr reviews by patients~1900~11~1022
+business bank account|40500|45|22265|+22%|chase bank business account~74000~55~5664;chase bank business checking account~74000~55~5664;best business bank accounts~27100~44~11164
+google ads for contractors|210|18|18459|-21%|
+youtube for business|590|17|7859|+22%|youtube business account~1600~0~;business account for youtube~1600~0~;business account on youtube~1600~0~
+ai product descriptions|140|35|1875|-50%|ai product description generator~590~24~2487;ai product description~140~35~1875;free ai product description generator~110~21~1531
+marketing attribution|1900|21|5200|+19%|multi touch marketing attribution~1600~33~13634;marketing attribution model~1000~28~5400;hubspot marketing attribution~170~24~2338
+financial advisor google ads|10|||-100%|google ads for financial advisors~90~17~
+voice search optimization|1300|9|7158|-32%|voice search optimization in digital marketing~50~19~
+marketing retainer|320|10|1606|+0%|marketing agency retainer~90~18~977;digital marketing retainer~50~9~
+privacy policy|165000|15|1810|+22%|privacy policy privacy policy~165000~15~1810;and privacy policy~165000~15~1810;privacy policy privacy~165000~15~1810
+answer engine optimization|6600|30|3539|+23%|
+home builder marketing|480|22|4473|+0%|marketing for home builders~480~22~4473;digital marketing for home builders~110~24~2025;marketing for custom home builders~70~25~3104
+best time to post on social media|3600|7|1086|+22%|best days and times to post on social media~3600~7~1086;best times and days to post on social media~3600~7~1086;best time of day to post on social media~3600~7~1086
+ai for local business|70|15|2338|+467%|
+ab testing|27100|14|3941|+0%|ab split testing~27100~14~3941;ab testing what is~6600~5~1141;vwo ab testing~880~38~4217
+insurance blog ideas|10|0||+0%|
+small business grants|60500|39|2646|+49%|grant money for small business~60500~39~2646;business grants for small business~60500~39~2646;small business administration grants~9900~36~2371
+marketing budget percentage|30|13|2494|-40%|marketing budget as a percentage of revenue~140~6~2295;marketing budget as percentage of revenue by industry~140~6~2295
+wordpress user roles|1300|6|178|-45%|role user wordpress~1300~6~178;user roles on wordpress~1300~6~178;wordpress user role editor~320~2~461
+llms txt|22200|10|465|+23%|
+urgent care marketing|110|16|13023|-22%|
+audience targeting|33100|1|4252|+50%|google ads audience targeting~320~8~;linkedin audience targeting~260~8~1292;facebook ads audience targeting~210~5~3528
+hashtags|823000|2|44|-18%|ig hashtags~90500~0~441;trending instagram hashtags~60500~0~386;trending hashtags~60500~0~638
+does google penalize ai content|210|4|4234|+0%|
+customer testimonials|2900|3|2660|+0%|customer testimonial examples~720~3~290;customer video testimonials~480~17~10728;customer testimonial meaning~390~0~
+tax season marketing|10|86||+0%|
+wordpress blocks|1900|6|418|-33%|block quote wordpress~2400~0~;block in wordpress~1900~6~418;wordpress block editor~1300~8~726
+white hat seo|1900|6|1353|-19%|black and white hat seo~590~1~254;black hat and white hat seo~590~1~254;black hat seo and white hat seo~590~1~254
+seo roi|1000|8|1451|+125%|seo and roi~1000~8~1451;seo roi calculator~590~3~2261;enterprise seo roi calculator~110~0~
+local seo for photographers|90|7||-60%|
+seo checklist|2900|11|1103|+19%|seo optimization checklist~2900~11~1103;on page seo checklist~1600~6~804;technical seo checklist~1300~7~1080
+small business website checklist|10|4||+100%|
+ad scheduling|170|1||-19%|ad scheduling google ads~110~0~;ad scheduling facebook~90~3~1855;ad scheduling on facebook~90~3~1855
+short form video|5400|3|2989|+50%|video short form~5400~3~2989;videos short form~5400~3~2989;short form video platforms~1000~3~2877
+ai review responses||||—|
+loyalty program|27100|20|3788|-18%|bath and body works loyalty program~49500~13~194;chipotle loyalty program~33100~6~93;loyalty rewards program~27100~20~3788
+accounting firm seo|30|2||-80%|seo for accounting firms~320~10~31548;accounting firm seo company~90~13~
+addiction treatment marketing|390|0||+0%|marketing for addiction treatment~390~0~;addiction treatment marketing agency~260~0~
+local seo for florists||||—|
+break even roas|1000|9|3659|+30%|break even roas calculator~1900~15~3291;break even roas formula~480~1~2974;roas break even calculator~110~22~18448
+cash flow management|4400|13|3717|+22%|cash flow management and forecasting~18100~16~4450;cash flow and cash management~4400~13~3717;cash flow management in business~4400~13~3717
+how long does seo take|320|5|751|+336%|how long does it take for seo to work~720~7~5916;how long does seo take to work~720~7~5916;how long does it take for seo to take effect~720~7~5916
+web design trends|1000|12|493|+14%|modern web design trends~210~18~856;recent trends in web design~170~21~273;current web design trends~140~22~622
+smart campaigns|480|15|2515|-19%|google ads smart campaigns~320~28~7743;smart campaign google ads~320~25~7433;google smart campaigns~210~28~5400
+podcast marketing|1600|22|2474|-54%|marketing a podcast~1600~22~2474;marketing for podcasts~1600~22~2474;marketing on podcasts~1600~22~2474
+ai website builder|110000|49|3422|+22%|wix ai website builder~60500~50~1227;free ai website builder~18100~50~2175;ai website builder free~18100~50~1872
+whatsapp business|4090000|4|1195|-33%|whatsapp app business~4090000~4~1195;whatsapp business web~1220000~1~1024;whatsapp web for business~1220000~1~1024
+retirement seminar marketing|10|36||—|
+employment lawyer marketing|170|5||-82%|marketing for employment lawyers~170~5~
+local seo for bakeries||||—|
+topic clusters|1300|4|808|-23%|topic cluster seo~260~5~;seo topic clusters~170~7~;topic cluster example~110~1~
+influencer marketing cost|260|13|1990|+0%|cost for influencer marketing~260~13~1990
+bookkeeping for small business|4400|22|13271|+128%|bookkeeping services for small business~4400~19~11737;bookkeeping help for small business~4400~22~13271;small bookkeeping business~4400~22~13271
+website speed test|135000|6|1343|-18%|net speed test website~5000000~0~429;network speed test website~5000000~0~429;wifi speed test website~5000000~2~823
+google ads account structure|320|4|1084|-34%|
+brand voice|3600|6|944|-18%|brand tone of voice~1000~7~723;tone of voice of a brand~1000~7~723;brand voice examples~720~11~2117
+ai logo generator|135000|49|585|-70%|ai logo generators~135000~49~585;canva ai logo generator~49500~12~389;ai logo generator free~18100~56~429
+insurance agency reviews|110|15|4065|+56%|tgs insurance agency reviews~720~58~3842;trustage insurance agency reviews~590~27~5230;prime time insurance agency google reviews~390~6~5741
+local seo for car dealers|50|3||-25%|
+dui lawyer marketing|70|30||-50%|
+image compression|2740000|3|115|+22%|image compression tool~1900~9~378;lossless image compression~1900~3~267;panda image compression~720~1~185
+product photography cost|590|22|881|-46%|
+anchor text|4400|2|852|+0%|anchor in text~4400~2~852;anchor text what is~1900~4~635;anchor text meaning~720~2~720
+professional liability insurance|22200|29|20545|+124%|professional and liability insurance~22200~29~20545;professional liability malpractice insurance~9900~36~6993;professional liability and malpractice insurance~9900~36~6993
+demand gen campaigns|1600|10|4281|+26%|
+copywriting formulas|480|2|1106|-19%|aida copywriting formula~170~0~423;formula copywriting~170~1~;formula pas copywriting~140~1~212
+ai voiceover|33100|48|762|-18%|voiceover ai~33100~48~308;voiceover ai free~9900~45~136;ai voiceover free~6600~51~405
+in house vs agency marketing|170|0||-18%|
+local seo for hotels|170|3||-81%|
+workers comp lawyer marketing|10|43||+0%|
+pages not indexed|30|5|2615|+50%|page is not indexed discovered currently not indexed~210~5~888;page is not indexed crawled currently not indexed~170~5~19;page is not indexed page with redirect~110~2~274
+uptime monitoring|9900|17|2436|+1582%|website uptime monitoring~880~34~3088;site uptime monitoring~880~34~3088;website uptime monitoring software~880~34~3088
+microsoft ads cost|10|40|5388|+0%|
+local seo for daycares||||—|
+google ads for real estate|720|25|5250|-34%|google ads for real estate agents~320~33~12744;google ads for real estate investors~140~22~;google ads for real estate leads~70~46~7658
+guest blogging|1000|9|881|+116%|guest blogging sites~480~16~1007;guest blogging website~480~16~1007;guest blogging services~390~5~
+ai for real estate agents|1000|28|4123|+0%|ai real estate agent~880~32~2715
+how to hire a marketing agency|40|55|1450|+0%|how to hire a digital marketing agency~110~15~4367
+insurance cross selling|210|0||+24%|
+accounts receivable|90500|6|3401|+22%|accounts and receivables~90500~6~3401;accounts receivable collections~14800~2~13063;accounts payable and receivable~8100~8~2373
+javascript seo|2400|2|397|+22%|javascript and seo~2400~2~397;google javascript seo~110~12~450;javascript google seo~110~12~450
+real estate attorney marketing|10|11||+300%|
+blog design|4400|8|619|-19%|blog website design templates~2400~27~451;blog page design~1900~15~381;blog website design~1600~20~816
+local seo for spas||||—|
+pinterest ads cost|320|18|1880|-33%|
+rich results test|60500|1|2160|+0%|google rich results test~33100~1~3524;rich test results~3600~0~2386;rich result test tool~1000~1~1704
+google ads for restaurants|170|30|15680|+0%|
+re engagement email|260|19|943|-34%|re engagement email examples~210~16~1419;examples of re engagement emails~210~16~1419;re engagement sample email to win back old customers~110~0~
+ai for law firms|3600|31|7806|+132%|law firms using ai~90~29~5626;ai software for law firms~70~32~19027;law firms ai~70~26~7073
+marketing for service businesses|590|10|4049|+22%|internet marketing services for small businesses~480~4~14753;email marketing for service businesses~90~20~11397
+insurance video marketing|10|43||+0%|
+marketing tax deductions|20|12|541|+100%|
+law firm content marketing|260|9||-58%|
+breadcrumb navigation|8100|1|155|-18%|breadcrumb trail navigation~8100~1~155;breadcrumb navigation html~1900~0~514;breadcrumb navigation example~1600~0~
+local seo for painters||||—|
+google ads for roofers|140|33|5342|+125%|
+ai for accountants|22200|31|5315|+22%|ai accountants~22200~31~5315;ai replace accountants~320~10~868;ai replacing accountants~320~10~868
+insurance agency branding|10|0||+0%|
+radio advertising cost|880|28|5828|-12%|average cost of radio advertising~90~23~1727;local radio advertising costs~70~46~22304;pandora radio advertising costs~50~13~54848
+nonprofit website design|1300|25|6529|-32%|website design for nonprofit organization~1300~25~6529;best nonprofit website design~170~45~5116;nonprofit website design companies~70~18~7346
+url structure|2900|2|329|-19%|url structure for seo~390~3~301;seo and url structure~390~3~301;url structure in seo~390~3~301
+law firm reviews|210|16|4195|+0%|morgan and morgan law firm reviews~720~26~10281;morgan & morgan law firm reviews~720~26~10281;blakeley law firm reviews~720~18~16310
+crowdfunding|201000|33|900|-33%|impact guru crowdfunding~27100~7~706;crowdfunding platforms~9900~35~1567;crowdfunding sites~6600~37~1770
+local seo for locksmiths|90|0||+91%|
+facebook ad targeting|1600|12|3300|-45%|facebook ad targeting options~1000~1~11163;facebook ads audience targeting~210~5~3528;facebook ad interest targeting~210~0~
+newsletter ideas|2900|9|898|+0%|newsletter title ideas~1300~0~;newsletter design ideas~720~61~1293;company newsletter ideas~320~27~626
+ai for restaurants|1900|20|5398|-34%|ai restaurant~3600~4~2419;ai in restaurants~1900~20~5398;ai in restaurant industry~90~36~4132
+customer feedback survey|2900|19|11313|-66%|boots customer feedback survey~260~0~;kroger customer feedback survey~170~0~;kroger customer survey feedback~170~0~
+pages for small business website||||—|
+tv advertising cost|1600|19|5094|-19%|tv commercial advertising cost~1600~19~5094;local tv advertising costs~320~25~12298;average cost of tv advertising~210~30~2942
+lawyer directories|4400|11|3266|+23%|wsba lawyer directory~4400~3~1963;washington state bar association lawyer directory~4400~3~1963;lso lawyer directory~3600~2~2094
+local seo for dog groomers||||—|
+revenue based financing|2400|32|25742|+0%|revenue based financing companies~140~24~21077;revenue based financing rbf~140~24~15736;revenue based financing lenders~50~29~10474
+content refresh|210|0||+50%|content refresh strategy~50~2~
+wordpress updates|2400|4|654|+238%|update php wordpress~1900~11~487;php update wordpress~1900~11~487;update php for wordpress~1900~11~487
+meta pixel|27100|13|3445|+49%|meta pixels~27100~13~3445;pixel meta~3600~13~3889;pixels meta~3600~13~3889
+email open rate|880|11|4504|-18%|average email open rate~880~16~1454;average email campaign open rate~880~16~1454;standard email open rates~880~16~1454
+ai data privacy|480|21|4019|+23%|ai and data privacy~390~24~3831;data privacy in ai~170~12~1325;data privacy and ai~140~29~11413
+net promoter score|74000|15|3388|-18%|net promoter score calculation~6600~9~1261;calculate the net promoter score~6600~9~1261;calculating the net promoter score~6600~9~1261
+captive agent marketing||||—|
+newspaper advertising cost|720|21|557|-45%|local newspaper advertising costs~70~22~1128;low cost newspaper advertising~50~41~1812
+zero click searches|2400|8|1826|-21%|google zero click searches~50~2~;zero click searches meaning~50~3~
+local seo for tutors||||—|
+medical practice google ads|20|5||+0%|google ads for medical practice~70~16~163
+wordpress spam|210|2|300|+0%|anti spam plugin wordpress~590~14~579;plugin wordpress anti spam~590~14~579;wordpress anti spam~140~26~173
+business emergency fund|90|23|18895|+29%|emergency funds for small business~260~54~12029;emergency fund business~170~44~35831
+facebook ads not delivering|140|7|486|-57%|ad not delivering facebook~320~9~1216;not delivering facebook ads~320~9~1216;facebook ad is not delivering~320~9~1216
+linkedin personal branding|1600|12|971|-32%|linkedin personal branding course~50~22~626
+ai bias|6600|2|1866|-19%|bias in ai~2900~4~1443;bias ai~1300~1~805;ai bias examples~1000~2~1230
+insurance lead conversion||||—|
+google discover|60500|2|1168|-45%|google discover widget~1900~0~;google discover app~1300~0~169;google discover feed~1300~1~74
+direct mail cost|590|40|6577|-18%|every door direct mail cost~590~38~3518;direct mail postage cost~590~40~6577;usps every door direct mail cost~260~34~3031
+verify google business profile|480|7|3111|+51%|google business profile verify~4400~8~3453
+wordpress not sending email|260|15|649|-19%|wordpress is not sending emails~260~15~649;contact form not sending email wordpress~170~39~347;contact form wordpress not sending email~170~39~347
+seo glossary|390|2||+50%|glossary of seo terms~50~11~300;seo glossary terms~50~11~300
+google ads disapproved|90|5|6378|+120%|
+instagram reels|368000|0|158|+50%|instagram reels download~16600000~0~187;download instagram reels~1500000~0~485;instagram download reels~823000~0~326
+ai content repurposing|320|7|1349|+129%|
+business networking|9900|7|1198|+22%|bni business networking~6600~8~1149;business networking events~1900~26~1205;business networking company~1600~4~461
+financial advisor linkedin|210|16|499|-33%|financial advisors linkedin~210~16~499
+profit and loss statement|60500|24|3242|+0%|profit loss statement~60500~24~3242;profit loss income statement~60500~24~3242;income statement and profit and loss statement~60500~24~3242
+duplicate google listing|10|0||+0%|google my business duplicate listing~50~2~;duplicate google my business listings~50~2~;duplicate google business listing~50~2~
+flyer printing cost|880|91|604|+0%|low cost flyer printing~2400~100~1903;1000 flyers printing cost~110~71~330;staples flyer printing cost~50~98~1231
+website heatmaps|5400|25|4077|+0%|heatmaps for website~5400~25~4077;website heatmap google analytics~1000~5~248;heatmap website analytics~480~3~1638
+seo myths|170|2|1329|+143%|
+hearing aid marketing|30|20|6694|+0%|
+ppc reporting|320|7|4616|+85%|ppc reporting tools~170~5~;ppc reporting platform~70~9~
+facebook groups for business|260|6||-19%|business facebook groups~260~6~;business group facebook~260~6~;business group on facebook~260~6~
+ai proposal writing|390|32|2954|-56%|ai for proposal writing~170~48~1940;proposal writing ai~140~53~625
+customer onboarding|2400|14|7093|+0%|onboarding a customer~2400~14~7093;onboarding of customers~2400~14~7093;customer onboarding process~390~12~5374
+client appreciation events|40|16||+0%|client appreciation event ideas~140~46~1232
+google business profile performance|140|15|6602|+133%|
+break even analysis|22200|2|1609|-33%|break even point analysis~22200~2~1609;break even point and break even analysis~22200~2~1609;break even analysis excel template~3600~0~1018
+trade show cost|40|9|32796|-43%|trade show booth cost~50~61~3214
+fertility clinic marketing|40|42||+367%|
+lookalike audiences|2400|12|6588|-57%|facebook lookalike audiences~480~11~3563;fb lookalike audience~480~11~3563;facebook audience lookalike~480~11~3563
+youtube shorts|1500000|1|25|+23%|youtube shorts download~673000~0~406;youtube shorts downloader~301000~0~468;download youtube shorts~201000~0~477
+ai hallucinations|40500|4|10300|+22%|
+upselling and cross selling|3600|2|498|+0%|cross selling and upselling difference~1600~1~;define cross selling and upselling~1000~1~40;upselling cross selling~720~6~981
+hard money lender marketing|||||
+seo for nonprofits|480|7|4368|-19%|
+local seo for franchises|260|5||-90%|franchise local seo~70~31~5846
+live chat for website|1600|34|4997|-28%|live chat on website free~1000~17~1879;best live chat for website~590~35~3936;video live chat website~170~9~1554
+llc vs sole proprietorship|201000|33|2178|-99%|llc corporation vs sole proprietorship~201000~33~2178;single member llc vs sole proprietorship~1600~27~2895;one person llc vs sole proprietorship~1600~27~2895
+ecommerce marketing cost||||—|
+nutritionist marketing|110|5|556|-21%|
+google ads vs facebook ads|1300|10|5187|-12%|google vs facebook ads~1300~10~5187;facebook ads vs google~1300~10~5187;facebook ads vs google adwords~1300~10~5187
+social media policy|2900|4|1981|-34%|policies of social media~2900~4~1981;policy of social media~2900~4~1981;social media policy examples~590~7~1441
+ai training for employees|590|33|17770|+0%|
+marketing mistakes|210|1|1978|+53%|mistake marketing~210~1~1978;digital marketing mistakes~90~1~;affiliate marketing mistakes~70~0~
+payroll company marketing||||—|
+google business profile products|70|5|994|+40%|
+web design brief|210|5|176|-46%|web design brief template~110~9~
+sales tax for online sellers|10|52|2014|+0%|
+crm cost|480|31|5997|+23%|zoho crm cost~14800~19~2187;hubspot crm cost~3600~36~4718;cost of hubspot crm~3600~36~4718
+massage therapist marketing|210|46|16167|-50%|
+offline conversion tracking|390|21|2073|-18%|google ads offline conversion tracking~210~11~2172;offline conversion tracking google ads~140~14~1225;google offline conversion tracking~50~19~
+faq page|22200|1|721|+235%|faq page design~1300~9~582;faq web page design~1300~9~582;faq page examples~880~10~776
+free ai tools for small business|140|41|7302|-59%|
+sec marketing rule|1000|10|5326|+48%|sec marketing rule 206 4 1~110~4~1588;marketing rule sec~70~8~6593;sec marketing rule adopting release~70~1~
+review sites|18100|9|1236|+23%|website review sites~18100~9~1236;car review sites~1900~25~267;tech review sites~1900~2~770
+freelance wordpress developer|2400|15|4603|-58%|freelance wordpress web developer~110~4~8715
+keyword difficulty|1300|9|2367|+81%|keyword difficulty checker~4400~7~1573;ahrefs keyword difficulty checker~1000~3~1944;ahrefs keyword difficulty~880~1~2944

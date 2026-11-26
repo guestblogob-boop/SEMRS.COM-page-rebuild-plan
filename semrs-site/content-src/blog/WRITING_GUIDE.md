@@ -4,6 +4,8 @@ The house style and SEO checklist for every semrs.com article. Sections 13 (spee
 
 Last updated 2026-10-31: every indexed page and post on semrs.com now scores 100 on the SEMRS SEO check. **Section 15 is the strict 100-score checklist: follow it for every new article and page.** `build-blog.mjs` runs the same checks as SEMRS Core and must print `ok` before upload.
 
+Updated 2026-11-26: section 5 now covers keyword research in SEMRS OS. It explains how to check focus keywords in Keyword Planner and what the check of 322 planned keywords showed (word order, navigational terms, low-volume industry topics, trends).
+
 ## 1. Who we write for
 
 - Small and growing business owners in the US, UK, Canada and Australia, plus the industries in our plan (financial advisors, insurance, mortgage, law, dental, med spa, real estate, home services).
@@ -54,6 +56,34 @@ keyword: <primary keyword from the plan>
 - **Density** between 0.5% and 2.5% (the SEMRS check: uses × words in the keyword ÷ total words × 100; a 3-word keyword in 1,000 words needs 2–8 uses). Above 2.5% is flagged as keyword stuffing; use synonyms instead.
 - **Supporting / LSI keywords**: use the ones listed for the article in the plan naturally in subheadings, the FAQ and body text.
 - Answer the search intent shown in the plan (informational, commercial). Commercial articles should include costs, comparisons or "how to choose".
+
+### Keyword research (SEMRS OS) and choosing the focus keyword
+
+**Where the numbers come from.** SEMRS OS → Command Center → **Keyword Research — semrs.com** (os.semrs.com/dashboard). It needs the CEO admin login. It returns real Google Keyword Planner data:
+- CPC and bids are in **PKR**, the ad account's currency. Divide by about 280 for USD.
+- Volumes are ranges rounded by Google, because the account has little ad spend.
+- "Competition" is **ad** competition (0–100), not how hard the term is to rank for. Use it as a hint only.
+- CPC is the best AdSense-earnings signal we have: a high CPC means advertisers pay well for that reader.
+
+**How to check keywords (about 10 seeds per run):**
+1. Paste up to 10 seeds, comma separated, into the panel and press **Get Ideas**. One run returns 1,500–3,800 ideas.
+2. For each seed, save the exact row plus the top close variants in `keywords/checked-YYYY-MM-DD.txt`. Use the format in the file header.
+3. From the `semrs-site` folder, run `node content-src/blog/keywords/add-checked.mjs checked-YYYY-MM-DD.txt`. It adds the rows to `semrs-keywords-all.csv` and skips keywords already there.
+4. Run `node content-src/blog/keywords/build-year-plan.mjs`. Written and scheduled items keep their date, slug and notes. The script rewrites `keywords-to-check.txt` with the topics that still have no data.
+5. If you change a focus keyword, change it in `year-topics*.txt`, not only in `plan-12-month.json`. Every rebuild starts from the topic lists.
+
+**Rules from the 2026-11-26 check (322 focus keywords, 320 with data):**
+- **Use the phrasing people actually type.** The same idea can differ a lot between word orders. For example, "law firm google ads" gets 20 searches a month and "google ads for law firms" gets 390. "accounting firm seo" gets 30 and "seo for accounting firms" gets 320. "insurance seo" gets 320 and "seo for insurance agencies" gets 880. When the intent is the same, take the higher-volume phrasing. Fourteen planned focus keywords were switched this way.
+- **Big numbers can be the wrong reader.** Some terms get huge volume, but most of those searchers want a login, an app or a free tool, not an article. Examples: "whatsapp business" (4.09M), "google search console" (3.35M), "ai image generator" (2.24M), "instagram reels" (mostly "download"), "youtube shorts", "image compression" and "website speed test" (mostly internet speed tests).
+  - Write these as business how-to articles: what it is, how to set it up, and how to use it to get customers. Put "how to use …" variants in the H2s and FAQ.
+  - Don't count on the headline volume when you forecast traffic.
+- **Low volume is fine when the CPC is high and the buyer is the reader.** Most industry topics get 10–600 searches a month at very high CPC. Examples: "criminal defense marketing" (390 at PKR 26,932), "family law marketing" (210 at PKR 11,836) and "revenue based financing" (2,400 at PKR 25,742). Write them for authority and leads, not traffic.
+- **No data is not "no demand."** Eighteen topics returned no row, mostly "local seo for <trade>" plus a few niche terms. Keep them for topical coverage. Use the trade's own words in H2s and the FAQ, for example "salon SEO" or "Google Business Profile for salons".
+- **Check the 12-month trend:**
+  - A fall of 60% or more (for example "immigration lawyer marketing" −85% or "ppc for plumbers" −90%) means you should check Google Trends before writing. Lead with the angle that is still searched.
+  - A sharp rise (for example "uptime monitoring" +1,582%, "patient reviews" +1,710% or "how long does seo take" +336%) means the topic is worth writing early.
+- **Supporting keywords** come from the close variants in the check and appear in the plan CSV. Use them in H2s, the FAQ and body text, never as another page's focus keyword.
+- **Never use a brand-name variant** (ahrefs, hubspot, wix, canva, chase and so on) as a focus or supporting keyword, even when it has the most volume.
 
 ## 6. Links
 
