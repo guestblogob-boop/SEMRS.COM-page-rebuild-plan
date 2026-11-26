@@ -63,8 +63,6 @@ for (const t of topics) {
 	// Volume is capped at VOL_CAP: above that, most searchers want an app, login or free tool (whatsapp business,
 	// google search console, ai image generator), so the raw number says little about readers for an article.
 	t.value = m ? Math.min(m.vol, VOL_CAP) * m.cpc * (m.ci <= 33 ? 1.3 : m.ci <= 66 ? 1 : 0.8) : 0;
-	t.supporting = pool.filter((p) => p.fit === 'Yes' && !focusSet.has(p.kw) && !BRAND.test(p.kw) && p.kw !== t.matched && (jac(tt, p.t) >= 0.5 || tt.every((x) => p.t.includes(x))))
-		.sort((a, b) => b.vol - a.vol).map((p) => p.kw).filter((k, i, a) => a.indexOf(k) === i).slice(0, 6);
 }
 
 // Spread categories across the year in proportion to their size, never the same category twice in a row.
@@ -76,6 +74,52 @@ for (const a of Object.values(groups)) a.sort((x, y) => y.value - x.value);
 const prevPlan = (() => { try { return JSON.parse(fs.readFileSync(path.join(DIR, 'plan-12-month.json'), 'utf8')); } catch (e) { return []; } })();
 const prev = Object.fromEntries(prevPlan.map((p) => [p.kw, p.st]));
 const prevNote = Object.fromEntries(prevPlan.filter((p) => p.note).map((p) => [p.kw, p.note]));
+
+// Supporting and related keywords. Every unplanned keyword from Keyword Planner goes to the ONE article it
+// fits best, so two articles never share a keyword (no cannibalisation).
+//   supporting: up to 6 close variants (contain the focus words, or share at least half of them), for H2/H3s.
+//   related:    up to 12 more topic keywords, low volume welcome, for body text, H3s and FAQ questions.
+// Written articles keep the lists they were written with, and those keywords stay reserved.
+const NAV = /\b(download|downloader|login|log in|sign in|sign up|apk|near me|customer service number|phone number|stock price|careers?|jobs?|salary|reddit|youtube video|pdf|ppt|quizlet)\b/;
+const BRAND2 = /\b(chase|canva|otter|deepl|onetrust|one trust|kroger|boots|bni|vwo|morgan|yoast|updraftplus|unsplash|tgs|trustage|wsba|lso|impact guru|lemonade|samsung|amazon|chipotle|bath and body|staples|pandora|farmers|lic|bright local|admob|google ads library|meta ads library)\b/;
+const STALE = /\b20(0\d|1\d|2[0-5])\b/;
+const sig = (t) => [...t].sort().join(' ');
+const prevLists = Object.fromEntries(prevPlan.filter((p) => p.st !== 'Planned').map((p) => [p.kw, { supporting: p.supporting || [], related: p.related || [] }]));
+const reserved = new Set([...focusSet, ...done.flatMap((d) => d.supporting || []), ...Object.values(prevLists).flatMap((l) => [...l.supporting, ...l.related])]);
+// A keyword must contain the focus keyword's rarer words (seo for accounting firms → "accounting" and "firm"),
+// so common words like seo, marketing or ai never pull in another topic's keywords.
+const df = {};
+for (const p of pool) for (const x of p.t) df[x] = (df[x] || 0) + 1;
+const open = topics.filter((t) => !prevLists[t.kw]).map((t) => {
+	const tt = toks(t.kw);
+	const must = [...tt].sort((a, b) => (df[a] || 0) - (df[b] || 0)).slice(0, Math.ceil(tt.length / 2));
+	return { t, tt, must, cands: [] };
+});
+const takenSig = new Set([...focusSet].map((k) => sig(toks(k))));
+const candPool = pool.filter((p) => p.fit === 'Yes' && p.t.length && !reserved.has(p.kw) && !BRAND.test(p.kw) && !BRAND2.test(p.kw) && !NAV.test(p.kw) && !STALE.test(p.kw) && !/[*_]/.test(p.kw) && !takenSig.has(sig(p.t)))
+	.sort((a, b) => b.vol - a.vol);
+const seenSig = new Set();
+for (const p of candPool) {
+	const s = sig(p.t);
+	if (seenSig.has(s)) continue; // same words in another order: keep only the most searched phrasing
+	let best = null, bestScore = 0;
+	for (const o of open) {
+		const shared = o.tt.filter((x) => p.t.includes(x)).length;
+		const all = shared === o.tt.length;
+		if (!(all || (shared >= Math.min(2, o.tt.length) && o.must.every((x) => p.t.includes(x))))) continue;
+		const score = jac(o.tt, p.t) + (all ? 0.5 : 0);
+		if (score > bestScore) { bestScore = score; best = o; }
+	}
+	if (!best) continue;
+	seenSig.add(s);
+	best.cands.push({ kw: p.kw, vol: p.vol, close: bestScore >= 1 || jac(best.tt, p.t) >= 0.5 });
+}
+for (const o of open) {
+	const close = o.cands.filter((c) => c.close), rest = o.cands.filter((c) => !c.close);
+	o.t.supporting = close.slice(0, 6).map((c) => c.kw);
+	o.t.related = [...close.slice(6), ...rest].sort((a, b) => b.vol - a.vol).slice(0, 12).map((c) => c.kw);
+}
+for (const t of topics) if (prevLists[t.kw]) { t.supporting = prevLists[t.kw].supporting; t.related = prevLists[t.kw].related; }
 const pinned = new Map(prevPlan.filter((p) => p.st !== 'Planned' && topics.some((t) => t.kw === p.kw)).map((p) => [p.n - 1, p.kw]));
 const pinnedKw = new Set(pinned.values());
 for (const c of Object.keys(groups)) groups[c] = groups[c].filter((t) => !pinnedKw.has(t.kw));
@@ -96,13 +140,13 @@ for (let d = 0; d < ONE_A_DAY + TWO_A_DAY; d++) {
 	for (const time of d < ONE_A_DAY ? TIMES.one : TIMES.two) {
 		const t = order[n++];
 		const catId = t.cat === 'Business Finance' && /insurance/.test(t.kw) ? 299 : CAT_ID[t.cat];
-		plan.push({ n, date, time, month: date.slice(0, 7), cat: t.cat, catId, title: t.title, slug: slugify(t.kw), kw: t.kw, vol: t.vol, comp: t.comp, cpcPkr: t.cpcPkr, cpcUsd: t.cpcPkr === '' ? '' : Math.round(t.cpcPkr / 280 * 100) / 100, poolMatch: t.matched, supporting: t.supporting, st: prev[t.kw] || 'Planned', ...(prevNote[t.kw] ? { note: prevNote[t.kw] } : {}) });
+		plan.push({ n, date, time, month: date.slice(0, 7), cat: t.cat, catId, title: t.title, slug: slugify(t.kw), kw: t.kw, vol: t.vol, comp: t.comp, cpcPkr: t.cpcPkr, cpcUsd: t.cpcPkr === '' ? '' : Math.round(t.cpcPkr / 280 * 100) / 100, poolMatch: t.matched, supporting: t.supporting, related: t.related, st: prev[t.kw] || 'Planned', ...(prevNote[t.kw] ? { note: prevNote[t.kw] } : {}) });
 	}
 }
 fs.writeFileSync(path.join(DIR, 'plan-12-month.json'), JSON.stringify(plan, null, 1) + '\n');
 const q = (v) => '"' + String(v).replace(/"/g, '""') + '"';
-const csv = ['No.,Date,Time (UTC),Category,Working title,URL slug,Focus keyword,Monthly searches,Competition,Avg CPC (PKR),Avg CPC (USD approx.),Supporting / LSI keywords,Status']
-	.concat(plan.map((p) => [p.n, p.date, p.time, p.cat, p.title, '/' + p.slug + '/', p.kw, p.vol, p.comp, p.cpcPkr, p.cpcUsd, p.supporting.join('; '), p.st].map(q).join(',')));
+const csv = ['No.,Date,Time (UTC),Category,Working title,URL slug,Focus keyword,Monthly searches,Competition,Avg CPC (PKR),Avg CPC (USD approx.),Supporting / LSI keywords,Status,Related keywords']
+	.concat(plan.map((p) => [p.n, p.date, p.time, p.cat, p.title, '/' + p.slug + '/', p.kw, p.vol, p.comp, p.cpcPkr, p.cpcUsd, p.supporting.join('; '), p.st, p.related.join('; ')].map(q).join(',')));
 fs.writeFileSync(path.join(DIR, 'semrs-12-month-content-plan.csv'), '﻿' + csv.join('\r\n') + '\r\n');
 const months = {}; plan.forEach((p) => { months[p.month] = (months[p.month] || 0) + 1; });
 // Keywords with no data in the export, one per line, to paste into Google Keyword Planner

@@ -6,6 +6,12 @@ Last updated 2026-10-31: every indexed page and post on semrs.com now scores 100
 
 Updated 2026-11-26: section 5 now covers keyword research in SEMRS OS. It explains how to check focus keywords in Keyword Planner and what the check of 322 planned keywords showed (word order, navigational terms, low-volume industry topics, trends).
 
+Updated 2026-11-26 (2), for every new article from batch 5 (plan item 41) on:
+- **Length:** 1,500–2,000 words.
+- **Supporting and related keywords:** each article gets the Keyword Planner keywords that no other article targets, and they go in its headings, paragraphs and FAQ without stuffing (section 5).
+- **Front matter:** lists them in `supporting:` and `related:`, and `build-blog.mjs` checks both length and keyword use.
+- Articles written before this keep their old length.
+
 ## 1. Who we write for
 
 - Small and growing business owners in the US, UK, Canada and Australia, plus the industries in our plan (financial advisors, insurance, mortgage, law, dental, med spa, real estate, home services).
@@ -32,8 +38,12 @@ focus: <the focus keyword from the plan, lowercase>
 description: <120–155 characters, contains the focus keyword, says what the reader gets>
 category: <WordPress category ID, see section 10>
 keyword: <primary keyword from the plan>
+supporting: <the supporting keywords you used, comma separated, from the plan and section 5>
+related: <the related keywords you used, comma separated>
 ---
 ```
+
+`supporting:` and `related:` list only the phrases that actually appear in the article, exactly as written in it (lowercase). `build-blog.mjs` uses them for the length and keyword checks in section 5, and they are not published.
 
 ## 4. Structure (in this order)
 
@@ -48,13 +58,18 @@ keyword: <primary keyword from the plan>
 9. **Closing call to action** as a callout linking to `/get-a-quote/` or the matching service page.
 10. **Sources line** (`**Sources:** …`) when the article cites figures.
 
+**Length: 1,500–2,000 words** (about 1,750 on average; `build-blog.mjs` accepts 1,400–2,300). Reach it with depth, not padding:
+- Each H2 section answers one question the reader has, with a worked example, a number with its source, a table or numbered steps.
+- Six to eight H2 sections of 150–300 words, plus Key takeaways, the FAQ and the call to action, usually land in range.
+- Supporting and related keywords (section 5) are a good map of the questions to cover. If the article still falls short, add a "Common mistakes", "Costs" or "How to choose" section rather than longer sentences.
+- Never repeat a point to add words.
 ## 5. Keywords
 
 - **Focus keyword**: in the slug, SEO title, meta description, first 100 words and at least one H2/H3.
 - **One focus keyword per URL, never reused.** SEMRS uses it three ways: the SEO check, daily rank tracking (SEO → SEO Performance tracks every published focus keyword automatically) and automatic internal links (section 6). Two pages with the same focus keyword compete with each other and confuse all three. Check the list in SEO Performance before choosing one.
 - **Make it specific**: "seo for attorneys", not "seo" or "pricing". Generic focus keywords turn common words into site-wide links.
 - **Density** between 0.5% and 2.5% (the SEMRS check: uses × words in the keyword ÷ total words × 100; a 3-word keyword in 1,000 words needs 2–8 uses). Above 2.5% is flagged as keyword stuffing; use synonyms instead.
-- **Supporting / LSI keywords**: use the ones listed for the article in the plan naturally in subheadings, the FAQ and body text.
+- **Supporting and related (LSI) keywords**: every article also targets the Keyword Planner phrases that sit around its focus keyword. These make it read like a complete, authentic answer and help it rank for many smaller searches. See "Supporting and related keywords" below.
 - Answer the search intent shown in the plan (informational, commercial). Commercial articles should include costs, comparisons or "how to choose".
 
 ### Keyword research (SEMRS OS) and choosing the focus keyword
@@ -85,6 +100,55 @@ keyword: <primary keyword from the plan>
   - A sharp rise (for example "uptime monitoring" +1,582%, "patient reviews" +1,710% or "how long does seo take" +336%) means the topic is worth writing early.
 - **Supporting keywords** come from the close variants in the check and appear in the plan CSV. Use them in H2s, the FAQ and body text, never as another page's focus keyword.
 - **Never use a brand-name variant** (ahrefs, hubspot, wix, canva, chase and so on) as a focus or supporting keyword, even when it has the most volume.
+
+### Supporting and related keywords (LSI)
+
+**Where they come from.** `build-year-plan.mjs` gives each planned article two lists. The lists are in the plan CSV and the workbook's 12-Month Plan sheet: "Supporting / LSI keywords" and "Related keywords".
+
+| List | What it holds | Use it in |
+|---|---|---|
+| **Supporting** (up to 6) | Close variants of the focus keyword: same words plus one or two, or most of the same words ("google ads quality score" for "quality score") | One or two H2/H3 headings, the opening sections and the FAQ |
+| **Related** (up to 12) | Other phrases on the same topic, low volume welcome ("quality score in google ads", "facebook quality score") | Body paragraphs, H3 sub-steps, FAQ questions, table rows and image captions |
+
+**How the lists are built:**
+- Every keyword from Keyword Planner that no article targets yet goes to the **one** article it fits best. Two articles never share a supporting or related keyword, so they never compete in Google or in SEMRS's automatic links.
+- The builder leaves out:
+  - word-order duplicates (only the most searched phrasing is kept);
+  - brand names;
+  - app and login searches ("download", "login", "near me", "pdf");
+  - phrases with a past year in them.
+- Written articles keep the lists they were written with.
+
+**Before you write, top up the list (5 minutes):**
+1. Run the focus keyword alone in the SEMRS OS Keyword Research panel (section 5 above).
+2. Add the 5–10 ideas that match the article's angle, whatever their volume. Questions ("how to…", "what is…", "… cost", "… vs …", "… examples") make the best H3s and FAQ entries.
+3. Skip anything that is another planned article's focus keyword. Check it in the plan CSV.
+
+**How to use them:**
+- **Choose, don't force.** Use **3–5 supporting** and **4–8 related** keywords that fit the article's angle. Leave out any that would need an awkward sentence or that belong to a different reader ("financial advisor leads for sale" in an SEO article).
+- **Headings:** put one supporting keyword in one or two H2/H3s, worded as the reader would ask it ("How much does Google Ads quality score affect cost?").
+  - Put at most one keyword phrase in a heading: the focus keyword **or** one supporting or related keyword, never two.
+  - Keep the focus keyword in one or two headings only (section 15).
+- **Paragraphs:** use each phrase **once, at most three times**, where it says exactly what you mean. Small natural changes are fine ("quality scores", "your Quality Score"). The meaning matters more than the exact string.
+- **FAQ:** turn two or three related questions into `? Question` blocks. They become FAQ schema and match the "People also ask" style searches.
+- **Tables, steps, captions and alt text** can carry a related keyword when it describes what is really there.
+- **Fix Keyword Planner wording before you use it.** Keyword Planner shows phrases the way people type them ("robots txt", "ai imagegenerator", "google google search console"). In the article, write correct English ("robots.txt", "AI image generator"), or skip the phrase.
+- **No stuffing:**
+  - The focus keyword stays at 0.5–2.5% density.
+  - Each supporting or related phrase appears at most three times.
+  - All of them together stay under 3% of the words.
+  - Read every paragraph aloud: if a phrase sounds like it is there for Google, rewrite or remove it.
+- **List what you used** in the front matter (`supporting:` and `related:`, section 3), exactly as the phrases appear in the text.
+
+**`build-blog.mjs` checks** (for articles with `supporting:` or `related:` in the front matter):
+- 1,400–2,300 words;
+- at least 4 of the listed phrases used (or all of them, if fewer are listed);
+- one supporting keyword in an H2/H3;
+- no phrase more than 3 times;
+- no heading with two keyword phrases;
+- all phrases together 3% of the text or less.
+
+The `ok` line shows `lsi used/listed share%`.
 
 ## 6. Links
 
@@ -123,7 +187,7 @@ Build images with `node content-src/blog/blog-images.mjs` from the `semrs-site` 
 
 ## 8. Technical SEO checklist
 
-- 900–1,500+ words (aim for 1,200–1,800 in new articles); depth over length.
+- 1,500–2,000 words for new articles (section 4); depth over length. Articles written before 2026-11-26 are 600–1,450 words and stay as they are.
 - One H1 (the title), logical H2 → H3 order, short slug that contains the focus keyword (the SEO audit flags pages without it).
 - SEO title 30–60 characters, meta description 120–155 characters, both unique across the site (the SEO audit lists duplicates).
 - Noindex pages (thank-you, forms, My Licenses) still get a meta description; PageSpeed flags a missing one even on noindex pages. Their PageSpeed SEO score of 54–63 comes from the noindex tag itself and is expected.
@@ -276,7 +340,7 @@ These are the exact checks SEMRS Core scores (`modules/seo/analysis.php`). Meet 
 - Meta description 120–160 characters, with the keyword, saying what the reader gets.
 
 **Content**
-- Posts 600+ words (pillar articles 1,500+), pages 300+. One H1 (the title; full-width pages carry their own single H1), headings in order, a subheading at least every 350 words.
+- Posts 600+ words to score (pillar articles 1,500+), pages 300+. House rule for new articles: 1,500–2,000 words, with supporting and related keywords used as section 5 describes. One H1 (the title; full-width pages carry their own single H1), headings in order, a subheading at least every 350 words.
 - No more than 25% of sentences over 25 words, paragraphs under 120 words, Flesch reading ease 50+.
 - A **collapsed table of contents** on anything over 600 words with 3+ H2 (`build-blog.mjs` adds it after the summary graphic; on pages, add the SEMRS Table of Contents block with "Start closed").
 

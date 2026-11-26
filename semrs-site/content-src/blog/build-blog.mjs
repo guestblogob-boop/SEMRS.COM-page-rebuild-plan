@@ -77,7 +77,9 @@ const items = files.map((f) => {
 	const meta = Object.fromEntries(m[1].split('\n').map((l) => { const k = l.indexOf(':'); return [l.slice(0, k).trim(), l.slice(k + 1).trim()]; }));
 	const content = build(m[2]);
 	const words = m[2].replace(/[#*|!?\-\[\]()]/g, ' ').split(/\s+/).filter(Boolean).length;
-	return { slug: meta.slug, title: meta.title, seoTitle: meta.seo_title, focus: meta.focus, excerpt: meta.description, category: +meta.category, keyword: meta.keyword, pillar: meta.pillar === 'yes', words, content };
+	return { slug: meta.slug, title: meta.title, seoTitle: meta.seo_title, focus: meta.focus, excerpt: meta.description, category: +meta.category, keyword: meta.keyword, pillar: meta.pillar === 'yes', words, content,
+		supporting: (meta.supporting || '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean),
+		related: (meta.related || '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean) };
 });
 
 // Checks that mirror the SEMRS SEO score (Core modules/seo/analysis.php) and WRITING_GUIDE.md.
@@ -136,9 +138,28 @@ for (const it of items) {
 	if (longPct > 25) fails.push(longPct + '% long sentences (25% max)');
 	if (flesch < 50) fails.push('Flesch ' + flesch + ' (50+)');
 	if (/<h1[\s>]/.test(it.content)) fails.push('remove the H1 from the content');
+	// New-format articles (front matter lists supporting: / related:): length 1,500–2,000 words (1,400–2,300
+	// accepted) and supporting/related keywords used naturally, never stuffed (WRITING_GUIDE section 5).
+	let lsi = '';
+	if (it.supporting.length || it.related.length) {
+		if (wl.length < 1400 || wl.length > 2300) fails.push(wl.length + ' words (aim for 1,500–2,000)');
+		const count = (p) => (' ' + lower + ' ').split(p).length - 1;
+		const used = [...it.supporting, ...it.related].filter((p) => count(p) > 0);
+		const want = Math.min(4, it.supporting.length + it.related.length);
+		if (used.length < want) fails.push('use ' + want + '+ supporting/related keywords (now ' + used.length + ')');
+		if (it.supporting.length && !subs.some((s) => it.supporting.some((p) => s.includes(p)))) fails.push('put one supporting keyword in an H2/H3');
+		const over = used.filter((p) => count(p) > 3);
+		if (over.length) fails.push('stuffing: ' + over.map((p) => '"' + p + '" ×' + count(p)).join(', ') + ' (3 max each)');
+		// A phrase inside a longer matched phrase ("ai image generator" in "free ai image generator") counts once.
+		const crowded = subs.filter((s) => { const m = [kw, ...used].filter((p) => p && s.includes(p)); return m.filter((p) => !m.some((q) => q !== p && q.includes(p))).length > 1; });
+		if (crowded.length) fails.push('one keyword per heading: "' + crowded[0] + '"');
+		const share = Math.round(used.reduce((a, p) => a + count(p) * p.split(' ').length, 0) / wl.length * 1000) / 10;
+		if (share > 3) fails.push('supporting/related keywords make up ' + share + '% of the text (3% max)');
+		lsi = ', lsi ' + used.length + '/' + (it.supporting.length + it.related.length) + ' ' + share + '%';
+	}
 	it.check = fails;
-	console.log((fails.length ? 'FIX ' : 'ok  ') + it.slug + (fails.length ? ' → ' + fails.join('; ') : '') + ' [density ' + density + '%, ' + wl.length + ' words, media ' + media + ', Flesch ' + flesch + ']');
+	console.log((fails.length ? 'FIX ' : 'ok  ') + it.slug + (fails.length ? ' → ' + fails.join('; ') : '') + ' [density ' + density + '%, ' + wl.length + ' words, media ' + media + ', Flesch ' + flesch + lsi + ']');
 }
 fs.mkdirSync(OUT, { recursive: true });
-fs.writeFileSync(path.join(OUT, 'bundle.json'), JSON.stringify(items));
+fs.writeFileSync(path.join(OUT, 'bundle.json'), JSON.stringify(items.map(({ supporting, related, ...it }) => it)));
 for (const it of items) console.log(String(it.words).padStart(5), it.category, it.slug, `(${it.excerpt.length} char description)`);

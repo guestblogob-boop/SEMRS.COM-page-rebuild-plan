@@ -22,6 +22,7 @@
    "find google keywords",
    "keyword lookup google"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -47,6 +48,7 @@
    "website redesign agency",
    "custom website redesign"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -72,6 +74,7 @@
    "seo company near me",
    "local seo near me"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -97,6 +100,7 @@
    "google ads agent",
    "agency google ads"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -117,11 +121,12 @@
   "supporting": [
    "email marketing campaign",
    "drip email campaign",
-   "average email campaign open rate",
    "email marketing drip campaigns",
    "email campaign design",
-   "email campaign manager"
+   "email campaign manager",
+   "automated email campaigns"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -147,6 +152,7 @@
    "chatgpt content marketing",
    "chatgpt and marketing"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -172,6 +178,7 @@
    "direct mail mortgage marketing",
    "direct mail marketing mortgage"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -197,6 +204,7 @@
    "aged final expense leads",
    "best final expense leads"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -222,6 +230,7 @@
    "dental seo expert",
    "dental seo marketing agency"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -247,6 +256,7 @@
    "advertising budget definition",
    "define advertising budget"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -272,6 +282,7 @@
    "fast business funding",
    "unsecured business funding"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -291,12 +302,13 @@
   "poolMatch": "technical seo",
   "supporting": [
    "technical seo agencies",
-   "technical seo checklist",
    "technical seo companies",
    "technical seo meaning",
    "technical seo means",
-   "technical seo com"
+   "technical seo com",
+   "on page technical seo"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -322,6 +334,7 @@
    "wordpress blog themes",
    "wordpress com blog"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -347,6 +360,7 @@
    "guaranteed google maps rankings",
    "google maps guaranteed ppc"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -372,6 +386,7 @@
    "ads management for facebook instagram",
    "instagram ad campaign cost"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -395,6 +410,7 @@
    "user generated content influencer marketing",
    "user generated content marketing examples"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -420,6 +436,7 @@
    "sales automation crm",
    "crm and sales automation"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -442,9 +459,10 @@
    "local advertising google",
    "google local business advertising",
    "local search advertising",
-   "local tv advertising costs",
-   "local advertising near me"
+   "local advertising near me",
+   "hyper local advertising"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -470,6 +488,7 @@
    "insurance lead generation",
    "health insurance lead generation"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -490,6 +509,7 @@
   "supporting": [
    "real estate listing marketing plan template"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -515,6 +535,7 @@
    "ecommerce seo keywords",
    "technical seo ecommerce"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -533,10 +554,10 @@
   "cpcUsd": 5.19,
   "poolMatch": "wordpress page builder",
   "supporting": [
-   "wordpress page builder plugin",
    "best wordpress page builders",
    "top 5 best drag and drop wordpress page builders 2023"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -562,6 +583,7 @@
    "local seo company",
    "seo local company"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -580,6 +602,7 @@
   "cpcUsd": 17.35,
   "poolMatch": "pinterest ad manager",
   "supporting": [],
+  "related": [],
   "st": "Written"
  },
  {
@@ -605,6 +628,7 @@
    "seo and content strategy",
    "linkedin content strategy"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -627,6 +651,7 @@
    "market research ai tools",
    "market research keywords"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -652,6 +677,7 @@
    "ecommerce digital marketing agency",
    "ecommerce ppc agency"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -677,6 +703,7 @@
    "digital marketing for financial advisors",
    "content marketing for financial advisors"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -702,6 +729,7 @@
    "dental digital marketing",
    "dental internet marketing"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -727,6 +755,7 @@
    "website designers cost",
    "cost to create a website"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -752,6 +781,7 @@
    "seo copywriting companies",
    "website copywriting seo"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -769,7 +799,15 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [],
+  "supporting": [
+   "woocommerce web hosting",
+   "woocommerce website",
+   "hostinger woocommerce",
+   "managed woocommerce hosting",
+   "woocommerce managed hosting",
+   "woocommerce website design"
+  ],
+  "related": [],
   "st": "Written",
   "note": "Focus keyword narrowed from \"woocommerce\" (volume shown is for woocommerce) so it does not auto-link every WooCommerce mention."
  },
@@ -796,6 +834,7 @@
    "local seo company",
    "seo local company"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -821,6 +860,7 @@
    "google ads agent",
    "agency google ads"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -841,6 +881,7 @@
   "supporting": [
    "promotional email marketing"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -866,6 +907,7 @@
    "seo for content writing",
    "freelance content writing"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -891,6 +933,7 @@
    "klaviyo email marketing & sms",
    "email and sms marketing marathi"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -916,6 +959,7 @@
    "digital marketing agency social media",
    "top social media marketing agencies"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -934,6 +978,7 @@
   "cpcUsd": 12.49,
   "poolMatch": "healthcare seo agency",
   "supporting": [],
+  "related": [],
   "st": "Written"
  },
  {
@@ -955,10 +1000,11 @@
    "ads on google cost",
    "instagram cost of advertising",
    "fb ads cost",
-   "cost for linkedin ads",
    "meta ads cost",
-   "manage instagram ads"
+   "manage instagram ads",
+   "facebook and instagram ads cost"
   ],
+  "related": [],
   "st": "Written"
  },
  {
@@ -979,9 +1025,9 @@
   "supporting": [
    "google latest algorithm update",
    "recent google algorithm update",
-   "google search algorithm update",
-   "google review algorithm"
+   "google search algorithm update"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1000,10 +1046,9 @@
   "cpcUsd": 22.43,
   "poolMatch": "cookie consent",
   "supporting": [
-   "onetrust cookie consent",
-   "one trust cookie consent",
    "cookie consent banner"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1022,10 +1067,9 @@
   "cpcUsd": 26.97,
   "poolMatch": "bing places",
   "supporting": [
-   "bing for places",
-   "bing places for business",
-   "bing places of business"
+   "bing places for business"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1045,12 +1089,9 @@
   "poolMatch": "linkedin ads",
   "supporting": [
    "linkedin ads library",
-   "linkedin ad library",
-   "linkedin ads management",
-   "linkedin job ad cost",
-   "cost for linkedin ads",
-   "linkedin ads cost per click"
+   "linkedin ads management"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1070,11 +1111,11 @@
   "poolMatch": "content pillar",
   "supporting": [
    "pillar content strategy",
-   "content pillar strategy",
    "pillar cluster content strategy",
    "content pillar marketing",
    "pillar content marketing strategy"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1093,10 +1134,12 @@
   "cpcUsd": 65.47,
   "poolMatch": "ai customer service",
   "supporting": [
-   "ai and customer service",
    "ai customer service agent",
-   "ai customer service software",
-   "merchant services customer service"
+   "ai customer service software"
+  ],
+  "related": [
+   "ai based customer segmentation",
+   "customer segmentation using ai"
   ],
   "st": "Planned"
  },
@@ -1120,6 +1163,7 @@
    "google utm parameter builder",
    "google utm parameters"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1139,10 +1183,22 @@
   "poolMatch": "financial advisor seo",
   "supporting": [
    "financial advisor leads",
-   "financial advisors linkedin",
    "advertising for financial advisors",
-   "local seo for financial advisors",
-   "financial marketing advisor"
+   "local seo for financial advisors"
+  ],
+  "related": [
+   "financial advisor lead generation",
+   "financial advisor lead generation services",
+   "best lead generation for financial advisors",
+   "lead generation companies for financial advisors",
+   "financial advisor leads for sale",
+   "lead lists for financial advisors",
+   "buying leads for financial advisors",
+   "qualified leads for financial advisors",
+   "digital advertising for financial advisors",
+   "free leads for financial advisors",
+   "exclusive financial advisor leads",
+   "best lead generation companies for financial advisors"
   ],
   "st": "Planned"
  },
@@ -1164,9 +1220,10 @@
   "supporting": [
    "home health care marketing",
    "home care marketing agency",
-   "marketing for home builders",
-   "home care marketing strategies",
-   "home loan marketing"
+   "home care marketing strategies"
+  ],
+  "related": [
+   "care home business insurance"
   ],
   "st": "Planned"
  },
@@ -1190,6 +1247,7 @@
    "customer lifetime value formula",
    "customer lifetime value calculation"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1208,12 +1266,14 @@
   "cpcUsd": 73.38,
   "poolMatch": "professional liability insurance",
   "supporting": [
-   "professional and liability insurance",
    "professional liability malpractice insurance",
-   "professional liability and malpractice insurance",
    "small business professional liability insurance",
    "best professional liability insurance for small business",
-   "professional liability insurance quotes small business"
+   "professional liability insurance quotes small business",
+   "cost of professional liability insurance for small business"
+  ],
+  "related": [
+   "professional liability for small business"
   ],
   "st": "Planned"
  },
@@ -1237,6 +1297,7 @@
    "find broken links",
    "test broken links"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1259,6 +1320,7 @@
    "site uptime monitoring",
    "website uptime monitoring software"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1281,6 +1343,7 @@
    "online telephone directory",
    "online tel directory"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1300,9 +1363,9 @@
   "poolMatch": "audience targeting",
   "supporting": [
    "google ads audience targeting",
-   "linkedin audience targeting",
-   "facebook ads audience targeting"
+   "linkedin audience targeting"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1321,10 +1384,9 @@
   "cpcUsd": 10.68,
   "poolMatch": "short form video",
   "supporting": [
-   "video short form",
-   "videos short form",
    "short form video platforms"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1343,6 +1405,7 @@
   "cpcUsd": 36.79,
   "poolMatch": "ai hallucinations",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1361,10 +1424,9 @@
   "cpcUsd": 14.08,
   "poolMatch": "ab testing",
   "supporting": [
-   "ab split testing",
-   "ab testing what is",
-   "vwo ab testing"
+   "ab split testing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1383,12 +1445,12 @@
   "cpcUsd": 112.67,
   "poolMatch": "seo for accounting firms",
   "supporting": [
-   "law firm seo firm",
-   "seo for legal firms",
-   "local seo firm",
-   "firm seo",
-   "attorney seo firm",
    "accounting firm seo company"
+  ],
+  "related": [
+   "accounting firm content writing company",
+   "accounting firm marketing plan sample",
+   "accounting firm content writing freelancer"
   ],
   "st": "Planned"
  },
@@ -1407,10 +1469,9 @@
   "cpcPkr": 3266,
   "cpcUsd": 11.66,
   "poolMatch": "lawyer directories",
-  "supporting": [
-   "wsba lawyer directory",
-   "washington state bar association lawyer directory",
-   "lso lawyer directory"
+  "supporting": [],
+  "related": [
+   "washington state bar association lawyer directory"
   ],
   "st": "Planned"
  },
@@ -1429,14 +1490,8 @@
   "cpcPkr": 6290,
   "cpcUsd": 22.46,
   "poolMatch": "tiktok ads cost",
-  "supporting": [
-   "tiktok ads manager",
-   "ads tiktok",
-   "ads manager tiktok",
-   "ads on google cost",
-   "cost for instagram ads",
-   "fb ads cost"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1455,12 +1510,12 @@
   "cpcUsd": 79.52,
   "poolMatch": "business bank account",
   "supporting": [
-   "chase bank business account",
-   "chase bank business checking account",
    "best business bank accounts",
-   "google my business account",
-   "tiktok business account",
-   "bank business loan"
+   "bank merchant account"
+  ],
+  "related": [
+   "bank alfalah merchant account",
+   "indusind bank merchant account"
   ],
   "st": "Planned"
  },
@@ -1480,6 +1535,7 @@
   "cpcUsd": 12.64,
   "poolMatch": "answer engine optimization",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1499,9 +1555,9 @@
   "poolMatch": "website forms",
   "supporting": [
    "free form builder for website",
-   "form website",
    "google forms website"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1524,6 +1580,7 @@
    "car review sites",
    "tech review sites"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1543,10 +1600,10 @@
   "poolMatch": "performance max",
   "supporting": [
    "google performance max",
-   "googles performance max",
    "performance max campaigns",
    "google performance max review"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1567,6 +1624,7 @@
   "supporting": [
    "personalized email marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1585,10 +1643,10 @@
   "cpcUsd": 18.98,
   "poolMatch": "ai for accountants",
   "supporting": [
-   "ai accountants",
    "ai replace accountants",
    "ai replacing accountants"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1607,10 +1665,9 @@
   "cpcUsd": 13.53,
   "poolMatch": "loyalty program",
   "supporting": [
-   "bath and body works loyalty program",
-   "chipotle loyalty program",
    "loyalty rewards program"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1629,12 +1686,26 @@
   "cpcUsd": 32.35,
   "poolMatch": "seo for insurance agencies",
   "supporting": [
-   "local seo agency",
-   "technical seo agencies",
-   "healthcare seo agency",
-   "dental seo agency",
-   "seo advertising agency",
-   "insurance broker seo"
+   "insurance marketing agency",
+   "advertising agency insurance",
+   "ad agency insurance",
+   "insurance pr agency",
+   "imo insurance agency",
+   "digital agency insurance"
+  ],
+  "related": [
+   "small business insurance agency",
+   "insurance lead generation agency",
+   "insurance agency marketing service",
+   "insurance ppc agency",
+   "insurance agency marketing services inc",
+   "leads for insurance agency",
+   "fmo insurance agency",
+   "paisano insurance agency",
+   "onviant insurance agency",
+   "small business insurance agency inc",
+   "small business insurance for home care agency",
+   "insurance agency marketing plan examples"
   ],
   "st": "Planned"
  },
@@ -1654,13 +1725,13 @@
   "cpcUsd": 8.25,
   "poolMatch": "google search console",
   "supporting": [
-   "google google search console",
    "google search console webmaster tools",
-   "webmaster tools google search console",
-   "google keyword search",
-   "keyword google search",
-   "google local search"
+   "google search console keyword research",
+   "keyword search console",
+   "google search console keyword planner",
+   "google search console verification wordpress"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1681,8 +1752,13 @@
   "supporting": [
    "criminal defense attorney marketing",
    "criminal defense lawyer marketing",
-   "marketing for criminal defense attorneys",
    "criminal defense seo"
+  ],
+  "related": [
+   "seo for criminal defense lawyers",
+   "seo for criminal defense attorneys",
+   "criminal defense law firm seo",
+   "criminal defense seo expert"
   ],
   "st": "Planned"
  },
@@ -1702,13 +1778,11 @@
   "cpcUsd": 18.19,
   "poolMatch": "tv advertising cost",
   "supporting": [
-   "google advertising cost",
-   "instagram cost of advertising",
-   "facebook advertising cost",
-   "fb advertising cost",
    "tv commercial advertising cost",
-   "cost for google advertising"
+   "local tv advertising costs",
+   "average cost of tv advertising"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1731,6 +1805,7 @@
    "invoice factoring service",
    "factoring and invoice discounting"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1749,10 +1824,10 @@
   "cpcUsd": 14.56,
   "poolMatch": "website heatmaps",
   "supporting": [
-   "heatmaps for website",
    "website heatmap google analytics",
    "heatmap website analytics"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1775,6 +1850,7 @@
    "local citation building",
    "local citation site"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1794,9 +1870,9 @@
   "poolMatch": "rich results test",
   "supporting": [
    "google rich results test",
-   "rich test results",
    "rich result test tool"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1814,11 +1890,8 @@
   "cpcPkr": 3445,
   "cpcUsd": 12.3,
   "poolMatch": "meta pixel",
-  "supporting": [
-   "meta pixels",
-   "pixel meta",
-   "pixels meta"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1844,6 +1917,11 @@
    "email marketing deliverability",
    "email deliverability specialist"
   ],
+  "related": [
+   "email deliverability agency",
+   "best email deliverability",
+   "email deliverability companies"
+  ],
   "st": "Planned"
  },
  {
@@ -1862,13 +1940,11 @@
   "cpcUsd": 21.08,
   "poolMatch": "ai for small business",
   "supporting": [
-   "small lending business",
-   "business grants for small business",
-   "small business insurance",
-   "business insurance for small business",
-   "business small insurance",
-   "insurance and small business"
+   "best ai for small business",
+   "ai solutions for small business",
+   "ai for small business marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1888,11 +1964,16 @@
   "poolMatch": "brand awareness",
   "supporting": [
    "brand name awareness",
-   "social media marketing for brand awareness",
-   "brand awareness social media marketing",
    "content marketing for brand awareness",
-   "brand awareness content marketing",
-   "brand awareness digital marketing"
+   "brand awareness digital marketing",
+   "digital brand awareness strategy"
+  ],
+  "related": [
+   "social media marketing for brand awareness",
+   "digital marketing strategy for brand awareness",
+   "increase brand awareness digital marketing",
+   "content marketing to increase brand awareness",
+   "digital marketing strategies to increase brand awareness"
   ],
   "st": "Planned"
  },
@@ -1912,11 +1993,10 @@
   "cpcUsd": 19.02,
   "poolMatch": "sec marketing rule",
   "supporting": [
-   "email marketing rules",
    "sec marketing rule 206 4 1",
-   "marketing rule sec",
    "sec marketing rule adopting release"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1935,11 +2015,9 @@
   "cpcUsd": 94.59,
   "poolMatch": "google ads for law firms",
   "supporting": [
-   "local service ads for law firms",
-   "law firm google ads",
-   "google ads management firm",
-   "google ads marketing firm"
+   "local service ads for law firms"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -1958,12 +2036,18 @@
   "cpcUsd": 18.85,
   "poolMatch": "roi in digital marketing",
   "supporting": [
+   "roi in digital marketing",
    "email marketing roi",
    "roi online marketing",
    "email marketing roi statistics",
    "dental marketing roi",
-   "roi online marketing agency",
-   "email marketing roi 2022"
+   "roi online marketing agency"
+  ],
+  "related": [
+   "roi strategies in digital marketing",
+   "best marketing roi for small business",
+   "digital marketing strategies and its roi",
+   "selling roi marketing services for small business"
   ],
   "st": "Planned"
  },
@@ -1986,8 +2070,9 @@
    "domain name services",
    "dns domain name server",
    "domain name search",
-   "wordpress domain name cost",
-   "wordpress free domain name",
+   "wordpress free domain name"
+  ],
+  "related": [
    "free domain name and hosting for wordpress"
   ],
   "st": "Planned"
@@ -2008,12 +2093,16 @@
   "cpcUsd": 183.99,
   "poolMatch": "working capital business loan",
   "supporting": [
-   "business loans",
-   "loan business loan",
-   "business capital loans",
-   "business loan capital",
    "working capital loans for small business",
-   "capital one small business loan"
+   "small business working capital",
+   "working capital loans for startups",
+   "working capital loan for new business",
+   "best working capital loans for small business",
+   "short term business loans working capital"
+  ],
+  "related": [
+   "small business working capital line of credit",
+   "business working capital line of credit"
   ],
   "st": "Planned"
  },
@@ -2035,9 +2124,9 @@
   "supporting": [
    "schema markup validation",
    "schema markup language",
-   "schema markup checker",
-   "local business schema markup"
+   "schema markup checker"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2056,10 +2145,9 @@
   "cpcUsd": 3.48,
   "poolMatch": "apple business connect",
   "supporting": [
-   "apple connect business",
-   "apple maps business connect",
-   "business connect apple maps"
+   "apple maps business connect"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2080,10 +2168,9 @@
   "supporting": [
    "return on ad spend formula",
    "roas return on ad spend",
-   "calculate return on ad spend",
-   "monthly ad spend",
-   "ad spend allocation"
+   "calculate return on ad spend"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2102,11 +2189,12 @@
   "cpcUsd": 11.38,
   "poolMatch": "drip email",
   "supporting": [
-   "drip email campaign",
    "drip email marketing",
-   "email marketing drip campaigns",
-   "email drip campaign best practices",
    "drip email pricing",
+   "mortgage email drip campaigns"
+  ],
+  "related": [
+   "email drip campaign best practices",
    "apa itu email drip campaigns"
   ],
   "st": "Planned"
@@ -2127,10 +2215,22 @@
   "cpcUsd": 27.88,
   "poolMatch": "ai for law firms",
   "supporting": [
-   "law firm seo firm",
    "law firms using ai",
-   "ai software for law firms",
-   "law firms ai"
+   "ai software for law firms"
+  ],
+  "related": [
+   "law firm seo services",
+   "law firm seo companies",
+   "law firm seo expert",
+   "best seo for law firms",
+   "seo agency for law firms",
+   "law firm seo consultant",
+   "local seo services for law firms",
+   "law firm seo specialist",
+   "personal injury law firm seo",
+   "seo for small law firms",
+   "best law firm seo agencies",
+   "dallas law firm seo"
   ],
   "st": "Planned"
  },
@@ -2154,6 +2254,7 @@
    "calculate the net promoter score",
    "calculating the net promoter score"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2172,12 +2273,9 @@
   "cpcUsd": 18.03,
   "poolMatch": "insurance agent website",
   "supporting": [
-   "leads for insurance agents",
-   "advertising for insurance agents",
-   "life insurance websites for agents",
-   "insurance agent prospecting",
-   "insurance leads website"
+   "life insurance websites for agents"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2200,6 +2298,7 @@
    "create xml sitemap",
    "make xml sitemap"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2222,6 +2321,7 @@
    "chiropractic marketing companies",
    "chiropractic internet marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2239,11 +2339,8 @@
   "cpcPkr": 1810,
   "cpcUsd": 6.46,
   "poolMatch": "privacy policy",
-  "supporting": [
-   "privacy policy privacy policy",
-   "and privacy policy",
-   "privacy policy privacy"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2261,14 +2358,8 @@
   "cpcPkr": 6699,
   "cpcUsd": 23.93,
   "poolMatch": "linkedin ads cost",
-  "supporting": [
-   "linkedin ads library",
-   "linkedin ad library",
-   "linkedin ads management",
-   "ads on google cost",
-   "cost for instagram ads",
-   "fb ads cost"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2287,13 +2378,9 @@
   "cpcUsd": 11.25,
   "poolMatch": "google business profile suspended",
   "supporting": [
-   "google my business profile",
-   "business profiles google",
-   "google business my business",
-   "my business profile",
-   "google business profile create",
-   "my google business profile"
+   "google business profile suspended suspicious activity"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2312,12 +2399,21 @@
   "cpcUsd": 102.01,
   "poolMatch": "short term business loan",
   "supporting": [
-   "business loans",
-   "loan business loan",
-   "business loan terms",
    "short term business funding",
    "short term business lending",
-   "small business term loans"
+   "small business short term loans",
+   "best short term business loans",
+   "short term business financing",
+   "fast short term business loans"
+  ],
+  "related": [
+   "small business short term disability insurance",
+   "short term unsecured business loans",
+   "short term disability insurance for small business owners",
+   "short term business line of credit",
+   "small business short term disability",
+   "short term business liability insurance",
+   "short term insurance leads"
   ],
   "st": "Planned"
  },
@@ -2339,7 +2435,9 @@
   "supporting": [
    "google discover widget",
    "google discover app",
-   "google discover feed",
+   "google discover feed"
+  ],
+  "related": [
    "google keyword planner discover new keywords"
   ],
   "st": "Planned"
@@ -2364,6 +2462,7 @@
    "google ads geo targeting",
    "facebook geo targeting"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2383,9 +2482,9 @@
   "poolMatch": "email subject lines",
   "supporting": [
    "business email subject lines",
-   "subject line of the email",
    "sales email subject lines"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2404,13 +2503,9 @@
   "cpcUsd": 12.22,
   "poolMatch": "ai website builder",
   "supporting": [
-   "free ai website builder",
-   "ai website builder free",
-   "ai website redesign",
-   "ai chatbot website",
-   "chatbot ai website",
-   "website ai chatbot"
+   "free ai website builder"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2428,11 +2523,8 @@
   "cpcPkr": 11313,
   "cpcUsd": 40.4,
   "poolMatch": "customer feedback survey",
-  "supporting": [
-   "boots customer feedback survey",
-   "kroger customer feedback survey",
-   "kroger customer survey feedback"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2451,11 +2543,21 @@
   "cpcUsd": 15.08,
   "poolMatch": "mortgage broker seo",
   "supporting": [
-   "insurance broker seo",
-   "mortgage broker marketing",
-   "seo for mortgage brokers",
-   "mortgage broker advertising",
-   "mortgage seo"
+   "mortgage broker advertising"
+  ],
+  "related": [
+   "facebook advertising for mortgage brokers",
+   "digital marketing for mortgage brokers",
+   "marketing ideas for mortgage brokers",
+   "mortgage broker marketing plan example",
+   "marketing strategies for mortgage brokers",
+   "automated marketing for mortgage brokers",
+   "best marketing for mortgage brokers",
+   "direct mail marketing for mortgage brokers",
+   "facebook marketing for mortgage brokers",
+   "marketing tools for mortgage brokers",
+   "mortgage broker marketing plan",
+   "mortgage broker marketing solutions"
   ],
   "st": "Planned"
  },
@@ -2476,7 +2578,9 @@
   "poolMatch": "ssl certificate",
   "supporting": [
    "ssl digital certificate",
-   "free ssl certificate",
+   "free ssl certificate"
+  ],
+  "related": [
    "let's encrypt ssl certificate"
   ],
   "st": "Planned"
@@ -2498,9 +2602,9 @@
   "poolMatch": "legal intake",
   "supporting": [
    "legal intake services",
-   "legal aid intake",
-   "intake legal"
+   "legal aid intake"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2521,6 +2625,7 @@
   "supporting": [
    "nap consistency checker"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2539,12 +2644,26 @@
   "cpcUsd": 8.55,
   "poolMatch": "facebook ads cost",
   "supporting": [
-   "ads on google cost",
-   "cost for instagram ads",
    "facebook ads how much",
-   "facebook advertising cost",
    "facebook ads price",
-   "facebook ads fee"
+   "facebook ads fee",
+   "facebook ads charges",
+   "facebook ads cost estimate",
+   "facebook ads cost per 1000 impressions"
+  ],
+  "related": [
+   "facebook ads price list",
+   "cpm facebook ads",
+   "facebook ads cost per impression",
+   "click rate facebook ads",
+   "facebook ads credit card charge",
+   "facebook sponsored ads cost",
+   "facebook ads cost per month",
+   "average click rate facebook ads",
+   "cpc facebook ads",
+   "facebook ads cost per day",
+   "minimum budget for facebook ads",
+   "average cost of facebook ads"
   ],
   "st": "Planned"
  },
@@ -2564,10 +2683,9 @@
   "cpcUsd": 3.61,
   "poolMatch": "robots txt",
   "supporting": [
-   "* robots txt",
-   "robots txt robots txt",
    "checking robots txt"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2590,6 +2708,7 @@
    "revenue based financing rbf",
    "revenue based financing lenders"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2608,12 +2727,9 @@
   "cpcUsd": 39.3,
   "poolMatch": "conversion tracking",
   "supporting": [
-   "google ads conversion tracking",
-   "google ads conversions tracking",
-   "google ads offline conversion tracking",
-   "offline conversion tracking google ads",
-   "google offline conversion tracking"
+   "google ads conversion tracking"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2636,8 +2752,12 @@
    "email newsletter service",
    "email newsletter best practices",
    "free email newsletter service",
+   "email newsletter writing service",
+   "email newsletter writing"
+  ],
+  "related": [
    "best free email newsletter service",
-   "email newsletter writing service"
+   "best email newsletter services"
   ],
   "st": "Planned"
  },
@@ -2657,13 +2777,10 @@
   "cpcUsd": 51.38,
   "poolMatch": "ai email marketing",
   "supporting": [
-   "email marketing",
-   "email marketing softwares",
-   "email marketing service",
-   "ai tools for marketing",
-   "email marketing jobs",
-   "email marketing agency"
+   "ai email automation",
+   "ai email marketing tools"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2685,10 +2802,9 @@
    "conversion rate optimization marketing",
    "conversion rate optimization agencies",
    "conversion rate optimization services",
-   "conversion optimization strategy",
-   "google conversion rates",
-   "adwords conversion rate"
+   "conversion optimization strategy"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2710,6 +2826,7 @@
    "marketing for bookkeeping business",
    "bookkeeping for marketing agencies"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2728,10 +2845,9 @@
   "cpcUsd": 4.93,
   "poolMatch": "website footer",
   "supporting": [
-   "footer in a website",
-   "footer of the website",
    "website footer design"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2750,12 +2866,9 @@
   "cpcUsd": 25.56,
   "poolMatch": "voice search optimization",
   "supporting": [
-   "keyword search optimization",
-   "local search optimization",
-   "voice search optimization in digital marketing",
-   "maps search optimization",
-   "local search and optimization"
+   "voice search optimization in digital marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2774,13 +2887,14 @@
   "cpcUsd": 21.68,
   "poolMatch": "local seo audit",
   "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
+   "gmb everywhere gbp audit for local seo",
+   "gmb audit for local seo",
+   "gbp audit for local seo",
+   "local seo audit service",
+   "local search audit",
+   "local seo website audit"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2799,11 +2913,9 @@
   "cpcUsd": 43.6,
   "poolMatch": "law firm social media",
   "supporting": [
-   "social media management firms",
-   "social media marketing for law firms",
-   "law firms on social media",
-   "law firms and social media"
+   "social media marketing for law firms"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2822,12 +2934,26 @@
   "cpcUsd": 12.12,
   "poolMatch": "wordpress website cost",
   "supporting": [
-   "wordpress website",
-   "wordpress com website",
-   "wordpress blog website",
-   "wordpress website maker",
-   "wordpress website hosting",
-   "wordpress website templates"
+   "wordpress website hosting cost",
+   "wordpress website development cost",
+   "website marketing cost",
+   "wordpress website design cost",
+   "dynamic website cost",
+   "cost of redesigning a website"
+  ],
+  "related": [
+   "e commerce website development cost",
+   "website design costs for small business",
+   "professional website design cost",
+   "low cost website design company",
+   "cost for website design and development",
+   "basic website design cost",
+   "simple website design cost",
+   "average cost of website development",
+   "1 page website cost",
+   "cost to have a website built",
+   "average cost to create a website",
+   "wordpress website maintenance cost"
   ],
   "st": "Planned"
  },
@@ -2848,9 +2974,9 @@
   "poolMatch": "lookalike audiences",
   "supporting": [
    "facebook lookalike audiences",
-   "fb lookalike audience",
-   "facebook audience lookalike"
+   "fb lookalike audience"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2873,6 +2999,7 @@
    "faq web page design",
    "faq page examples"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2893,11 +3020,9 @@
   "supporting": [
    "best ai search engine",
    "free ai search engine",
-   "local search engine",
-   "keyword search engine",
-   "ai driven search engine",
-   "search engine agency"
+   "ai driven search engine"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2916,11 +3041,9 @@
   "cpcUsd": 10.81,
   "poolMatch": "referral program",
   "supporting": [
-   "referral program amazon",
-   "business referral program",
-   "samsung referral program",
-   "life insurance referral program"
+   "business referral program"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2939,13 +3062,10 @@
   "cpcUsd": 10.81,
   "poolMatch": "insurance facebook ads",
   "supporting": [
-   "facebook ads how much",
-   "facebook ads price",
-   "facebook ads fee",
-   "remarketing on facebook ads",
-   "remarketing with facebook ads",
-   "ads price on facebook"
+   "car insurance facebook ads",
+   "facebook ads for life insurance"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2968,6 +3088,7 @@
    "network speed test website",
    "wifi speed test website"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -2986,13 +3107,10 @@
   "cpcUsd": 47.4,
   "poolMatch": "bookkeeping for small business",
   "supporting": [
-   "small lending business",
-   "business grants for small business",
-   "small business insurance",
-   "business insurance for small business",
-   "business small insurance",
-   "insurance and small business"
+   "bookkeeping services for small business",
+   "bookkeeping help for small business"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3011,10 +3129,10 @@
   "cpcUsd": 2.93,
   "poolMatch": "meta description",
   "supporting": [
-   "yoast meta description",
    "meta description example",
    "meta description generator"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3033,13 +3151,11 @@
   "cpcUsd": 14.71,
   "poolMatch": "local business schema",
   "supporting": [
-   "google business local",
-   "seo local business",
-   "local seo for business",
-   "seo for local business",
-   "local business marketing",
-   "local business schema generator"
+   "local business schema generator",
+   "local business schema markup",
+   "schema org local business"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3058,12 +3174,17 @@
   "cpcUsd": 10.58,
   "poolMatch": "real estate social media marketing",
   "supporting": [
+   "real estate social media marketing",
    "social media marketing for real estate agents",
    "real estate social media manager",
-   "social media manager for real estate",
    "social media management for real estate agents",
    "real estate social media marketing companies",
    "real estate social media marketing packages"
+  ],
+  "related": [
+   "social media manager for real estate agents",
+   "best social media management for real estate",
+   "real estate social media marketing plan template"
   ],
   "st": "Planned"
  },
@@ -3083,13 +3204,10 @@
   "cpcUsd": 7.85,
   "poolMatch": "seo competitor analysis",
   "supporting": [
-   "seo keyword analysis",
-   "seo analysis competitors",
-   "keyword competitor analysis",
-   "local seo analysis",
    "competitor analysis seo report",
-   "competitor seo research"
+   "free seo competitor analysis"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3108,13 +3226,10 @@
   "cpcUsd": 20.81,
   "poolMatch": "radio advertising cost",
   "supporting": [
-   "google advertising cost",
-   "instagram cost of advertising",
-   "facebook advertising cost",
-   "fb advertising cost",
-   "cost for google advertising",
-   "online advertising costs"
+   "average cost of radio advertising",
+   "local radio advertising costs"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3134,9 +3249,9 @@
   "poolMatch": "contact page",
   "supporting": [
    "contact us page",
-   "website contact us page",
-   "contact us website pages"
+   "website contact us page"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3159,6 +3274,7 @@
    "click fraud protection software",
    "click fraud software"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3177,12 +3293,21 @@
   "cpcUsd": 21.18,
   "poolMatch": "cold email agency",
   "supporting": [
+   "cold email agency",
    "cold email platform",
    "cold email marketing",
    "cold email campaign",
    "cold email marketing agency",
-   "cold email lead generation",
-   "best cold email platform"
+   "cold email lead generation"
+  ],
+  "related": [
+   "best cold email platform",
+   "cold email strategy",
+   "cold email marketing services",
+   "cold email automation tool",
+   "cold email automation software",
+   "cold email b2b",
+   "cold email for digital marketing agency"
   ],
   "st": "Planned"
  },
@@ -3203,11 +3328,9 @@
   "poolMatch": "ai agents",
   "supporting": [
    "intelligent agent in ai",
-   "ai intelligent agent",
-   "ai agents examples",
-   "ai customer service agent",
-   "ai real estate agent"
+   "ai agents examples"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3230,6 +3353,7 @@
    "lead magnet funnel",
    "lead magnet landing page"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3247,10 +3371,11 @@
   "cpcPkr": 8654,
   "cpcUsd": 30.91,
   "poolMatch": "financial planner leads",
-  "supporting": [
-   "financial advisor leads",
-   "financial advice leads",
-   "financial planning leads"
+  "supporting": [],
+  "related": [
+   "digital marketing for financial planners",
+   "financial planner search engine marketing",
+   "marketing agency for financial planners"
   ],
   "st": "Planned"
  },
@@ -3270,12 +3395,17 @@
   "cpcUsd": 12.58,
   "poolMatch": "google maps ranking",
   "supporting": [
-   "google maps reviews",
-   "google maps seo",
-   "seo maps google",
-   "keyword rankings on google",
-   "feedback google maps",
-   "google maps my reviews"
+   "google maps ranking check",
+   "local map ranking",
+   "google maps ranking service",
+   "seo google maps ranking",
+   "improve google maps ranking",
+   "increase google maps ranking"
+  ],
+  "related": [
+   "boost google maps ranking",
+   "google maps ranking pdg world marketing",
+   "legiit google maps ranking"
   ],
   "st": "Planned"
  },
@@ -3295,12 +3425,26 @@
   "cpcUsd": 85.61,
   "poolMatch": "group health insurance for small business",
   "supporting": [
-   "small business insurance",
-   "business insurance for small business",
-   "business small insurance",
-   "insurance and small business",
-   "small business and insurance",
-   "small business gl insurance"
+   "small company group health insurance",
+   "business group health insurance",
+   "group health insurance for business owners",
+   "group health insurance plans for small business",
+   "group health insurance coverage small business",
+   "group health insurance for small business owners"
+  ],
+  "related": [
+   "group health insurance for llc",
+   "group health insurance leads",
+   "best group health insurance for small business",
+   "group health insurance quotes for small business",
+   "best small business group health insurance plans",
+   "cheap group health insurance small business",
+   "cost of group health insurance small business",
+   "affordable group health insurance small business",
+   "average cost group health insurance small business",
+   "getting group health insurance small business",
+   "small group health insurance leads",
+   "buy group health insurance leads"
   ],
   "st": "Planned"
  },
@@ -3322,11 +3466,11 @@
   "supporting": [
    "local seo wordpress",
    "technical seo wordpress",
-   "technical seo for wordpress",
-   "seo local wordpress",
-   "wordpress technical seo",
-   "best wordpress hosting for seo"
+   "best wordpress hosting for seo",
+   "wordpress seo services for lawyers",
+   "wordpress local seo premium"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3345,13 +3489,10 @@
   "cpcUsd": 75.47,
   "poolMatch": "immigration lawyer marketing",
   "supporting": [
-   "seo marketing for lawyers",
-   "lawyer seo marketing",
-   "injury lawyer marketing",
    "seo for immigration lawyers",
-   "marketing for immigration lawyers",
-   "content marketing for lawyers"
+   "digital marketing for immigration lawyers"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3370,12 +3511,16 @@
   "cpcUsd": 4.73,
   "poolMatch": "ecommerce website homepage design",
   "supporting": [
-   "ecommerce website themes",
-   "ecommerce homepage design",
-   "website design prices",
-   "website footer design",
-   "blog website design",
-   "ecommerce website costs"
+   "ecommerce website homepage design",
+   "ecommerce website design cost",
+   "ecommerce website design price",
+   "low cost ecommerce website design",
+   "ecommerce website design for small business"
+  ],
+  "related": [
+   "ecommerce web design cost",
+   "ecommerce web design pricing",
+   "ecommerce site design cost"
   ],
   "st": "Planned"
  },
@@ -3395,13 +3540,14 @@
   "cpcUsd": 33.56,
   "poolMatch": "ecommerce ppc services",
   "supporting": [
-   "ecommerce ppc agency",
+   "ecommerce ppc services",
    "ecommerce ppc management",
    "ecommerce ppc management services",
    "ecommerce ppc management company",
    "ecommerce ppc management agency",
    "ecommerce ppc strategy"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3420,13 +3566,9 @@
   "cpcUsd": 7.08,
   "poolMatch": "social media policy",
   "supporting": [
-   "sprout social social media",
-   "social media management",
-   "social media mgmt",
-   "social media and management",
-   "social media plans",
-   "businesses in social media"
+   "social media policy examples"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3445,10 +3587,9 @@
   "cpcUsd": 6.66,
   "poolMatch": "ai bias",
   "supporting": [
-   "bias in ai",
-   "bias ai",
    "ai bias examples"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3467,10 +3608,9 @@
   "cpcUsd": 25.33,
   "poolMatch": "customer onboarding",
   "supporting": [
-   "onboarding a customer",
-   "onboarding of customers",
    "customer onboarding process"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3489,12 +3629,10 @@
   "cpcUsd": 14.52,
   "poolMatch": "insurance agency reviews",
   "supporting": [
-   "insurance seo agency",
-   "tgs insurance agency reviews",
-   "trustage insurance agency reviews",
-   "prime time insurance agency google reviews",
-   "insurance marketing agency",
-   "insurance agency marketing"
+   "prime time insurance agency google reviews"
+  ],
+  "related": [
+   "sales talent agency google reviews"
   ],
   "st": "Planned"
  },
@@ -3515,9 +3653,9 @@
   "poolMatch": "break even roas",
   "supporting": [
    "break even roas calculator",
-   "break even roas formula",
-   "roas break even calculator"
+   "break even roas formula"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3536,13 +3674,10 @@
   "cpcUsd": 10.91,
   "poolMatch": "local seo for plumbers",
   "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
+   "local plumber seo agency",
+   "local marketing for plumbers"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3561,10 +3696,10 @@
   "cpcUsd": 3.98,
   "poolMatch": "image seo",
   "supporting": [
-   "images and seo",
    "seo image optimization",
    "image optimisation for seo"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3583,13 +3718,9 @@
   "cpcUsd": 64.24,
   "poolMatch": "business insurance for sole proprietorship",
   "supporting": [
-   "insurance for sole trader business",
-   "business liability insurance for sole proprietor",
-   "small business insurance for sole proprietor",
-   "best business insurance for sole proprietor",
-   "best business insurance for sole trader",
-   "small business insurance sole trader"
+   "health insurance for sole proprietorship business"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3608,12 +3739,26 @@
   "cpcUsd": 9.64,
   "poolMatch": "seo services for real estate",
   "supporting": [
-   "real estate marketing",
-   "real estate and marketing",
    "real estate branding",
+   "seo services for real estate",
    "real estate seo company",
    "real estate seo agency",
-   "local seo for real estate"
+   "local seo for real estate",
+   "local seo for real estate agents"
+  ],
+  "related": [
+   "wordpress real estate templates",
+   "real estate lead generation strategies",
+   "wordpress real estate",
+   "small business real estate loans",
+   "real estate seo marketing",
+   "business line of credit for real estate",
+   "content writing for real estate",
+   "real estate ppc agency",
+   "real estate creative agency",
+   "unsecured business line of credit for real estate investors",
+   "business line of credit secured by real estate",
+   "small business loan for real estate investment"
   ],
   "st": "Planned"
  },
@@ -3633,10 +3778,9 @@
   "cpcUsd": 3.98,
   "poolMatch": "call to action",
   "supporting": [
-   "action to call",
-   "call to action cta",
-   "call_to_action"
+   "call to action cta"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3659,6 +3803,7 @@
    "hreflang tags",
    "hreflang seo"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3677,6 +3822,7 @@
   "cpcUsd": 15.29,
   "poolMatch": "demand gen campaigns",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3697,10 +3843,24 @@
   "supporting": [
    "digital video marketing",
    "video content marketing",
-   "video and content marketing",
    "social video marketing",
    "social media video marketing",
-   "social media and video marketing"
+   "real estate video marketing",
+   "online video marketing"
+  ],
+  "related": [
+   "facebook video marketing",
+   "video marketing for small business",
+   "dental video marketing",
+   "tiktok video marketing",
+   "video content marketing strategy",
+   "video content marketing agency",
+   "video content marketing companies",
+   "digital video marketing agency",
+   "video marketing for real estate agents",
+   "real estate video marketing services",
+   "video content marketing services",
+   "linkedin video marketing"
   ],
   "st": "Planned"
  },
@@ -3720,6 +3880,7 @@
   "cpcUsd": 63.46,
   "poolMatch": "ai training for employees",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3741,6 +3902,7 @@
    "buyer persona meaning",
    "buyer persona marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3759,12 +3921,9 @@
   "cpcUsd": 9.42,
   "poolMatch": "insurance referral program",
   "supporting": [
-   "referral program amazon",
-   "business referral program",
-   "samsung referral program",
-   "life insurance referral program",
-   "insurance lead programs"
+   "life insurance referral program"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3782,14 +3941,8 @@
   "cpcPkr": 2500,
   "cpcUsd": 8.93,
   "poolMatch": "local seo for restaurants",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3808,12 +3961,26 @@
   "cpcUsd": 23.25,
   "poolMatch": "website redesign cost",
   "supporting": [
-   "website redesign services",
-   "ai website redesign",
-   "website development cost",
-   "cost of a website development",
-   "website redesign agency",
-   "ecommerce website costs"
+   "redesign website seo",
+   "website redesign quote",
+   "affordable website redesign",
+   "wordpress website redesign",
+   "ux website redesign",
+   "average website redesign cost"
+  ],
+  "related": [
+   "best website redesign services",
+   "b2b website redesign",
+   "website redesign price",
+   "redesign company website",
+   "website redesign service agency",
+   "website redesign expert",
+   "website redesign specialists",
+   "healthcare website redesign",
+   "nonprofit website redesign",
+   "drupal website redesign",
+   "professional website redesign",
+   "nasa website redesign"
   ],
   "st": "Planned"
  },
@@ -3833,12 +4000,13 @@
   "cpcUsd": 16.44,
   "poolMatch": "freelance wordpress developer",
   "supporting": [
-   "freelancer wordpress developer",
-   "freelance wordpress designers",
-   "wordpress website developer",
-   "wordpress web developer",
-   "upwork wordpress developer",
-   "wordpress developer services"
+   "freelance wordpress web developer"
+  ],
+  "related": [
+   "freelance web developer pricing",
+   "freelance web developer cost",
+   "freelance web developer charges",
+   "average cost freelance web developer"
   ],
   "st": "Planned"
  },
@@ -3858,13 +4026,11 @@
   "cpcUsd": 14.35,
   "poolMatch": "no collateral business loan",
   "supporting": [
-   "business loans",
-   "loan business loan",
-   "business loans without collateral",
-   "business loans no credit check",
-   "no doc business loans",
-   "business loan with collateral"
+   "small business loans no collateral",
+   "startup business loans no collateral",
+   "business line of credit no collateral"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3884,9 +4050,9 @@
   "poolMatch": "search intent",
   "supporting": [
    "search intent in seo",
-   "search intent seo",
    "types of search intent"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3905,12 +4071,26 @@
   "cpcUsd": 26.23,
   "poolMatch": "real estate email marketing",
   "supporting": [
-   "email marketing",
    "real estate marketing",
-   "real estate and marketing",
-   "real marketing",
    "real estate marketing agency",
-   "real estate digital marketing"
+   "real estate digital marketing",
+   "real estate marketing strategies",
+   "real estate marketing services",
+   "real estate marketing companies"
+  ],
+  "related": [
+   "real estate marketing firms",
+   "real estate digital marketing agency",
+   "digital marketing for real estate agents",
+   "real estate digital marketing services",
+   "real estate marketing materials",
+   "marketing strategies for real estate agents",
+   "marketing automation real estate",
+   "real estate content marketing",
+   "online real estate marketing",
+   "email marketing for real estate agents",
+   "sample real estate marketing plan",
+   "real estate marketing postcards"
   ],
   "st": "Planned"
  },
@@ -3930,11 +4110,9 @@
   "cpcUsd": 18.52,
   "poolMatch": "google ads vs facebook ads",
   "supporting": [
-   "google vs facebook ads",
-   "facebook ads vs google",
-   "facebook ads vs google adwords",
-   "facebook and google ads agency"
+   "facebook ads vs google adwords"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3953,13 +4131,9 @@
   "cpcUsd": 31.16,
   "poolMatch": "email list building",
   "supporting": [
-   "email list for marketing",
-   "purchase email lists",
-   "buying email lists",
-   "b2b email lists",
-   "email list service",
-   "email list segmentation"
+   "email list building strategies"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -3978,10 +4152,9 @@
   "cpcUsd": 19.28,
   "poolMatch": "ai for restaurants",
   "supporting": [
-   "ai restaurant",
-   "ai in restaurants",
    "ai in restaurant industry"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4000,12 +4173,26 @@
   "cpcUsd": 5.48,
   "poolMatch": "marketing plan template",
   "supporting": [
-   "marketing plan example",
-   "sample marketing plan",
    "marketing plan template examples",
-   "marketing plan format",
    "sample marketing plan template",
-   "marketing plan layout"
+   "content plan template",
+   "media plan template",
+   "digital plan template",
+   "marketing plan template free"
+  ],
+  "related": [
+   "social media plan template",
+   "social media marketing plan template",
+   "social marketing plan template",
+   "social content plan template",
+   "social media ads plan template",
+   "campaign plan template",
+   "digital marketing plan template",
+   "marketing plan template excel",
+   "strategic marketing plan template",
+   "marketing plan and strategy template",
+   "marketing campaign plan template",
+   "product launch plan template"
   ],
   "st": "Planned"
  },
@@ -4024,11 +4211,8 @@
   "cpcPkr": 7553,
   "cpcUsd": 26.98,
   "poolMatch": "google ads for insurance agents",
-  "supporting": [
-   "google ads agent",
-   "google ads for real estate agents",
-   "insurance google ads"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4047,12 +4231,20 @@
   "cpcUsd": 6.79,
   "poolMatch": "local seo pack",
   "supporting": [
-   "local pack seo",
+   "local seo pack",
    "local pack ranking",
-   "local pack rankings",
    "google my business local pack",
    "local pack results",
-   "local 3 pack seo"
+   "local 3 pack seo",
+   "local seo map pack"
+  ],
+  "related": [
+   "local 3 pack google",
+   "google local pack ranking",
+   "google local pack services",
+   "local pack listings",
+   "google 3 pack local ranking",
+   "optimize for google local 3 pack"
   ],
   "st": "Planned"
  },
@@ -4076,6 +4268,20 @@
    "direct mail postage cost",
    "usps every door direct mail cost"
   ],
+  "related": [
+   "direct mail automation platform",
+   "direct mail automation software",
+   "direct mail mortgage protection leads",
+   "best direct mail automation software",
+   "direct mail insurance leads",
+   "direct mail automation tool",
+   "direct mail medicare leads",
+   "aged direct mail leads",
+   "direct mail annuity leads",
+   "direct mail mortgage leads",
+   "direct mail leads life insurance",
+   "best final expense direct mail leads"
+  ],
   "st": "Planned"
  },
  {
@@ -4094,6 +4300,7 @@
   "cpcUsd": 2.06,
   "poolMatch": "eeat",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4113,11 +4320,25 @@
   "poolMatch": "one page website",
   "supporting": [
    "one page site",
-   "website page navigation",
    "one page website design",
    "free one page website",
-   "one page landing page",
-   "one page portfolio website"
+   "one page portfolio website",
+   "simple one page website",
+   "build a one page website"
+  ],
+  "related": [
+   "marketing plan one page",
+   "one page web design",
+   "one page template wordpress",
+   "one page wordpress",
+   "one page website wordpress",
+   "one page scrolling website",
+   "one page ecommerce website",
+   "best one page website",
+   "one page website hosting",
+   "one page marketing template",
+   "one page marketing plan example",
+   "one page marketing plan sample"
   ],
   "st": "Planned"
  },
@@ -4139,9 +4360,9 @@
   "supporting": [
    "plastic surgery marketing agency",
    "plastic surgery digital marketing",
-   "plastic surgery internet marketing",
-   "oral surgery marketing"
+   "plastic surgery internet marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4160,12 +4381,26 @@
   "cpcUsd": 17.45,
   "poolMatch": "start up business loans",
   "supporting": [
-   "business loans",
-   "loan business loan",
    "loans for start up businesses",
-   "business loans for start up",
-   "business loans for start up business",
-   "small business start up loans"
+   "small business start up loans",
+   "start up business credit cards",
+   "new business start up loans",
+   "start up business finance",
+   "financing for start up business"
+  ],
+  "related": [
+   "bad credit business start up loans",
+   "start up business loan by indian government",
+   "start up small business funding",
+   "bank loan for business start up",
+   "start up loans company",
+   "get a start up business loan",
+   "unsecured start up business loans",
+   "sba loan for start up business",
+   "fnb start up business loans",
+   "start up business line of credit",
+   "personal loan for business start up",
+   "start up business loans government"
   ],
   "st": "Planned"
  },
@@ -4185,13 +4420,9 @@
   "cpcUsd": 10.13,
   "poolMatch": "local seo checklist",
   "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
+   "local seo audit checklist"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4210,11 +4441,9 @@
   "cpcUsd": 3.11,
   "poolMatch": "tiktok ads",
   "supporting": [
-   "tiktok ads manager",
-   "ads tiktok",
-   "ads manager tiktok",
-   "cost of tiktok ads"
+   "tiktok ads manager"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4233,12 +4462,11 @@
   "cpcUsd": 2.33,
   "poolMatch": "tiktok for business",
   "supporting": [
-   "tiktok business",
    "tiktok business account",
-   "business tiktok",
    "tiktok advertising for small business",
    "tiktok marketing for small business"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4256,14 +4484,8 @@
   "cpcPkr": 5089,
   "cpcUsd": 18.18,
   "poolMatch": "ai chatbot for website",
-  "supporting": [
-   "ai website redesign",
-   "ai chatbot website",
-   "chatbot ai website",
-   "website ai chatbot",
-   "ai writing website",
-   "ai website writing"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4283,9 +4505,9 @@
   "poolMatch": "whatsapp business",
   "supporting": [
    "whatsapp app business",
-   "whatsapp business web",
-   "whatsapp web for business"
+   "whatsapp business web"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4304,13 +4526,11 @@
   "cpcUsd": 38.7,
   "poolMatch": "mortgage email marketing",
   "supporting": [
-   "email marketing",
-   "email marketing softwares",
-   "email marketing service",
-   "email marketing jobs",
-   "email marketing agency",
-   "email marketing firms"
+   "email marketing for mortgage brokers",
+   "mortgage email campaigns",
+   "email mortgage leads"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4333,6 +4553,7 @@
    "301 redirect url",
    "301 redirect checker"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4351,13 +4572,11 @@
   "cpcUsd": 23.32,
   "poolMatch": "nonprofit website design",
   "supporting": [
-   "website design prices",
-   "website footer design",
-   "blog website design",
    "website design for nonprofit organization",
-   "woocommerce website design",
-   "website design fees"
+   "best nonprofit website design",
+   "nonprofit website design companies"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4376,8 +4595,10 @@
   "cpcUsd": 21.42,
   "poolMatch": "crm cost",
   "supporting": [
+   "best low cost crm"
+  ],
+  "related": [
    "low cost crm for small business",
-   "best low cost crm",
    "best low cost crm for small business",
    "cost effective crm for small business",
    "low cost crm software for small business",
@@ -4405,6 +4626,7 @@
    "website content audit",
    "site content audit"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4422,14 +4644,8 @@
   "cpcPkr": 1751,
   "cpcUsd": 6.25,
   "poolMatch": "google business profile posts",
-  "supporting": [
-   "google my business profile",
-   "business profiles google",
-   "google business my business",
-   "my business profile",
-   "google business profile create",
-   "my google business profile"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4455,6 +4671,15 @@
    "marketing orthodontic practices",
    "orthodontic marketing consultant"
   ],
+  "related": [
+   "best marketing strategies for orthodontics",
+   "marketing for orthodontic offices",
+   "orthodontic internet marketing",
+   "orthodontic online marketing",
+   "orthodontic practice marketing consultant",
+   "orthodontic seo marketing",
+   "orthodontic marketing budget"
+  ],
   "st": "Planned"
  },
  {
@@ -4473,10 +4698,10 @@
   "cpcUsd": 1.93,
   "poolMatch": "ad testing",
   "supporting": [
-   "admob testing ads",
    "online ad testing",
    "testing ads on facebook"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4495,10 +4720,9 @@
   "cpcUsd": 28.07,
   "poolMatch": "youtube for business",
   "supporting": [
-   "youtube business account",
-   "business account for youtube",
-   "business account on youtube"
+   "youtube business account"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4516,11 +4740,8 @@
   "cpcPkr": 1084,
   "cpcUsd": 3.87,
   "poolMatch": "ai transcription",
-  "supporting": [
-   "transcription ai",
-   "otter ai transcription",
-   "otter ai video transcription"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4539,10 +4760,10 @@
   "cpcUsd": 4.28,
   "poolMatch": "business networking",
   "supporting": [
-   "bni business networking",
    "business networking events",
    "business networking company"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4563,6 +4784,7 @@
   "supporting": [
    "client appreciation events"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4581,9 +4803,10 @@
   "cpcUsd": 12.15,
   "poolMatch": "accounts receivable",
   "supporting": [
-   "accounts and receivables",
    "accounts receivable collections",
-   "accounts payable and receivable",
+   "accounts payable and receivable"
+  ],
+  "related": [
    "accounts receivable insurance for small business"
   ],
   "st": "Planned"
@@ -4606,9 +4829,11 @@
   "supporting": [
    "self hosted wordpress website",
    "self hosted wordpress site",
-   "hosted wordpress pricing",
    "self hosted wordpress blog",
    "wordpress self hosted video"
+  ],
+  "related": [
+   "self hosted email marketing"
   ],
   "st": "Planned"
  },
@@ -4628,12 +4853,11 @@
   "cpcUsd": 4.06,
   "poolMatch": "logo design cost",
   "supporting": [
-   "web design cost",
    "low cost logo design",
    "average cost of logo design",
-   "freelance logo design cost",
-   "wordpress design cost"
+   "freelance logo design cost"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4652,6 +4876,7 @@
   "cpcUsd": 1.66,
   "poolMatch": "llms txt",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4669,14 +4894,8 @@
   "cpcPkr": 3111,
   "cpcUsd": 11.11,
   "poolMatch": "verify google business profile",
-  "supporting": [
-   "google my business profile",
-   "business profiles google",
-   "google business my business",
-   "my business profile",
-   "google business profile create",
-   "my google business profile"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4697,6 +4916,7 @@
   "supporting": [
    "optometry digital marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4715,13 +4935,11 @@
   "cpcUsd": 11.79,
   "poolMatch": "facebook ad targeting",
   "supporting": [
-   "facebook ads how much",
-   "facebook ads price",
-   "facebook ads fee",
-   "remarketing on facebook ads",
-   "remarketing with facebook ads",
-   "ads price on facebook"
+   "facebook ad targeting options",
+   "facebook ads audience targeting",
+   "facebook ad interest targeting"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4740,11 +4958,14 @@
   "cpcUsd": 9.21,
   "poolMatch": "email marketing design",
   "supporting": [
-   "email campaign design",
+   "email marketing design",
    "email design best practices",
    "klaviyo email design",
    "email blast design",
    "email design agency",
+   "ecommerce email design"
+  ],
+  "related": [
    "email marketing design best practices"
   ],
   "st": "Planned"
@@ -4765,13 +4986,10 @@
   "cpcUsd": 25.01,
   "poolMatch": "ai sales assistant",
   "supporting": [
-   "ai sales tools",
-   "sales assistant ai",
    "ai powered sales assistant",
-   "ai writer assistant",
-   "ai sales assistant software",
-   "sales copy ai"
+   "ai sales assistant software"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4793,6 +5011,7 @@
    "multi touch marketing attribution",
    "marketing attribution model"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4812,8 +5031,10 @@
   "poolMatch": "fintech content marketing",
   "supporting": [
    "fintech digital marketing agency",
-   "fintech content marketing agency"
+   "fintech content marketing agency",
+   "fintech content marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4832,12 +5053,16 @@
   "cpcUsd": 11.58,
   "poolMatch": "website keyword search",
   "supporting": [
+   "website keyword search",
    "website keyword search tool",
    "local search websites",
    "google search keywords for website",
-   "search engine optimization attorney website",
    "local search engine website",
    "local search website optimization"
+  ],
+  "related": [
+   "search engine optimization attorney website",
+   "optimizing your website local search"
   ],
   "st": "Planned"
  },
@@ -4856,14 +5081,8 @@
   "cpcPkr": 6561,
   "cpcUsd": 23.43,
   "poolMatch": "loans for female business owners",
-  "supporting": [
-   "business loans",
-   "loan business loan",
-   "female business loans",
-   "first time business owner loans",
-   "loans for small business owners",
-   "loans for business owners"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4885,6 +5104,7 @@
    "google zero click searches",
    "zero click searches meaning"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4903,12 +5123,26 @@
   "cpcUsd": 8.79,
   "poolMatch": "wix web hosting cost",
   "supporting": [
-   "web hosting wordpress",
-   "web design cost",
    "wp web hosting",
-   "woocommerce web hosting",
    "wpx web hosting",
-   "kinsta web hosting"
+   "kinsta web hosting",
+   "wordpress web hosting cost",
+   "web hosting themes",
+   "european web hosting"
+  ],
+  "related": [
+   "free web hosting website",
+   "free web hosting wordpress",
+   "managed wordpress web hosting",
+   "wordpress web hosting services",
+   "cheapest web hosting for wordpress",
+   "fastest web hosting for wordpress",
+   "free web hosting and domain for wordpress",
+   "aws web hosting wordpress",
+   "wp engine web hosting",
+   "flywheel web hosting",
+   "best cheap web hosting for wordpress",
+   "best web hosting for woocommerce"
   ],
   "st": "Planned"
  },
@@ -4928,13 +5162,12 @@
   "cpcUsd": 17.13,
   "poolMatch": "local link building",
   "supporting": [
-   "local citation building",
    "local seo link building",
    "local seo link building company",
    "local business link building",
-   "link building for local businesses",
-   "link building local"
+   "link building for local businesses"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4953,10 +5186,9 @@
   "cpcUsd": 21.13,
   "poolMatch": "how long does it take for seo to work",
   "supporting": [
-   "how long does seo take to work",
-   "how long does it take for seo to take effect",
-   "how long does seo take"
+   "how long does seo take to work"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -4979,6 +5211,7 @@
    "best live chat for website",
    "video live chat website"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5001,6 +5234,7 @@
    "b2b ppc management",
    "b2b ppc strategy"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5023,6 +5257,7 @@
    "average email campaign open rate",
    "standard email open rates"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5043,6 +5278,7 @@
   "supporting": [
    "ai phone answering service"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5061,12 +5297,14 @@
   "cpcUsd": 7.85,
   "poolMatch": "seo competitor analysis",
   "supporting": [
-   "seo analysis competitors",
    "keyword competitor analysis",
    "keyword research competitor analysis",
-   "keyword research and competitor analysis",
+   "keyword competitor analysis tool",
+   "competitor website keyword analysis"
+  ],
+  "related": [
    "competitor keyword analysis tool free",
-   "competitor analysis seo report"
+   "competitor analysis marketing plan example"
   ],
   "st": "Planned"
  },
@@ -5086,12 +5324,9 @@
   "cpcUsd": 1.78,
   "poolMatch": "financial advisor linkedin",
   "supporting": [
-   "financial advisor leads",
-   "financial advisors linkedin",
-   "advertising for financial advisors",
-   "linkedin lead generation for financial advisors",
-   "financial marketing advisor"
+   "linkedin lead generation for financial advisors"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5112,6 +5347,7 @@
   "supporting": [
    "content marketing for therapists"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5130,10 +5366,9 @@
   "cpcUsd": 11.58,
   "poolMatch": "profit and loss statement",
   "supporting": [
-   "profit loss statement",
-   "profit loss income statement",
-   "income statement and profit and loss statement"
+   "profit loss income statement"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5151,14 +5386,8 @@
   "cpcPkr": 6602,
   "cpcUsd": 23.58,
   "poolMatch": "google business profile performance",
-  "supporting": [
-   "google my business profile",
-   "business profiles google",
-   "google business my business",
-   "my business profile",
-   "google business profile create",
-   "my google business profile"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5177,10 +5406,9 @@
   "cpcUsd": 3.04,
   "poolMatch": "anchor text",
   "supporting": [
-   "anchor in text",
-   "anchor text what is",
    "anchor text meaning"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5198,14 +5426,8 @@
   "cpcPkr": 6597,
   "cpcUsd": 23.56,
   "poolMatch": "email marketing cost",
-  "supporting": [
-   "email marketing",
-   "email marketing softwares",
-   "email marketing service",
-   "email marketing jobs",
-   "email marketing agency",
-   "email marketing firms"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5224,11 +5446,11 @@
   "cpcUsd": 3.31,
   "poolMatch": "about us page",
   "supporting": [
-   "contact us page",
    "about us page design",
    "about us web page design",
    "about us website page design"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5246,14 +5468,8 @@
   "cpcPkr": 18459,
   "cpcUsd": 65.93,
   "poolMatch": "google ads for contractors",
-  "supporting": [
-   "google ads pricing",
-   "google ad rates",
-   "google ad fees",
-   "ads on google cost",
-   "google ads agent",
-   "agency google ads"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5271,11 +5487,8 @@
   "cpcPkr": 2474,
   "cpcUsd": 8.84,
   "poolMatch": "podcast marketing",
-  "supporting": [
-   "marketing a podcast",
-   "marketing for podcasts",
-   "marketing on podcasts"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5294,10 +5507,9 @@
   "cpcUsd": 2.72,
   "poolMatch": "ai voiceover",
   "supporting": [
-   "voiceover ai",
-   "voiceover ai free",
-   "ai voiceover free"
+   "voiceover ai free"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5320,6 +5532,7 @@
    "customer video testimonials",
    "customer testimonial meaning"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5338,13 +5551,11 @@
   "cpcUsd": 9.63,
   "poolMatch": "reverse mortgage marketing",
   "supporting": [
-   "mortgage lender marketing",
-   "mortgage loan marketing",
-   "marketing mortgage company",
-   "mortgage broker marketing",
-   "mortgage marketing ideas",
-   "reverse mortgage advertising"
+   "reverse mortgage advertising",
+   "reverse mortgage marketing ideas",
+   "reverse mortgage direct mail marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5362,9 +5573,8 @@
   "cpcPkr": 16167,
   "cpcUsd": 57.74,
   "poolMatch": "massage therapist marketing",
-  "supporting": [
-   "content marketing for therapists"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5384,11 +5594,9 @@
   "poolMatch": "seo checklist",
   "supporting": [
    "seo optimization checklist",
-   "on page seo checklist",
-   "technical seo checklist",
-   "website migration seo checklist",
-   "local seo audit checklist"
+   "technical seo checklist"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5408,10 +5616,9 @@
   "poolMatch": "how to respond to a negative review",
   "supporting": [
    "how to respond to a negative google review",
-   "how do i respond to a negative review on google",
-   "respond to negative reviews",
-   "negative google reviews"
+   "how do i respond to a negative review on google"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5430,12 +5637,26 @@
   "cpcUsd": 40.35,
   "poolMatch": "small business insurance costs",
   "supporting": [
-   "small business insurance",
-   "business insurance for small business",
-   "business small insurance",
-   "insurance and small business",
-   "small business and insurance",
-   "cheap business insurance"
+   "small business insurance costs",
+   "small business liability insurance cost",
+   "average cost of small business insurance",
+   "typical small business insurance costs",
+   "low cost business liability insurance",
+   "small business general liability insurance cost"
+  ],
+  "related": [
+   "small company insurance cost",
+   "small business health insurance costs",
+   "small business medical insurance cost",
+   "average cost of liability insurance for small business",
+   "start up business insurance costs",
+   "low cost business insurance quotes",
+   "low cost business insurance",
+   "startup business insurance costs",
+   "estimated insurance cost for small business",
+   "average cost for small business health insurance",
+   "small business workers comp insurance cost",
+   "business health insurance cost"
   ],
   "st": "Planned"
  },
@@ -5455,10 +5676,9 @@
   "cpcUsd": 2.13,
   "poolMatch": "website fonts",
   "supporting": [
-   "fonts website",
-   "font from website",
-   "font to website"
+   "font from website"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5477,10 +5697,10 @@
   "cpcUsd": 5.18,
   "poolMatch": "seo roi",
   "supporting": [
-   "seo and roi",
    "seo roi calculator",
    "enterprise seo roi calculator"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5499,12 +5719,26 @@
   "cpcUsd": 10.45,
   "poolMatch": "google cost per click",
   "supporting": [
-   "google ads cost per click",
+   "google cost per click",
    "cost per click digital marketing",
    "enhanced cost per click",
    "facebook ads cost per click",
    "google ads average cost per click",
    "google pay per click cost"
+  ],
+  "related": [
+   "google adwords pay per click",
+   "google advertising pay per click",
+   "pay per click management",
+   "google ads price per click",
+   "google price per click",
+   "pay per click management agency",
+   "google ads pay per click",
+   "pay per click campaign management",
+   "pay per click management service",
+   "pay per click ppc management services",
+   "pay per click management company",
+   "facebook pay per click ads"
   ],
   "st": "Planned"
  },
@@ -5524,13 +5758,9 @@
   "cpcUsd": 3.88,
   "poolMatch": "best time to post on social media",
   "supporting": [
-   "best days and times to post on social media",
-   "best times and days to post on social media",
-   "best time of day to post on social media",
-   "social media post scheduler",
-   "best social media scheduler",
-   "social media post manager"
+   "best days and times to post on social media"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5549,11 +5779,9 @@
   "cpcUsd": 2.09,
   "poolMatch": "ai logo generator",
   "supporting": [
-   "ai video generators",
-   "ai logo generators",
-   "canva ai logo generator",
    "ai logo generator free"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5572,12 +5800,26 @@
   "cpcUsd": 21.73,
   "poolMatch": "marketing agency for startups",
   "supporting": [
+   "marketing agency for startups",
    "digital marketing agency for startups",
    "startup business marketing strategy",
    "content marketing for startups",
    "digital marketing strategy for startups",
-   "email marketing for startups",
-   "startup marketing budget"
+   "email marketing for startups"
+  ],
+  "related": [
+   "startup marketing budget",
+   "marketing and advertising costs for a startup business",
+   "marketing automation startups",
+   "content marketing agency for startups",
+   "best digital marketing strategies for startups",
+   "marketing automation tools for startups",
+   "content marketing strategy for startups",
+   "marketing costs for a startup",
+   "startup marketing plan example",
+   "online marketing costs for startups",
+   "startup marketing strategy template",
+   "startup marketing budget example"
   ],
   "st": "Planned"
  },
@@ -5596,7 +5838,10 @@
   "cpcPkr": 853,
   "cpcUsd": 3.05,
   "poolMatch": "cpa email marketing",
-  "supporting": [],
+  "supporting": [
+   "cpa email marketing"
+  ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5617,6 +5862,7 @@
   "supporting": [
    "keyword difficulty checker"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5635,10 +5881,13 @@
   "cpcUsd": 42.27,
   "poolMatch": "family law marketing",
   "supporting": [
-   "email marketing law",
    "family law digital marketing",
    "family law firm marketing",
    "family law attorney marketing"
+  ],
+  "related": [
+   "seo for family law firms",
+   "family law attorney seo"
   ],
   "st": "Planned"
  },
@@ -5658,13 +5907,9 @@
   "cpcUsd": 7.74,
   "poolMatch": "google business profile categories",
   "supporting": [
-   "google my business profile",
-   "business profiles google",
-   "google business my business",
-   "my business profile",
-   "google business profile create",
-   "my google business profile"
+   "google business profile categories list"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5685,11 +5930,9 @@
   "supporting": [
    "wordpress seo plugins",
    "wordpress page builder plugin",
-   "wordpress security plugins",
-   "wordpress backup plugin",
-   "anti spam plugin wordpress",
-   "plugin wordpress anti spam"
+   "anti spam plugin wordpress"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5708,12 +5951,20 @@
   "cpcUsd": 33.78,
   "poolMatch": "insurance for home based business",
   "supporting": [
-   "business insurance for home based business",
-   "home business insurance quotes",
    "home based business insurance quotes",
-   "insurance for home bakery business",
-   "small home business insurance",
-   "small home based business insurance"
+   "small home based business insurance",
+   "home based business insurance coverage",
+   "home based business liability insurance",
+   "home based business insurance cost",
+   "state farm home based business insurance"
+  ],
+  "related": [
+   "home based business insurance policy",
+   "home based business property insurance",
+   "best home based business insurance",
+   "product liability insurance for home based business",
+   "home based business insurance companies",
+   "house insurance home based business"
   ],
   "st": "Planned"
  },
@@ -5733,10 +5984,9 @@
   "cpcUsd": 4.83,
   "poolMatch": "white hat seo",
   "supporting": [
-   "black and white hat seo",
-   "black hat and white hat seo",
-   "black hat seo and white hat seo"
+   "black and white hat seo"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5759,9 +6009,9 @@
    "google reviews for real estate agents",
    "google ads for real estate investors",
    "google ads for real estate leads",
-   "google local service ads for real estate",
-   "google local service ads real estate"
+   "google local service ads for real estate"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5781,9 +6031,9 @@
   "poolMatch": "brand voice",
   "supporting": [
    "brand tone of voice",
-   "tone of voice of a brand",
    "brand voice examples"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5802,12 +6052,9 @@
   "cpcUsd": 1.93,
   "poolMatch": "ai image generator",
   "supporting": [
-   "ai video generators",
-   "free ai image generator",
-   "free ai images generator",
-   "ai image generator free",
-   "ai logo generators"
+   "free ai image generator"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5826,12 +6073,26 @@
   "cpcUsd": 5.46,
   "poolMatch": "digital ecommerce marketing",
   "supporting": [
+   "digital ecommerce marketing",
    "email marketing for ecommerce",
-   "ecommerce marketing agencies",
-   "ecommerce digital marketing agency",
    "ecommerce content marketing",
    "ecommerce marketing firm",
-   "ecommerce email marketing agency"
+   "ecommerce email marketing agency",
+   "digital marketing agency for ecommerce"
+  ],
+  "related": [
+   "ecommerce digital marketing services",
+   "ecommerce marketing automation platform",
+   "best ecommerce marketing agency",
+   "best ecommerce email marketing",
+   "ecommerce digital marketing strategy",
+   "email marketing strategy for ecommerce",
+   "online marketing strategies for ecommerce website",
+   "ecommerce marketing automation software",
+   "top ecommerce marketing agencies",
+   "ecommerce marketing experts",
+   "best ecommerce marketing companies",
+   "best marketing automation for ecommerce"
   ],
   "st": "Planned"
  },
@@ -5851,6 +6112,7 @@
   "cpcUsd": 28.19,
   "poolMatch": "tax preparer marketing",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5871,6 +6133,7 @@
   "supporting": [
    "trade show booth cost"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5889,6 +6152,7 @@
   "cpcUsd": 24.22,
   "poolMatch": "dermatology marketing",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5912,7 +6176,21 @@
    "landing page themeforest",
    "localized landing pages",
    "email landing page",
-   "local seo pages"
+   "local seo landing pages"
+  ],
+  "related": [
+   "wordpress landing page template free",
+   "creating landing pages in wordpress",
+   "free wordpress landing page",
+   "landing page email marketing",
+   "elementor landing page templates free",
+   "app landing page wordpress",
+   "landing page redesign",
+   "local seo city landing pages",
+   "seedprod landing page",
+   "landing page content strategy",
+   "landing page content writing",
+   "content marketing landing page"
   ],
   "st": "Planned"
  },
@@ -5936,6 +6214,7 @@
    "free stock photo sites",
    "free photo stock images"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -5956,10 +6235,13 @@
   "supporting": [
    "law firm seo audit",
    "how much does an seo audit cost",
-   "local seo audit checklist",
-   "gmb everywhere gbp audit for local seo",
-   "gmb audit for local seo",
-   "gbp audit for local seo"
+   "how much to charge for an seo audit",
+   "google my business seo audit"
+  ],
+  "related": [
+   "seo audit services for small business",
+   "law firm seo audit expert",
+   "google business profile seo audit"
   ],
   "st": "Planned"
  },
@@ -5983,6 +6265,7 @@
    "single member llc vs sole proprietorship",
    "one person llc vs sole proprietorship"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6001,13 +6284,10 @@
   "cpcUsd": 12.84,
   "poolMatch": "facebook ads for small business",
   "supporting": [
-   "facebook advertising for small business",
-   "facebook marketing for small business",
-   "facebook marketing agency for small business",
-   "facebook advertising agency for small business",
-   "google ads cost for small business",
-   "facebook business ads cost"
+   "instagram ads facebook business manager",
+   "facebook business ad manager account"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6030,6 +6310,7 @@
    "newsletter design ideas",
    "company newsletter ideas"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6047,13 +6328,13 @@
   "cpcPkr": 4123,
   "cpcUsd": 14.73,
   "poolMatch": "ai for real estate agents",
-  "supporting": [
-   "ai real estate agent",
-   "digital marketing for real estate agents",
-   "real estate agent advertising",
-   "google ads for real estate agents",
-   "marketing strategies for real estate agents",
-   "local seo for real estate agents"
+  "supporting": [],
+  "related": [
+   "estate agent marketing",
+   "seo agency for estate agents",
+   "local seo for estate agents",
+   "marketing automation for estate agents",
+   "content marketing for estate agents"
   ],
   "st": "Planned"
  },
@@ -6073,12 +6354,17 @@
   "cpcUsd": 22.83,
   "poolMatch": "email marketing funnels",
   "supporting": [
+   "email marketing funnels",
    "full funnel digital marketing",
    "digital marketing funnel strategy",
    "ai marketing funnel",
-   "funnel strategy for digital marketing",
+   "internet marketing funnel",
+   "digital marketing and sales funnel"
+  ],
+  "related": [
    "full funnel digital marketing strategy",
-   "internet marketing funnel"
+   "marketing funnel budget allocation",
+   "digital marketing agency sales funnel"
   ],
   "st": "Planned"
  },
@@ -6098,13 +6384,10 @@
   "cpcUsd": 2.33,
   "poolMatch": "email marketing insurance",
   "supporting": [
-   "email marketing",
-   "email marketing softwares",
-   "email marketing service",
-   "email marketing jobs",
-   "email marketing agency",
-   "email marketing firms"
+   "email marketing for insurance agents",
+   "email insurance leads"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6124,11 +6407,25 @@
   "poolMatch": "ecommerce website costs",
   "supporting": [
    "ecommerce website themes",
-   "website development cost",
-   "cost of a website development",
    "wordpress ecommerce website",
    "ecommerce website redesign",
-   "cost for ecommerce website development"
+   "cost for ecommerce website development",
+   "small ecommerce website",
+   "ecommerce website themeforest"
+  ],
+  "related": [
+   "free ecommerce website templates wordpress",
+   "ecommerce website development price",
+   "ecommerce website templates wordpress",
+   "ecommerce website content writing",
+   "best ecommerce websites for small business",
+   "best theme for ecommerce website",
+   "custom ecommerce website cost",
+   "ecommerce website codecanyon",
+   "content strategy for ecommerce website",
+   "average cost of an ecommerce website",
+   "mini ecommerce website",
+   "ecommerce website making cost"
   ],
   "st": "Planned"
  },
@@ -6148,6 +6445,7 @@
   "cpcUsd": 15.6,
   "poolMatch": "seo for nonprofits",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6165,9 +6463,9 @@
   "cpcPkr": 4409,
   "cpcUsd": 15.75,
   "poolMatch": "service area business seo",
-  "supporting": [
-   "business merchant services",
-   "business copywriting services"
+  "supporting": [],
+  "related": [
+   "local seo for service area businesses"
   ],
   "st": "Planned"
  },
@@ -6187,11 +6485,10 @@
   "cpcUsd": 15.98,
   "poolMatch": "home builder marketing",
   "supporting": [
-   "marketing for home builders",
    "digital marketing for home builders",
-   "marketing for custom home builders",
-   "home loan marketing"
+   "marketing for custom home builders"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6211,9 +6508,9 @@
   "poolMatch": "wordpress hacked",
   "supporting": [
    "wordpress website hacked",
-   "wordpress site hacked",
-   "wordpress hacked 2022"
+   "wordpress site hacked"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6232,6 +6529,7 @@
   "cpcUsd": 16.46,
   "poolMatch": "ai overviews seo",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6249,14 +6547,8 @@
   "cpcPkr": 15680,
   "cpcUsd": 56,
   "poolMatch": "google ads for restaurants",
-  "supporting": [
-   "google ads pricing",
-   "google ad rates",
-   "google ad fees",
-   "ads on google cost",
-   "google ads agent",
-   "agency google ads"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6275,12 +6567,26 @@
   "cpcUsd": 15.48,
   "poolMatch": "b2b content marketing agencies",
   "supporting": [
-   "content marketing",
-   "content marketing content",
-   "content marketing marketing",
-   "ugc content marketing",
-   "content marketing strategy",
-   "content marketing and strategy"
+   "b2b content marketing agencies",
+   "b2b content marketing strategy",
+   "b2b content writing",
+   "b2b content marketing service",
+   "b2b content strategy",
+   "b2b content marketing examples"
+  ],
+  "related": [
+   "best b2b content marketing agency",
+   "content marketing for b2b saas",
+   "b2b saas content writer",
+   "b2b content writing services",
+   "b2b content marketing companies",
+   "b2b tech content marketing agency",
+   "content marketing b2b lead generation",
+   "b2b saas content marketing strategy",
+   "b2b saas content strategy",
+   "b2b content marketing best practices",
+   "b2b enterprise content marketing",
+   "best b2b content marketing examples"
   ],
   "st": "Planned"
  },
@@ -6299,11 +6605,8 @@
   "cpcPkr": 1553,
   "cpcUsd": 5.55,
   "poolMatch": "ai copyright",
-  "supporting": [
-   "ai and copyright",
-   "copyright ai",
-   "copyright and ai"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6322,12 +6625,26 @@
   "cpcUsd": 24.73,
   "poolMatch": "email marketing for events",
   "supporting": [
-   "event marketing plan template",
+   "email marketing for events",
    "event marketing strategy template",
-   "marketing plan for event template",
    "content marketing event",
    "event marketing plan example",
-   "marketing plan event example"
+   "event marketing plan sample",
+   "event marketing calendar template"
+  ],
+  "related": [
+   "event marketing template",
+   "event marketing timeline template",
+   "event marketing budget",
+   "event marketing proposal",
+   "event marketing budget template",
+   "marketing event proposal template",
+   "marketing events for small businesses",
+   "event marketing campaign template",
+   "event marketing plan outline",
+   "mortgage marketing animals events",
+   "financial advisor event marketing",
+   "event marketing cost"
   ],
   "st": "Planned"
  },
@@ -6347,12 +6664,21 @@
   "cpcUsd": 4.86,
   "poolMatch": "auto insurance marketing",
   "supporting": [
-   "marketing in insurance",
-   "insurance marketing firm",
-   "digital marketing in insurance",
-   "auto insurance leads",
-   "insurance marketing companies",
-   "marketing for insurance companies"
+   "auto insurance leads"
+  ],
+  "related": [
+   "small business auto insurance",
+   "cheap business auto insurance",
+   "business insurance for auto repair shop",
+   "home and auto insurance leads",
+   "auto insurance leads for agents",
+   "auto insurance lead generation",
+   "best small business auto insurance",
+   "state farm business auto insurance",
+   "small business auto insurance quote",
+   "buy auto insurance leads",
+   "purchase auto insurance leads",
+   "cheap small business auto insurance"
   ],
   "st": "Planned"
  },
@@ -6372,13 +6698,10 @@
   "cpcUsd": 9.45,
   "poolMatch": "small business grants",
   "supporting": [
-   "small lending business",
    "grant money for small business",
-   "business grants for small business",
-   "small business insurance",
-   "business insurance for small business",
-   "business small insurance"
+   "small business administration grants"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6399,6 +6722,7 @@
   "supporting": [
    "multi location local seo"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6417,12 +6741,10 @@
   "cpcUsd": 8.18,
   "poolMatch": "cost per acquisition facebook",
   "supporting": [
-   "cost per acquisition google ads",
    "cost per acquisition in digital marketing",
-   "cost per acquisition digital marketing",
-   "cost per acquisition in google ads",
-   "cost per acquisition facebook ads"
+   "cost per acquisition in google ads"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6441,12 +6763,21 @@
   "cpcUsd": 12.84,
   "poolMatch": "website copywriting services",
   "supporting": [
-   "website copywriting seo",
+   "website copywriting services",
    "website content copywriting",
    "website copywriting agency",
    "website copywriting prices",
    "website copywriting cost",
    "website copywriting rates"
+  ],
+  "related": [
+   "professional website copywriting services",
+   "website copywriting company",
+   "website seo copywriting",
+   "website copywriting packages",
+   "best website copywriting services",
+   "professional website copywriting",
+   "website copywriting proposal"
   ],
   "st": "Planned"
  },
@@ -6470,6 +6801,7 @@
    "physical therapy digital marketing",
    "physical therapy marketing plan sample"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6492,6 +6824,7 @@
    "keyword rank tracking tools",
    "rank tracking for local keywords"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6511,9 +6844,9 @@
   "poolMatch": "remarketing ads",
   "supporting": [
    "google ads remarketing",
-   "remarketing on facebook ads",
-   "remarketing with facebook ads"
+   "remarketing on facebook ads"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6531,11 +6864,8 @@
   "cpcPkr": 158,
   "cpcUsd": 0.56,
   "poolMatch": "instagram reels",
-  "supporting": [
-   "instagram reels download",
-   "download instagram reels",
-   "instagram download reels"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6554,10 +6884,10 @@
   "cpcUsd": 11.49,
   "poolMatch": "ai personalization",
   "supporting": [
-   "personalization ai",
    "ai driven personalization",
    "ai powered personalization"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6576,12 +6906,21 @@
   "cpcUsd": 14.46,
   "poolMatch": "marketing for service businesses",
   "supporting": [
-   "digital marketing services",
-   "email marketing service",
-   "digital marketing businesses",
-   "internet marketing service",
-   "service content marketing",
-   "online marketing service"
+   "internet marketing services for small businesses",
+   "internet marketing services for local businesses",
+   "email marketing for service businesses",
+   "best marketing services for small businesses",
+   "roi marketing services for small businesses",
+   "selling roi marketing services for small businesses"
+  ],
+  "related": [
+   "affordable seo services for small businesses",
+   "seo services for local businesses",
+   "social media services for small businesses",
+   "selling seo services to local businesses",
+   "full service web design for small businesses",
+   "full service website design for small businesses",
+   "the top marketing strategy for service based businesses"
   ],
   "st": "Planned"
  },
@@ -6601,12 +6940,11 @@
   "cpcUsd": 12.18,
   "poolMatch": "wealth management marketing agency",
   "supporting": [
-   "content marketing management",
-   "marketing budget management",
-   "social marketing in marketing management",
-   "facebook marketing management",
-   "marketing management proposal",
+   "wealth management marketing agency",
    "marketing for wealth management firms"
+  ],
+  "related": [
+   "wealth management lead generation"
   ],
   "st": "Planned"
  },
@@ -6629,9 +6967,17 @@
    "local keyword search",
    "local keyword research",
    "local seo keyword research",
-   "rank tracking for local keywords",
    "local seo keywords",
-   "local keyword research tools"
+   "local keyword research tools",
+   "local keyword tool"
+  ],
+  "related": [
+   "local keyword rankings",
+   "find local keywords",
+   "best local keyword tracker",
+   "keyword tool local search volume",
+   "rank for local keywords",
+   "local keyword search volume"
   ],
   "st": "Planned"
  },
@@ -6654,9 +7000,20 @@
    "wordpress maintenance services",
    "wordpress website maintenance services",
    "wordpress site maintenance services",
-   "wordpress website maintenance",
    "wordpress site maintenance",
-   "wordpress maintenance page"
+   "wordpress maintenance page",
+   "wordpress website maintenance packages"
+  ],
+  "related": [
+   "wordpress maintenance packages",
+   "wordpress maintenance company",
+   "wordpress monthly maintenance package",
+   "best wordpress maintenance services",
+   "wordpress hosting and maintenance",
+   "wordpress maintenance agency",
+   "wordpress site maintenance mode",
+   "wordpress under maintenance",
+   "wordpress site under maintenance"
   ],
   "st": "Planned"
  },
@@ -6677,8 +7034,10 @@
   "poolMatch": "cash flow management",
   "supporting": [
    "cash flow management and forecasting",
-   "cash flow and cash management",
    "cash flow management in business"
+  ],
+  "related": [
+   "cash flow loans for small business"
   ],
   "st": "Planned"
  },
@@ -6698,12 +7057,12 @@
   "cpcUsd": 4.51,
   "poolMatch": "electronic billboard advertising cost",
   "supporting": [
-   "google advertising cost",
-   "instagram cost of advertising",
-   "facebook advertising cost",
-   "fb advertising cost",
-   "cost for google advertising",
-   "online advertising costs"
+   "electronic billboard advertising cost",
+   "digital billboard advertising cost",
+   "average cost of digital billboard advertising"
+  ],
+  "related": [
+   "digital billboard advertising rates"
   ],
   "st": "Planned"
  },
@@ -6723,12 +7082,15 @@
   "cpcUsd": 2.87,
   "poolMatch": "on page seo checklist",
   "supporting": [
-   "on page technical seo",
-   "on page off page and technical seo",
-   "off page seo in digital marketing",
-   "local seo landing pages",
+   "on page seo checklist",
    "on page seo in digital marketing",
-   "on page off page technical seo"
+   "local seo pages",
+   "on page and technical seo",
+   "on page seo content writing",
+   "city pages for local seo"
+  ],
+  "related": [
+   "local seo location pages"
   ],
   "st": "Planned"
  },
@@ -6748,6 +7110,7 @@
   "cpcUsd": 46.51,
   "poolMatch": "urgent care marketing",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6766,11 +7129,10 @@
   "cpcUsd": 9,
   "poolMatch": "google ads bidding strategies",
   "supporting": [
-   "bidding strategy google ads",
    "types of bidding strategies in google ads",
-   "portfolio bidding strategy google ads",
-   "google ads strategy for small business"
+   "portfolio bidding strategy google ads"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6791,6 +7153,7 @@
   "supporting": [
    "linkedin personal branding course"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6809,11 +7172,9 @@
   "cpcUsd": 1.37,
   "poolMatch": "ai video generator",
   "supporting": [
-   "ai video generators",
-   "free ai video generator",
-   "ai video generator free",
-   "ai logo generators"
+   "free ai video generator"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6836,6 +7197,7 @@
    "unique selling proposition example",
    "examples of usp unique selling proposition"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6854,12 +7216,9 @@
   "cpcUsd": 5.79,
   "poolMatch": "social media marketing for mortgage brokers",
   "supporting": [
-   "mortgage social media marketing",
-   "social media marketing for mortgage",
-   "mortgage broker social media marketing",
-   "social media marketing mortgage",
-   "social media marketing for mortgage lenders"
+   "social media marketing for mortgage brokers"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6877,14 +7236,8 @@
   "cpcPkr": 769,
   "cpcUsd": 2.75,
   "poolMatch": "google business profile photos",
-  "supporting": [
-   "google my business profile",
-   "business profiles google",
-   "google business my business",
-   "my business profile",
-   "google business profile create",
-   "my google business profile"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6903,10 +7256,10 @@
   "cpcUsd": 1.26,
   "poolMatch": "website color scheme",
   "supporting": [
-   "color scheme for a website",
    "website theme color schemes",
    "best website color schemes"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6929,6 +7282,7 @@
    "breadcrumb navigation html",
    "breadcrumb navigation example"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6947,13 +7301,10 @@
   "cpcUsd": 56.01,
   "poolMatch": "estate planning marketing",
   "supporting": [
-   "real estate marketing",
-   "real estate and marketing",
-   "estate land marketing",
-   "estate agent marketing",
-   "estate marketing",
-   "marketing for estate planning"
+   "marketing for estate planning attorneys",
+   "estate planning lawyer marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6971,14 +7322,8 @@
   "cpcPkr": 4822,
   "cpcUsd": 17.22,
   "poolMatch": "google business profile cost",
-  "supporting": [
-   "google my business profile",
-   "business profiles google",
-   "google business my business",
-   "my business profile",
-   "google business profile create",
-   "my google business profile"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -6998,9 +7343,9 @@
   "poolMatch": "break even analysis",
   "supporting": [
    "break even point analysis",
-   "break even point and break even analysis",
    "break even analysis excel template"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7019,13 +7364,9 @@
   "cpcUsd": 17.13,
   "poolMatch": "local link building",
   "supporting": [
-   "local seo link building",
-   "local seo link building company",
-   "local business link building",
-   "link building for local businesses",
-   "link building local",
    "how much does link building cost"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7048,6 +7389,7 @@
    "blog page design",
    "blog website design"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7065,14 +7407,8 @@
   "cpcPkr": 994,
   "cpcUsd": 3.55,
   "poolMatch": "google business profile products",
-  "supporting": [
-   "google my business profile",
-   "business profiles google",
-   "google business my business",
-   "my business profile",
-   "google business profile create",
-   "my google business profile"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7092,9 +7428,9 @@
   "poolMatch": "ppc for plumbers",
   "supporting": [
    "plumber ppc agency",
-   "ppc plumbers",
    "plumber ppc company"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7113,12 +7449,18 @@
   "cpcUsd": 15.15,
   "poolMatch": "social media plan calendar",
   "supporting": [
-   "sprout social social media",
-   "social media management",
-   "social media mgmt",
-   "social media and management",
-   "social media plans",
-   "businesses in social media"
+   "social media plan calendar",
+   "marketing social media calendar",
+   "social media planning calendar template",
+   "social media marketing content calendar",
+   "free social media planning calendar",
+   "social media marketing calendar template free"
+  ],
+  "related": [
+   "social media marketing content calendar template",
+   "social media marketing calendar example",
+   "example social media planning calendar",
+   "social media planning calendar excel"
   ],
   "st": "Planned"
  },
@@ -7138,10 +7480,9 @@
   "cpcUsd": 1.36,
   "poolMatch": "ai translation",
   "supporting": [
-   "ai for translation",
-   "deepl ai translation",
    "ai translation tool"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7160,12 +7501,26 @@
   "cpcUsd": 6.24,
   "poolMatch": "b2b digital marketing",
   "supporting": [
+   "b2b digital marketing",
    "b2b email marketing",
    "b2b digital marketing agencies",
-   "b2b content marketing agencies",
-   "b2b content marketing strategy",
-   "b2b content marketing service",
-   "b2b digital marketing strategies"
+   "b2b digital marketing strategies",
+   "b2b email marketing services",
+   "b2b digital marketing services"
+  ],
+  "related": [
+   "online marketing b2b strategies",
+   "b2b internet marketing strategies",
+   "b2b email marketing agency",
+   "b2b internet marketing agency",
+   "b2b marketing automation platforms",
+   "b2b marketing automation tools",
+   "digital marketing for b2b companies",
+   "b2b email marketing strategy",
+   "b2b inbound marketing agency",
+   "b2b marketing budget",
+   "b2b email marketing best practices",
+   "email marketing b2b lead generation"
   ],
   "st": "Planned"
  },
@@ -7185,8 +7540,10 @@
   "cpcUsd": 7.86,
   "poolMatch": "medicare marketing agency",
   "supporting": [
+   "medicare marketing agency",
    "medicare marketing companies"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7205,13 +7562,11 @@
   "cpcUsd": 6.06,
   "poolMatch": "website migration seo",
   "supporting": [
-   "redesign website seo",
-   "seo and website redesign",
-   "website redesign for seo",
    "wordpress website migration",
-   "dental website seo",
-   "seo dental websites"
+   "website migration seo checklist",
+   "seo for website redesign and migration"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7229,7 +7584,12 @@
   "cpcPkr": 18360,
   "cpcUsd": 65.57,
   "poolMatch": "hipaa compliant email marketing",
-  "supporting": [],
+  "supporting": [
+   "hipaa compliant email marketing"
+  ],
+  "related": [
+   "hipaa compliant wordpress hosting"
+  ],
   "st": "Planned"
  },
  {
@@ -7253,7 +7613,21 @@
    "ppc advertising management",
    "ppc ad management",
    "ppc management services",
-   "ppc management agency"
+   "ppc campaign management"
+  ],
+  "related": [
+   "ppc ad campaign management",
+   "ppc management companies",
+   "best ppc management agencies",
+   "ppc ad management services",
+   "ppc advertising management services",
+   "google ppc management services",
+   "ppc campaign management services",
+   "google ppc management",
+   "ppc management for small business",
+   "google ppc campaign management",
+   "ppc management pricing",
+   "ppc management fees"
   ],
   "st": "Planned"
  },
@@ -7273,7 +7647,9 @@
   "cpcUsd": 34.54,
   "poolMatch": "sba microloan",
   "supporting": [
-   "sba microloan for startup",
+   "sba microloan for startup"
+  ],
+  "related": [
    "sba microloans and business lines of credit"
   ],
   "st": "Planned"
@@ -7298,6 +7674,7 @@
    "website with navigation bar",
    "website navigation bar design"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7316,13 +7693,11 @@
   "cpcUsd": 0,
   "poolMatch": "local seo for hvac",
   "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
+   "local seo for hvac contractors",
+   "hvac company local seo services",
+   "hvac local seo marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7344,6 +7719,7 @@
    "ppc reporting tools",
    "ppc reporting platform"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7362,10 +7738,11 @@
   "cpcUsd": 11.92,
   "poolMatch": "marketing content calendar",
   "supporting": [
+   "marketing content calendar",
    "content plan calendar",
-   "marketing content calendar examples",
-   "social media marketing content calendar",
-   "social media marketing content calendar template",
+   "marketing content calendar examples"
+  ],
+  "related": [
    "content marketing editorial calendar template"
   ],
   "st": "Planned"
@@ -7386,13 +7763,10 @@
   "cpcUsd": 16.12,
   "poolMatch": "marketing automation workflows",
   "supporting": [
-   "marketing automation programs",
-   "marketing automation tool",
-   "tool marketing automation",
-   "marketing email automation",
-   "marketing automation platforms",
-   "ai marketing automation"
+   "email marketing automation workflow",
+   "marketing automation workflow examples"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7412,8 +7786,10 @@
   "poolMatch": "semrush affiliate program",
   "supporting": [
    "email marketing affiliate programs",
-   "best email marketing affiliate programs",
    "serpstat affiliate program"
+  ],
+  "related": [
+   "best email marketing affiliate programs"
   ],
   "st": "Planned"
  },
@@ -7433,11 +7809,9 @@
   "cpcUsd": 9.26,
   "poolMatch": "niche marketing for financial advisors",
   "supporting": [
-   "financial advisor leads",
-   "financial advisors linkedin",
-   "advertising for financial advisors",
-   "financial marketing advisor"
+   "niche marketing for financial advisors"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7456,12 +7830,16 @@
   "cpcUsd": 6.7,
   "poolMatch": "semrush backlinks",
   "supporting": [
+   "local backlinks"
+  ],
+  "related": [
    "local seo backlinks",
-   "local backlinks",
    "best backlinks for local seo",
    "how much do backlinks cost",
-   "backlinks for local seo",
-   "best local backlinks"
+   "best local backlinks",
+   "legiit local seo backlinks",
+   "local pages backlinks",
+   "how much does the average backlink cost"
   ],
   "st": "Planned"
  },
@@ -7481,12 +7859,20 @@
   "cpcUsd": 10.18,
   "poolMatch": "commercial real estate marketing",
   "supporting": [
-   "real estate marketing",
-   "real estate and marketing",
-   "real marketing",
-   "real estate marketing agency",
    "sba commercial real estate loan",
-   "real estate digital marketing"
+   "commercial real estate equity loan",
+   "commercial real estate line of credit",
+   "small commercial real estate loans",
+   "commercial real estate marketing companies",
+   "commercial real estate content writer"
+  ],
+  "related": [
+   "commercial real estate equity line of credit",
+   "commercial real estate marketing plan template",
+   "commercial real estate marketing proposal template",
+   "commercial real estate warehouse line of credit",
+   "commercial real estate acquisition line of credit",
+   "line of credit secured by commercial real estate"
   ],
   "st": "Planned"
  },
@@ -7507,9 +7893,9 @@
   "poolMatch": "homepage design",
   "supporting": [
    "best homepage design",
-   "ecommerce homepage design",
-   "ecommerce website homepage design"
+   "ecommerce homepage design"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7527,14 +7913,8 @@
   "cpcPkr": 1880,
   "cpcUsd": 6.71,
   "poolMatch": "pinterest ads cost",
-  "supporting": [
-   "ads on google cost",
-   "cost for instagram ads",
-   "fb ads cost",
-   "cost for linkedin ads",
-   "meta ads cost",
-   "cost of tiktok ads"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7552,14 +7932,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "local seo for roofers",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7578,9 +7952,10 @@
   "cpcUsd": 3.21,
   "poolMatch": "crowdfunding",
   "supporting": [
-   "impact guru crowdfunding",
    "crowdfunding platforms",
-   "crowdfunding sites",
+   "crowdfunding sites"
+  ],
+  "related": [
    "crowdfunding business loans"
   ],
   "st": "Planned"
@@ -7602,9 +7977,9 @@
   "poolMatch": "topic clusters",
   "supporting": [
    "topic cluster seo",
-   "seo topic clusters",
    "topic cluster example"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7624,9 +7999,9 @@
   "poolMatch": "smart campaigns",
   "supporting": [
    "google ads smart campaigns",
-   "smart campaign google ads",
    "google smart campaigns"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7645,13 +8020,11 @@
   "cpcUsd": 6.34,
   "poolMatch": "blog post ideas",
   "supporting": [
-   "blog post writing",
    "212 blog post ideas",
    "first blog post ideas",
-   "blog post ideas lifestyle",
-   "keywords for blog posts",
-   "blog post copywriting"
+   "blog post ideas lifestyle"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7669,13 +8042,9 @@
   "cpcPkr": 2778,
   "cpcUsd": 9.92,
   "poolMatch": "ai marketing strategy",
-  "supporting": [
-   "marketing strategy",
-   "digital marketing and strategy",
-   "digital marketing & strategy",
-   "digi marketing strategy",
-   "strategy marketing digital",
-   "content marketing strategy"
+  "supporting": [],
+  "related": [
+   "digital marketing strategies data automation ai & analytics"
   ],
   "st": "Planned"
  },
@@ -7695,12 +8064,13 @@
   "cpcUsd": 9.49,
   "poolMatch": "small business branding",
   "supporting": [
-   "small lending business",
-   "business grants for small business",
-   "small business insurance",
-   "business insurance for small business",
-   "business small insurance",
-   "insurance and small business"
+   "small business branding consultant",
+   "small business marketing and branding",
+   "branding help small business",
+   "branding solutions for small business"
+  ],
+  "related": [
+   "company branding for small businesses"
   ],
   "st": "Planned"
  },
@@ -7720,12 +8090,24 @@
   "cpcUsd": 2,
   "poolMatch": "life insurance marketing agency",
   "supporting": [
-   "marketing in insurance",
-   "insurance marketing firm",
-   "digital marketing in insurance",
-   "insurance marketing companies",
-   "marketing for insurance companies",
-   "marketing company insurance"
+   "prospecting life insurance",
+   "digital marketing for life insurance agents",
+   "life insurance marketing agency",
+   "life insurance marketing companies"
+  ],
+  "related": [
+   "everquote life insurance leads",
+   "small business life insurance",
+   "best life insurance leads",
+   "good life insurance leads",
+   "live transfer life insurance leads",
+   "life insurance lead generation",
+   "free life insurance leads for agents",
+   "inbound life insurance leads",
+   "life insurance for small business owners",
+   "exclusive life insurance leads",
+   "group life insurance for small business",
+   "aged life insurance leads"
   ],
   "st": "Planned"
  },
@@ -7746,10 +8128,10 @@
   "poolMatch": "wordpress security",
   "supporting": [
    "wordpress security plugins",
-   "wordpress and security",
    "wordpress wp security",
    "all in one security wordpress"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7768,10 +8150,9 @@
   "cpcUsd": 1.18,
   "poolMatch": "url structure",
   "supporting": [
-   "url structure for seo",
-   "seo and url structure",
-   "url structure in seo"
+   "url structure for seo"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7789,14 +8170,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7815,12 +8190,9 @@
   "cpcUsd": 14.98,
   "poolMatch": "law firm reviews",
   "supporting": [
-   "law firm seo firm",
-   "morgan and morgan law firm reviews",
-   "morgan & morgan law firm reviews",
-   "blakeley law firm reviews",
-   "law firms ai"
+   "blakeley law firm reviews"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7839,6 +8211,7 @@
   "cpcUsd": 3.15,
   "poolMatch": "product photography cost",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7857,10 +8230,10 @@
   "cpcUsd": 1.96,
   "poolMatch": "quality score",
   "supporting": [
-   "score quality",
    "google ads quality score",
    "google quality score"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7885,6 +8258,7 @@
    "email marketing segmentation strategy",
    "email segmentation best practices"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7902,11 +8276,8 @@
   "cpcPkr": 4019,
   "cpcUsd": 14.35,
   "poolMatch": "ai data privacy",
-  "supporting": [
-   "ai and data privacy",
-   "data privacy in ai",
-   "data privacy and ai"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7926,9 +8297,9 @@
   "poolMatch": "upselling and cross selling",
   "supporting": [
    "cross selling and upselling difference",
-   "define cross selling and upselling",
-   "upselling cross selling"
+   "define cross selling and upselling"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7947,11 +8318,9 @@
   "cpcUsd": 0,
   "poolMatch": "financial advisor website marketing",
   "supporting": [
-   "financial advisor leads",
-   "financial advisors linkedin",
-   "advertising for financial advisors",
-   "financial marketing advisor"
+   "financial advisor website marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7970,13 +8339,9 @@
   "cpcUsd": 167.35,
   "poolMatch": "payroll loans for small business",
   "supporting": [
-   "small lending business",
-   "business grants for small business",
-   "small business insurance",
-   "business insurance for small business",
-   "business small insurance",
-   "insurance and small business"
+   "payroll loans for small business"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -7995,10 +8360,9 @@
   "cpcUsd": 1.42,
   "poolMatch": "javascript seo",
   "supporting": [
-   "javascript and seo",
-   "google javascript seo",
-   "javascript google seo"
+   "google javascript seo"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8017,10 +8381,9 @@
   "cpcUsd": 3.22,
   "poolMatch": "wordpress backup",
   "supporting": [
-   "wordpress backup plugin",
-   "backup on wordpress",
-   "backup your wordpress"
+   "wordpress backup plugin"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8038,11 +8401,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "local seo",
-   "seo local seo",
-   "my local seo"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8060,14 +8420,8 @@
   "cpcPkr": 2359,
   "cpcUsd": 8.43,
   "poolMatch": "luxury real estate marketing",
-  "supporting": [
-   "real estate marketing",
-   "real estate and marketing",
-   "real marketing",
-   "real estate marketing agency",
-   "real estate digital marketing",
-   "real estate social media marketing"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8085,14 +8439,8 @@
   "cpcPkr": 13317,
   "cpcUsd": 47.56,
   "poolMatch": "hvac google ads",
-  "supporting": [
-   "google ads pricing",
-   "google ad rates",
-   "google ad fees",
-   "ads on google cost",
-   "google ads agent",
-   "agency google ads"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8113,7 +8461,9 @@
   "supporting": [
    "guest blogging sites",
    "guest blogging website",
-   "guest blogging services",
+   "guest blogging services"
+  ],
+  "related": [
    "just get blogging guest posting service"
   ],
   "st": "Planned"
@@ -8134,13 +8484,9 @@
   "cpcUsd": 0.59,
   "poolMatch": "ai content detection",
   "supporting": [
-   "ai content detection tool",
-   "ai content detection tools",
-   "content writing ai",
-   "ai content writers",
-   "ai for content writing",
-   "ai content editor"
+   "ai content detection tool"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8159,12 +8505,26 @@
   "cpcUsd": 5.65,
   "poolMatch": "go to market strategy template",
   "supporting": [
+   "go to market strategy template",
    "go to market strategy sample",
    "example go to market strategy",
-   "market strategy sample",
    "go to market strategy slide",
-   "go to market strategy template ppt",
-   "go to market strategy powerpoint template"
+   "go to market strategy powerpoint template",
+   "go to market strategy slide pitch deck"
+  ],
+  "related": [
+   "sample go to market plan",
+   "go to market plan example",
+   "go to market strategy deck",
+   "b2b saas go to market strategy template",
+   "go to market strategy template word",
+   "saas go to market strategy template",
+   "go to market strategy document",
+   "go to market strategy slide example",
+   "go to market plan slide",
+   "go to market strategy template excel",
+   "go to market strategy template free",
+   "product go to market strategy template"
   ],
   "st": "Planned"
  },
@@ -8184,13 +8544,10 @@
   "cpcUsd": 0,
   "poolMatch": "social media marketing for mortgage loan officers",
   "supporting": [
-   "digital marketing in social media",
-   "social media marketing manager",
-   "marketing and social media manager",
-   "social media management marketing",
-   "social media content marketing",
-   "social media and content marketing"
+   "social media marketing for mortgage loan officers",
+   "loan officer social media"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8208,14 +8565,8 @@
   "cpcPkr": 1990,
   "cpcUsd": 7.11,
   "poolMatch": "influencer marketing cost",
-  "supporting": [
-   "marketing cost",
-   "cost for digital marketing",
-   "digital influencer marketing",
-   "cost for influencer marketing",
-   "website marketing cost",
-   "online marketing cost"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8238,6 +8589,7 @@
    "duplicate content and seo",
    "check website for duplicate content"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8256,13 +8608,12 @@
   "cpcUsd": 70.21,
   "poolMatch": "business owners policies",
   "supporting": [
-   "insurance for business owner",
-   "insurance business owner",
-   "loans for business owners",
    "state farm business owners policy",
-   "seo for business owners",
-   "healthcare for business owners"
+   "small business owners policy",
+   "small business owners policy insurance",
+   "health insurance policies for small business owners"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8281,12 +8632,26 @@
   "cpcUsd": 2.04,
   "poolMatch": "wordpress website themes",
   "supporting": [
-   "wordpress blog themes",
+   "wordpress website themes",
    "ecommerce website theme wordpress",
    "portfolio website wordpress theme",
    "free website themes for wordpress",
    "wordpress real estate themes",
    "free ecommerce wordpress themes"
+  ],
+  "related": [
+   "themeforest wordpress theme",
+   "ecommerce website wordpress theme free",
+   "free wordpress blog themes",
+   "wordpress themes business",
+   "minimalist wordpress blog themes",
+   "one page wordpress theme",
+   "wordpress 1 page theme",
+   "wordpress landing page themes",
+   "best wordpress blog theme",
+   "wordpress restaurant themes",
+   "best ecommerce theme for wordpress",
+   "wordpress one page theme free"
   ],
   "st": "Planned"
  },
@@ -8305,13 +8670,9 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "local seo",
-   "seo local seo",
-   "local seo company",
-   "seo local company",
-   "seo for local companies",
-   "local seo companies near me"
+  "supporting": [],
+  "related": [
+   "insurance for small cleaning company"
   ],
   "st": "Planned"
  },
@@ -8332,11 +8693,25 @@
   "poolMatch": "free seo research tools",
   "supporting": [
    "free keyword tool",
-   "keyword seo tool",
-   "seo research tool",
    "free seo tools for keyword research",
    "free seo keyword search tool",
-   "seo keyword analysis tool free"
+   "seo keyword analysis tool free",
+   "free seo research tools",
+   "free keyword seo tool"
+  ],
+  "related": [
+   "free keyword research tool",
+   "free keyword search tool",
+   "free keyword analysis tool",
+   "google keyword planner tool free",
+   "wordstream free keyword tool",
+   "best free keyword research tool",
+   "best free keyword search tools",
+   "google keyword search tool free",
+   "free keyword research tool google",
+   "youtube keyword tool free",
+   "keyword planner tool free",
+   "free keyword planning tools"
   ],
   "st": "Planned"
  },
@@ -8356,6 +8731,7 @@
   "cpcUsd": 23.91,
   "poolMatch": "hearing aid marketing",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8374,13 +8750,10 @@
   "cpcUsd": 12.31,
   "poolMatch": "ppc landing page",
   "supporting": [
-   "wordpress landing page",
-   "one page landing page",
-   "landing page themeforest",
-   "localized landing pages",
-   "email landing page",
-   "ppc landing page design"
+   "ppc landing page design",
+   "ppc landing page examples"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8399,12 +8772,22 @@
   "cpcUsd": 8.56,
   "poolMatch": "digital influencer marketing",
   "supporting": [
-   "cost for influencer marketing",
+   "digital influencer marketing",
    "influencer marketing brief",
    "online influencer marketing",
    "influencer video marketing",
    "ugc influencer marketing",
-   "influencer marketing in digital marketing"
+   "influencer content marketing"
+  ],
+  "related": [
+   "influencer marketing strategy template",
+   "digital influencer marketing agency",
+   "influencer marketing proposal sample",
+   "influencer marketing campaign strategy",
+   "top content marketing influencers",
+   "influencer marketing fiverr",
+   "influencer marketing paid media",
+   "shane barker influencer marketing"
   ],
   "st": "Planned"
  },
@@ -8424,9 +8807,9 @@
   "cpcUsd": 16.46,
   "poolMatch": "ai overviews seo",
   "supporting": [
-   "best seo ai writer",
-   "best ai writer for seo"
+   "best seo ai writer"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8445,12 +8828,22 @@
   "cpcUsd": 11.92,
   "poolMatch": "marketing content calendar",
   "supporting": [
-   "marketing social media calendar",
    "annual marketing calendar template",
    "yearly marketing calendar template",
    "marketing campaign calendar template",
-   "marketing content calendar examples",
-   "marketing planning calendar template"
+   "marketing planning calendar template",
+   "monthly marketing calendar template",
+   "marketing campaign calendar example"
+  ],
+  "related": [
+   "marketing strategy calendar template",
+   "marketing editorial calendar template",
+   "marketing promotion calendar template",
+   "marketing communications calendar template",
+   "quarterly marketing calendar template",
+   "marketing plan calendar example",
+   "restaurant marketing calendar template",
+   "marketing calendar template powerpoint"
   ],
   "st": "Planned"
  },
@@ -8470,12 +8863,26 @@
   "cpcUsd": 0,
   "poolMatch": "commercial insurance marketing",
   "supporting": [
-   "marketing in insurance",
-   "insurance marketing firm",
-   "digital marketing in insurance",
-   "commercial property marketing",
-   "insurance marketing companies",
-   "marketing for insurance companies"
+   "commercial insurance leads",
+   "small commercial insurance",
+   "sme commercial insurance",
+   "insureon commercial insurance",
+   "coverwallet commercial insurance",
+   "commercial insurance prospecting"
+  ],
+  "related": [
+   "commercial liability insurance for small business",
+   "small business commercial vehicle insurance",
+   "commercial insurance for small business",
+   "small business commercial property insurance",
+   "commercial insurance lead generation",
+   "best commercial insurance for small business",
+   "commercial insurance leads for agents",
+   "commercial truck insurance leads",
+   "cheap commercial business insurance",
+   "best commercial insurance company for small business",
+   "small business commercial insurance quotes",
+   "chubb small commercial insurance"
   ],
   "st": "Planned"
  },
@@ -8498,6 +8905,7 @@
    "marketing agency retainer",
    "digital marketing retainer"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8516,13 +8924,11 @@
   "cpcUsd": 11.99,
   "poolMatch": "move wordpress site",
   "supporting": [
-   "wordpress blog site",
-   "wordpress site",
-   "wordpress site templates",
-   "multi site wordpress",
-   "wordpress site development",
-   "build wordpress site"
+   "move wordpress site to new host",
+   "move wordpress site to another host",
+   "move wordpress site to new domain"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8542,8 +8948,10 @@
   "poolMatch": "equipment financing for startups",
   "supporting": [
    "small business equipment financing",
+   "equipment financing for startups",
    "startup business equipment financing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8561,14 +8969,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "local seo for landscapers",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8587,12 +8989,23 @@
   "cpcUsd": 8.47,
   "poolMatch": "long tail keywords finder",
   "supporting": [
+   "long tail keywords finder",
    "long tail keyword research tool",
    "long tail keyword search tool",
    "long tail keyword research",
    "free long tail keyword tool",
-   "long tail keyword search",
-   "long tail keyword generator free"
+   "long tail keyword search"
+  ],
+  "related": [
+   "long tail keyword generator free",
+   "long tail keywords tool",
+   "best long tail keyword research tool",
+   "long tail keyword research tool free",
+   "find long tail keywords free",
+   "long tail keywords free",
+   "long tail keyword suggestion tool",
+   "best free long tail keyword tool",
+   "long tail keyword generator tool"
   ],
   "st": "Planned"
  },
@@ -8612,6 +9025,7 @@
   "cpcUsd": 1.99,
   "poolMatch": "nutritionist marketing",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8631,9 +9045,9 @@
   "poolMatch": "offline conversion tracking",
   "supporting": [
    "google ads offline conversion tracking",
-   "offline conversion tracking google ads",
    "google offline conversion tracking"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8653,9 +9067,9 @@
   "poolMatch": "copywriting formulas",
   "supporting": [
    "aida copywriting formula",
-   "formula copywriting",
    "formula pas copywriting"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8673,14 +9087,8 @@
   "cpcPkr": 2954,
   "cpcUsd": 10.55,
   "poolMatch": "ai proposal writing",
-  "supporting": [
-   "ai writing tools",
-   "ai writing tool",
-   "ai for writing",
-   "content writing ai",
-   "ai writing app",
-   "ai writing application"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8699,12 +9107,26 @@
   "cpcUsd": 4.21,
   "poolMatch": "sales plan templates",
   "supporting": [
+   "sales plan templates",
    "sales plan format",
    "sales plan example",
    "sample sales plan",
    "sales plan template example",
-   "sales and marketing plan template",
-   "sales marketing plan template"
+   "sample sales and marketing plan"
+  ],
+  "related": [
+   "sales plan strategy template",
+   "sales plan strategy example",
+   "sales and marketing plan example",
+   "sales plan presentation",
+   "sales plan template free",
+   "sales plan template word",
+   "territory sales plan example",
+   "sample territory sales plan",
+   "example action plan for sales and marketing",
+   "writing a sales plan",
+   "one page sales plan",
+   "sales plan excel"
   ],
   "st": "Planned"
  },
@@ -8723,14 +9145,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "finra social media",
-  "supporting": [
-   "sprout social social media",
-   "social media management",
-   "social media mgmt",
-   "social media and management",
-   "social media plans",
-   "businesses in social media"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8749,10 +9165,9 @@
   "cpcUsd": 2.34,
   "poolMatch": "wordpress updates",
   "supporting": [
-   "update php wordpress",
-   "php update wordpress",
-   "update php for wordpress"
+   "update php wordpress"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8771,13 +9186,10 @@
   "cpcUsd": 1.99,
   "poolMatch": "newspaper advertising cost",
   "supporting": [
-   "google advertising cost",
-   "instagram cost of advertising",
-   "facebook advertising cost",
-   "fb advertising cost",
-   "cost for google advertising",
-   "online advertising costs"
+   "local newspaper advertising costs",
+   "low cost newspaper advertising"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8796,12 +9208,16 @@
   "cpcUsd": 3.74,
   "poolMatch": "seo blog writing",
   "supporting": [
+   "seo blog writing",
    "seo blog writing services",
    "seo optimized blog posts",
    "seo blog post writer",
    "writing blog posts for seo",
-   "writing seo blog posts",
    "seo content blog"
+  ],
+  "related": [
+   "writing blog content for seo",
+   "seo blog content writer"
   ],
   "st": "Planned"
  },
@@ -8820,11 +9236,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "local seo for pest control",
-  "supporting": [
-   "local seo",
-   "seo local seo",
-   "my local seo"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8843,12 +9256,26 @@
   "cpcUsd": 40,
   "poolMatch": "business loan with bad personal credit",
   "supporting": [
-   "business loans",
-   "loan business loan",
-   "line of credit business loans",
-   "business credit line loan",
-   "low credit business loan",
-   "line of credit loan for small business"
+   "small business loan for startup business bad credit",
+   "business loan with bad personal credit",
+   "small business loans bad personal credit",
+   "need a business loan with bad credit",
+   "bad credit startup business loans guaranteed approval",
+   "i have bad credit and need a business loan"
+  ],
+  "related": [
+   "loans for first time business owners with bad credit",
+   "get business loan with bad personal credit",
+   "obtaining a business loan with bad personal credit",
+   "government loans to start a business with bad credit",
+   "business loan for new business bad credit",
+   "no doc bad credit business loans",
+   "bad cibil business loan",
+   "hard money business loans bad credit",
+   "business loans to start a business bad credit",
+   "small business loans to start a business with bad credit",
+   "startup business loans with bad personal credit",
+   "taking out a business loan with bad credit"
   ],
   "st": "Planned"
  },
@@ -8868,10 +9295,10 @@
   "cpcUsd": 3.04,
   "poolMatch": "semrush seo report",
   "supporting": [
-   "competitor analysis seo report",
    "seo keyword analysis report",
    "seo keyword research report"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8890,13 +9317,10 @@
   "cpcUsd": 8.35,
   "poolMatch": "wordpress speed optimization",
   "supporting": [
-   "speed optimization in wordpress",
-   "wordpress optimization",
-   "wordpress site optimization",
-   "wordpress website optimization",
    "wordpress site speed optimization",
-   "wordpress optimization service"
+   "wordpress page speed optimization"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8914,14 +9338,8 @@
   "cpcPkr": 5342,
   "cpcUsd": 19.08,
   "poolMatch": "google ads for roofers",
-  "supporting": [
-   "google ads pricing",
-   "google ad rates",
-   "google ad fees",
-   "ads on google cost",
-   "google ads agent",
-   "agency google ads"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8940,12 +9358,20 @@
   "cpcUsd": 8.51,
   "poolMatch": "content distribution strategy",
   "supporting": [
+   "content distribution strategy",
    "content distribution marketing",
    "content distribution plan",
    "content marketing distribution strategy",
    "content marketing distribution plan",
-   "b2b content distribution strategy",
-   "digital content distribution strategy"
+   "b2b content distribution strategy"
+  ],
+  "related": [
+   "digital content distribution strategy",
+   "effective content distribution strategy",
+   "seo content distribution",
+   "video content distribution strategy",
+   "content distribution plan template",
+   "content distribution strategy template"
   ],
   "st": "Planned"
  },
@@ -8964,11 +9390,8 @@
   "cpcPkr": 8411,
   "cpcUsd": 30.04,
   "poolMatch": "ai competitor analysis",
-  "supporting": [
-   "seo analysis competitors",
-   "keyword competitor analysis",
-   "competitor analysis ai"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -8986,7 +9409,10 @@
   "cpcPkr": 4586,
   "cpcUsd": 16.38,
   "poolMatch": "email marketing dashboard",
-  "supporting": [],
+  "supporting": [
+   "email marketing dashboard"
+  ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9005,11 +9431,13 @@
   "cpcUsd": 0,
   "poolMatch": "content marketing for banks",
   "supporting": [
+   "content marketing for banks",
    "digital marketing strategy for banks",
    "bank marketing plan example",
    "bank marketing budget",
    "bank marketing budget allocation"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9027,9 +9455,8 @@
   "cpcPkr": 163,
   "cpcUsd": 0.58,
   "poolMatch": "google ads for medical practice",
-  "supporting": [
-   "medical practice google ads"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9047,14 +9474,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "local seo for moving companies",
-  "supporting": [
-   "local seo",
-   "seo local seo",
-   "local seo company",
-   "seo local company",
-   "seo for local companies",
-   "local seo companies near me"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9074,9 +9495,9 @@
   "poolMatch": "flyer printing cost",
   "supporting": [
    "low cost flyer printing",
-   "1000 flyers printing cost",
-   "staples flyer printing cost"
+   "1000 flyers printing cost"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9095,6 +9516,7 @@
   "cpcUsd": 4.75,
   "poolMatch": "seo myths",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9114,11 +9536,25 @@
   "poolMatch": "marketing plan business plan",
   "supporting": [
    "small business health plans",
+   "insurance plans for small business",
+   "marketing plan business plan",
+   "marketing company business plan",
+   "business health insurance plans",
+   "business medical insurance plans"
+  ],
+  "related": [
    "health plans for small business owners",
    "health insurance plans for small business",
-   "insurance plans for small business",
    "medical insurance plans for small business",
-   "marketing company business plan"
+   "group healthcare plans for small business",
+   "health insurance plans for small business owners",
+   "health care plans for small business owners",
+   "target market examples business plan",
+   "business plan target market sample",
+   "small business insurance plans for employees",
+   "small business dental plans",
+   "affordable health insurance plans for small business",
+   "example of marketing mix in business plan"
   ],
   "st": "Planned"
  },
@@ -9142,6 +9578,7 @@
    "lossless image compression",
    "panda image compression"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9164,6 +9601,7 @@
    "google ads keyword match types",
    "negative keyword match types"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9183,8 +9621,10 @@
   "poolMatch": "hashtags",
   "supporting": [
    "ig hashtags",
-   "trending instagram hashtags",
    "trending hashtags"
+  ],
+  "related": [
+   "trending instagram hashtags"
   ],
   "st": "Planned"
  },
@@ -9204,6 +9644,7 @@
   "cpcUsd": 15.12,
   "poolMatch": "does google penalize ai content",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9222,8 +9663,9 @@
   "cpcUsd": 6.86,
   "poolMatch": "email marketing kpis",
   "supporting": [
-   "email marketing kpis 2022"
+   "email marketing kpis"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9242,6 +9684,7 @@
   "cpcUsd": 0,
   "poolMatch": "credit repair marketing",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9263,9 +9706,12 @@
    "website marketing for law firms",
    "law firm website seo",
    "website optimization for law firms",
-   "website design firm pricing",
    "website design and marketing for small law firms",
+   "law firm website design and seo",
    "seo company for law firm websites"
+  ],
+  "related": [
+   "seo marketing for law firm websites"
   ],
   "st": "Planned"
  },
@@ -9285,6 +9731,7 @@
   "cpcUsd": 0,
   "poolMatch": "hyperlocal digital marketing",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9303,13 +9750,9 @@
   "cpcUsd": 0.66,
   "poolMatch": "seo vs ppc",
   "supporting": [
-   "ppc and seo marketing",
-   "seo ppc agency",
-   "ppc and seo agency",
-   "seo and ppc agency",
-   "seo ppc management",
-   "seo and ppc management"
+   "seo vs ppc which is better"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9328,11 +9771,9 @@
   "cpcUsd": 8.2,
   "poolMatch": "marketing budget as a percentage of revenue",
   "supporting": [
-   "marketing budget as percentage of revenue by industry",
-   "marketing budget percentage",
-   "marketing budget based on revenue",
-   "marketing budget of revenue"
+   "marketing budget as percentage of revenue by industry"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9356,6 +9797,7 @@
    "wordpress com staging site",
    "wordpress staging to live"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9374,10 +9816,9 @@
   "cpcUsd": 67.48,
   "poolMatch": "business emergency fund",
   "supporting": [
-   "emergency business loan",
-   "emergency funds for small business",
-   "emergency fund business"
+   "emergency funds for small business"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9395,14 +9836,8 @@
   "cpcPkr": 6378,
   "cpcUsd": 22.78,
   "poolMatch": "google ads disapproved",
-  "supporting": [
-   "google ads pricing",
-   "google ad rates",
-   "google ad fees",
-   "ads on google cost",
-   "google ads agent",
-   "agency google ads"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9421,13 +9856,11 @@
   "cpcUsd": 2.95,
   "poolMatch": "social media crisis",
   "supporting": [
-   "sprout social social media",
-   "social media management",
-   "social media mgmt",
-   "social media and management",
-   "social media plans",
-   "businesses in social media"
+   "social media crisis management",
+   "social crisis management",
+   "social media pr crisis"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9446,12 +9879,12 @@
   "cpcUsd": 26.08,
   "poolMatch": "free ai tools for small business",
   "supporting": [
-   "crm tools for small business",
-   "free crm for small business",
-   "best ai for small business",
-   "free ai tools for marketing",
-   "free ai marketing tools",
-   "ai solutions for small business"
+   "free ai tools for marketing"
+  ],
+  "related": [
+   "free ai tools for digital marketing",
+   "best free ai tools for digital marketing",
+   "free ai tool for blog writing"
   ],
   "st": "Planned"
  },
@@ -9473,10 +9906,24 @@
   "supporting": [
    "best free crm systems",
    "free crm for small business",
+   "free crm for startups",
+   "best free crm for startups",
+   "best free crm for freelancers",
+   "free crm tools for startups"
+  ],
+  "related": [
    "best free crm for small business",
    "free crm software for small business",
    "free crm tools for small business",
-   "free crm tool for small business"
+   "free crm systems for small business",
+   "free open source crm software for small business",
+   "best free crm software for small business",
+   "best free crm app for small business",
+   "simple crm for small business free",
+   "free crm solutions for small businesses",
+   "free crm with marketing automation",
+   "free crm software for startups",
+   "best free crm tools for small business"
   ],
   "st": "Planned"
  },
@@ -9495,9 +9942,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "google ads for financial advisors",
-  "supporting": [
-   "financial advisor google ads"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9516,12 +9962,11 @@
   "cpcUsd": 2.66,
   "poolMatch": "on page off page and technical seo",
   "supporting": [
-   "on page seo checklist",
-   "on page technical seo",
-   "off page seo in digital marketing",
-   "on page off page technical seo",
-   "on page seo off page seo technical seo",
-   "local seo pages"
+   "on page off page and technical seo",
+   "off page seo in digital marketing"
+  ],
+  "related": [
+   "off page content writing"
   ],
   "st": "Planned"
  },
@@ -9541,13 +9986,9 @@
   "cpcUsd": 0,
   "poolMatch": "local seo for accountants",
   "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
+   "local seo services for accountants"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9565,14 +10006,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "seo marketing for lawyers",
-   "lawyer seo marketing",
-   "injury lawyer marketing",
-   "marketing for immigration lawyers",
-   "content marketing for lawyers",
-   "marketing for employment lawyers"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9591,9 +10026,9 @@
   "cpcUsd": 3.54,
   "poolMatch": "copywriting rates",
   "supporting": [
-   "website copywriting rates",
    "web copywriting rates"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9613,9 +10048,9 @@
   "poolMatch": "wordpress blocks",
   "supporting": [
    "block quote wordpress",
-   "block in wordpress",
    "wordpress block editor"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9638,6 +10073,7 @@
    "page is not indexed crawled currently not indexed",
    "page is not indexed page with redirect"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9655,10 +10091,8 @@
   "cpcPkr": 1084,
   "cpcUsd": 3.87,
   "poolMatch": "google ads account structure",
-  "supporting": [
-   "google ads agency account",
-   "google ads account cost"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9676,11 +10110,8 @@
   "cpcPkr": 25,
   "cpcUsd": 0.09,
   "poolMatch": "youtube shorts",
-  "supporting": [
-   "youtube shorts download",
-   "youtube shorts downloader",
-   "download youtube shorts"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9698,9 +10129,8 @@
   "cpcPkr": 2625,
   "cpcUsd": 9.38,
   "poolMatch": "ai lead scoring",
-  "supporting": [
-   "lead scoring ai"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9719,13 +10149,9 @@
   "cpcUsd": 15.6,
   "poolMatch": "how to hire a digital marketing agency",
   "supporting": [
-   "digital marketing agency",
-   "agency marketing digital",
-   "marketing agency digital",
-   "digital marketing advertising agency",
-   "digital marketing and advertising agency",
-   "digital marketing agency near me"
+   "how to hire a marketing agency"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9744,6 +10170,7 @@
   "cpcUsd": 0,
   "poolMatch": "insurance blog ideas",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9761,14 +10188,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "local seo for photographers",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9787,11 +10208,13 @@
   "cpcUsd": 2.64,
   "poolMatch": "pricing strategy sample",
   "supporting": [
+   "pricing strategy sample",
    "pricing strategy template",
-   "marketing plan pricing strategy example",
    "content strategy pricing",
-   "digital marketing pricing strategy",
-   "pricing strategies in digital marketing"
+   "digital marketing pricing strategy"
+  ],
+  "related": [
+   "marketing plan pricing strategy example"
   ],
   "st": "Planned"
  },
@@ -9810,7 +10233,10 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "veterinary content marketing",
-  "supporting": [],
+  "supporting": [
+   "veterinary content marketing"
+  ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9829,11 +10255,11 @@
   "cpcUsd": 3.44,
   "poolMatch": "wordpress portfolio website",
   "supporting": [
-   "portfolio website wordpress theme",
-   "one page portfolio website",
+   "wordpress portfolio website",
    "portfolio website themeforest",
    "portfolio website templates wordpress"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9852,6 +10278,7 @@
   "cpcUsd": 0.7,
   "poolMatch": "crawl budget seo",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9870,10 +10297,9 @@
   "cpcUsd": 6.37,
   "poolMatch": "wordpress domain name cost",
   "supporting": [
-   "domain name services",
-   "domain name search",
-   "wordpress domain cost"
+   "wordpress domain name cost"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9891,14 +10317,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9920,9 +10340,12 @@
    "google ads click through rate",
    "click through rate for facebook ads",
    "average click through rate for facebook ads",
-   "average click through rate on facebook ads",
-   "facebook ads average click through rate",
-   "good click through rate facebook ads"
+   "good click through rate facebook ads",
+   "average click through rate google ads",
+   "average google click through rate"
+  ],
+  "related": [
+   "good google ads click through rate"
   ],
   "st": "Planned"
  },
@@ -9942,8 +10365,9 @@
   "cpcUsd": 3.37,
   "poolMatch": "re engagement email",
   "supporting": [
-   "re engagement email examples",
-   "examples of re engagement emails",
+   "re engagement email examples"
+  ],
+  "related": [
    "re engagement sample email to win back old customers"
   ],
   "st": "Planned"
@@ -9964,11 +10388,10 @@
   "cpcUsd": 13.16,
   "poolMatch": "ai marketing analytics",
   "supporting": [
-   "ai in marketing analytics",
-   "digital marketing strategies data automation ai & analytics",
-   "marketing analytics ai",
+   "ai marketing analytics",
    "ai for predictive analytics marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -9987,10 +10410,10 @@
   "cpcUsd": 7.06,
   "poolMatch": "marketing mistakes",
   "supporting": [
-   "mistake marketing",
    "digital marketing mistakes",
    "affiliate marketing mistakes"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10009,6 +10432,7 @@
   "cpcUsd": 0,
   "poolMatch": "tax season marketing",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10027,9 +10451,9 @@
   "cpcUsd": 0,
   "poolMatch": "google analytics 4 review",
   "supporting": [
-   "cpc google analytics",
-   "ppc in google analytics"
+   "google analytics 4 review"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10048,13 +10472,9 @@
   "cpcUsd": 0,
   "poolMatch": "medical website design cost",
   "supporting": [
-   "website design prices",
-   "website footer design",
-   "blog website design",
-   "woocommerce website design",
-   "website design fees",
-   "website design charges"
+   "medical website design cost"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10073,12 +10493,11 @@
   "cpcUsd": 42.16,
   "poolMatch": "credit score for business credit card",
   "supporting": [
-   "business card credit card",
-   "business credit card",
-   "business credit line of credit",
-   "business credit account",
-   "small business credit",
-   "business credit loans"
+   "business loans for low credit scores",
+   "credit score for business credit card"
+  ],
+  "related": [
+   "credit score needed for navy federal business credit card"
   ],
   "st": "Planned"
  },
@@ -10098,13 +10517,11 @@
   "cpcUsd": 1.76,
   "poolMatch": "web design trends",
   "supporting": [
-   "web design cost",
-   "web design fees",
-   "redesign web design",
-   "web design and redesign",
-   "web design redesign",
-   "web design pricing"
+   "modern web design trends",
+   "recent trends in web design",
+   "current web design trends"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10125,6 +10542,7 @@
   "supporting": [
    "branding package cost"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10142,14 +10560,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10167,7 +10579,10 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "keyword in title tag",
-  "supporting": [],
+  "supporting": [
+   "keyword in title tag"
+  ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10185,9 +10600,8 @@
   "cpcPkr": 478,
   "cpcUsd": 1.71,
   "poolMatch": "ad copy ai",
-  "supporting": [
-   "ad copy ai generator"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10206,12 +10620,12 @@
   "cpcUsd": 2.93,
   "poolMatch": "seo content brief",
   "supporting": [
+   "seo content brief",
    "content strategy brief",
    "content marketing brief",
-   "content brief seo",
-   "brief content marketing",
    "content strategy brief template"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10229,14 +10643,8 @@
   "cpcPkr": 3265,
   "cpcUsd": 11.66,
   "poolMatch": "ai prompts for marketing",
-  "supporting": [
-   "ai tools for marketing",
-   "ai marketing platform",
-   "ai marketing automation",
-   "ai in marketing automation",
-   "marketing ai tools",
-   "marketing ai tool"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10255,9 +10663,11 @@
   "cpcUsd": 2.13,
   "poolMatch": "lead nurturing emails",
   "supporting": [
+   "lead nurturing emails",
    "lead nurturing email marketing",
    "lead nurturing email campaign"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10276,6 +10686,7 @@
   "cpcUsd": 0,
   "poolMatch": "retirement seminar marketing",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10294,10 +10705,9 @@
   "cpcUsd": 0.64,
   "poolMatch": "wordpress user roles",
   "supporting": [
-   "role user wordpress",
-   "user roles on wordpress",
    "wordpress user role editor"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10320,6 +10730,7 @@
    "doctor reviews by patients",
    "dr reviews by patients"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10337,7 +10748,10 @@
   "cpcPkr": 8795,
   "cpcUsd": 31.41,
   "poolMatch": "inventory financing for startups",
-  "supporting": [],
+  "supporting": [
+   "inventory financing for startups"
+  ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10356,6 +10770,7 @@
   "cpcUsd": 0,
   "poolMatch": "semrush internal linking",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10373,11 +10788,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "local seo for car dealers",
-  "supporting": [
-   "local seo",
-   "seo local seo",
-   "my local seo"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10395,11 +10807,8 @@
   "cpcPkr": 486,
   "cpcUsd": 1.74,
   "poolMatch": "facebook ads not delivering",
-  "supporting": [
-   "ad not delivering facebook",
-   "not delivering facebook ads",
-   "facebook ad is not delivering"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10419,11 +10828,18 @@
   "poolMatch": "instagram video marketing",
   "supporting": [
    "small business marketing instagram",
-   "video marketing on instagram",
+   "instagram video marketing",
    "instagram content marketing",
-   "instagram marketing strategy for small business",
    "instagram marketing manager",
-   "marketing manager instagram"
+   "digital marketing content for instagram",
+   "content marketing instagram examples"
+  ],
+  "related": [
+   "instagram marketing strategy for small business",
+   "content marketing strategy for instagram",
+   "instagram marketing strategy template",
+   "instagram marketing plan example",
+   "instagram marketing budget"
   ],
   "st": "Planned"
  },
@@ -10442,9 +10858,8 @@
   "cpcPkr": 6392,
   "cpcUsd": 22.83,
   "poolMatch": "ai policy for business",
-  "supporting": [
-   "business owners policies"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10464,8 +10879,10 @@
   "poolMatch": "email customer journey",
   "supporting": [
    "customer journey email marketing",
+   "email customer journey",
    "customer journey automation platform"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10484,12 +10901,26 @@
   "cpcUsd": 0,
   "poolMatch": "content marketing for financial advisors",
   "supporting": [
-   "content marketing",
-   "content marketing content",
-   "content marketing marketing",
-   "content marketing what is",
-   "content marketing financial services",
-   "content marketing in financial services"
+   "financial advisor marketing services",
+   "marketing agency for financial advisors",
+   "financial advisor internet marketing",
+   "digital marketing agency for financial advisors",
+   "financial advisor marketing plan example",
+   "digital marketing strategy financial advisors"
+  ],
+  "related": [
+   "sample marketing plan for financial advisors",
+   "best marketing for financial advisors",
+   "marketing for independent financial advisors",
+   "financial advisor marketing consultant",
+   "guerrilla marketing for financial advisors",
+   "marketing companies for financial advisors",
+   "webinar marketing for financial advisors",
+   "financial advisor marketing system",
+   "financial advisor marketing campaigns",
+   "financial advisor marketing coach",
+   "financial advisor marketing leads",
+   "financial advisor marketing to millennials"
   ],
   "st": "Planned"
  },
@@ -10509,12 +10940,15 @@
   "cpcUsd": 8.41,
   "poolMatch": "cost per lead facebook",
   "supporting": [
-   "google leads cost",
    "cost per lead in digital marketing",
    "cost per lead google ads",
-   "cost per lead facebook ads",
-   "facebook ads cost per lead",
-   "facebook lead ads cost per lead"
+   "cost per lead insurance",
+   "average cost per lead google ads",
+   "google cost per lead"
+  ],
+  "related": [
+   "google pay per lead",
+   "pay per lead google ads"
   ],
   "st": "Planned"
  },
@@ -10534,13 +10968,9 @@
   "cpcUsd": 4.22,
   "poolMatch": "landing page design price",
   "supporting": [
-   "wordpress landing page",
-   "blog page design",
-   "faq page design",
-   "one page landing page",
-   "landing page themeforest",
-   "localized landing pages"
+   "landing page design price"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10558,9 +10988,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "semrush page speed",
-  "supporting": [
-   "wordpress page speed optimization"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10579,9 +11008,9 @@
   "cpcUsd": 0,
   "poolMatch": "addiction treatment marketing",
   "supporting": [
-   "marketing for addiction treatment",
    "addiction treatment marketing agency"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10601,11 +11030,12 @@
   "poolMatch": "commercial auto insurance leads",
   "supporting": [
    "commercial auto insurance for small business",
-   "auto insurance leads",
-   "commercial insurance leads",
    "best commercial auto insurance for small business",
-   "small commercial insurance",
-   "sme commercial insurance"
+   "commercial auto insurance leads"
+  ],
+  "related": [
+   "commercial auto loan for new business",
+   "commercial auto for small business"
   ],
   "st": "Planned"
  },
@@ -10624,14 +11054,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "local seo for hotels",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10651,9 +11075,9 @@
   "poolMatch": "ad extensions",
   "supporting": [
    "google ads extensions",
-   "extensions google ads",
    "promotion extension google ads"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10672,12 +11096,11 @@
   "cpcUsd": 0.74,
   "poolMatch": "hootsuite social media analytics",
   "supporting": [
-   "sprout social social media",
-   "social media management",
-   "social media mgmt",
-   "social media and management",
-   "social media plans",
-   "businesses in social media"
+   "sprout social analytics"
+  ],
+  "related": [
+   "sprout social google analytics",
+   "digital marketing customer engagement social media planning & analytics"
   ],
   "st": "Planned"
  },
@@ -10696,13 +11119,9 @@
   "cpcPkr": 1968,
   "cpcUsd": 7.03,
   "poolMatch": "ai keyword research",
-  "supporting": [
-   "keyword keyword research",
-   "seo keyword research",
-   "seo and keyword research",
-   "keyword research tool",
-   "keyword keyword research tool",
-   "search keyword research"
+  "supporting": [],
+  "related": [
+   "ai market research tools"
   ],
   "st": "Planned"
  },
@@ -10721,7 +11140,10 @@
   "cpcPkr": 2541,
   "cpcUsd": 9.07,
   "poolMatch": "customer retention emails",
-  "supporting": [],
+  "supporting": [
+   "customer retention emails"
+  ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10739,10 +11161,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "insurance cross selling",
-  "supporting": [
-   "upselling cross selling",
-   "leads for selling insurance"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10761,10 +11181,9 @@
   "cpcUsd": 2.32,
   "poolMatch": "wordpress not sending email",
   "supporting": [
-   "wordpress is not sending emails",
-   "contact form not sending email wordpress",
-   "contact form wordpress not sending email"
+   "contact form not sending email wordpress"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10787,6 +11206,7 @@
    "music video production cost",
    "video production cost estimate"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10805,6 +11225,7 @@
   "cpcUsd": 0,
   "poolMatch": "elementor core web vitals",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10822,14 +11243,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "employment lawyer marketing",
-  "supporting": [
-   "seo marketing for lawyers",
-   "lawyer seo marketing",
-   "injury lawyer marketing",
-   "marketing for immigration lawyers",
-   "content marketing for lawyers",
-   "marketing for employment lawyers"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10847,14 +11262,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10873,9 +11282,10 @@
   "cpcUsd": 0,
   "poolMatch": "mobile local seo",
   "supporting": [
-   "local and mobile seo",
+   "mobile local seo",
    "local seo mobile optimization"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10898,7 +11308,10 @@
    "workers compensation insurance for small business owners",
    "small business workers compensation insurance cost",
    "small business workers compensation insurance companies",
-   "cheap workers compensation insurance small business",
+   "cheap workers compensation insurance small business"
+  ],
+  "related": [
+   "small business and workers compensation",
    "average cost of workers compensation insurance for small business"
   ],
   "st": "Planned"
@@ -10919,10 +11332,9 @@
   "cpcUsd": 1.07,
   "poolMatch": "wordpress spam",
   "supporting": [
-   "anti spam plugin wordpress",
-   "plugin wordpress anti spam",
    "wordpress anti spam"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10940,7 +11352,10 @@
   "cpcPkr": 7106,
   "cpcUsd": 25.38,
   "poolMatch": "microsoft advertising budget",
-  "supporting": [],
+  "supporting": [
+   "microsoft advertising budget"
+  ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10959,11 +11374,11 @@
   "cpcUsd": 2.53,
   "poolMatch": "content marketing storytelling",
   "supporting": [
-   "content marketing and storytelling",
+   "content marketing storytelling",
    "storytelling in branding and content marketing",
-   "storytelling content marketing examples",
-   "storytelling for content marketing"
+   "storytelling content marketing examples"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -10981,14 +11396,8 @@
   "cpcPkr": 1349,
   "cpcUsd": 4.82,
   "poolMatch": "ai content repurposing",
-  "supporting": [
-   "content writing ai",
-   "ai content writers",
-   "ai for content writing",
-   "ai content editor",
-   "content repurposing strategy",
-   "ai write content"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11007,12 +11416,14 @@
   "cpcUsd": 14.89,
   "poolMatch": "low cost marketing ideas",
   "supporting": [
-   "marketing cost",
-   "low cost guerilla marketing",
    "low cost advertising ideas",
-   "low cost marketing strategies",
    "low cost marketing ideas for small businesses",
    "low budget marketing ideas"
+  ],
+  "related": [
+   "low budget advertising ideas",
+   "low budget campaign ideas",
+   "low budget promotional ideas"
   ],
   "st": "Planned"
  },
@@ -11031,14 +11442,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "insurance video marketing",
-  "supporting": [
-   "digital video marketing",
-   "video content marketing",
-   "video and content marketing",
-   "marketing in insurance",
-   "social video marketing",
-   "insurance marketing firm"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11056,13 +11461,9 @@
   "cpcPkr": 5388,
   "cpcUsd": 19.24,
   "poolMatch": "microsoft ads cost",
-  "supporting": [
-   "ads on google cost",
-   "cost for instagram ads",
-   "fb ads cost",
-   "cost for linkedin ads",
-   "meta ads cost",
-   "cost of tiktok ads"
+  "supporting": [],
+  "related": [
+   "microsoft ads keyword planner"
   ],
   "st": "Planned"
  },
@@ -11082,6 +11483,7 @@
   "cpcUsd": 0,
   "poolMatch": "semrush featured snippet",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11099,14 +11501,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11124,14 +11520,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "dui lawyer marketing",
-  "supporting": [
-   "seo marketing for lawyers",
-   "lawyer seo marketing",
-   "injury lawyer marketing",
-   "marketing for immigration lawyers",
-   "content marketing for lawyers",
-   "marketing for employment lawyers"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11150,13 +11540,10 @@
   "cpcUsd": 1.57,
   "poolMatch": "responsive web design wordpress",
   "supporting": [
-   "web design cost",
-   "web design fees",
-   "redesign web design",
-   "web design and redesign",
-   "web design redesign",
-   "web design pricing"
+   "responsive web design wordpress",
+   "responsive web design cost"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11174,14 +11561,8 @@
   "cpcPkr": 595,
   "cpcUsd": 2.13,
   "poolMatch": "google ad grant agency",
-  "supporting": [
-   "google ads pricing",
-   "google ad rates",
-   "google ad fees",
-   "ads on google cost",
-   "google ads agent",
-   "agency google ads"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11200,11 +11581,13 @@
   "cpcUsd": 1.77,
   "poolMatch": "manage facebook business page",
   "supporting": [
-   "facebooks business manager",
    "manage facebook page",
-   "business facebook groups",
-   "business group facebook",
-   "business group on facebook"
+   "manage facebook business page"
+  ],
+  "related": [
+   "community manager facebook page",
+   "facebook manage page admins",
+   "facebook page advertising cost"
   ],
   "st": "Planned"
  },
@@ -11223,13 +11606,20 @@
   "cpcPkr": 666,
   "cpcUsd": 2.38,
   "poolMatch": "ai tools for social media",
-  "supporting": [
-   "ai social media manager",
-   "social media ai tools",
-   "ai tool for social media",
-   "ai social media tools",
-   "social media marketing automation tools",
-   "social media keyword research tool"
+  "supporting": [],
+  "related": [
+   "best ai writing tools",
+   "ai powered writing tool",
+   "ai sales tools",
+   "writer ai tool",
+   "ai rewriting tool",
+   "ai tool for digital marketing",
+   "best ai tools for writers",
+   "ai copywriting tools",
+   "ai content writing tools",
+   "ai content writer tools",
+   "best ai tools for content writing",
+   "ai marketing automation tools"
   ],
   "st": "Planned"
  },
@@ -11249,12 +11639,26 @@
   "cpcUsd": 4.17,
   "poolMatch": "product marketing launch template",
   "supporting": [
-   "email marketing products",
    "marketing plan for a new product launch",
-   "product launch marketing plan template",
-   "marketing plan template for product launch",
    "sample product launch marketing plan",
-   "product launch newsletter"
+   "product launch newsletter",
+   "new product launch marketing plan example",
+   "sample marketing plan for new product launch",
+   "digital marketing strategy for new product launch"
+  ],
+  "related": [
+   "sample product launch plan",
+   "product launch plan checklist",
+   "product launch strategy template",
+   "product marketing launch template",
+   "digital product launch strategy",
+   "product launch plan example",
+   "marketing product launch checklist",
+   "digital marketing strategy for product launch",
+   "product launch marketing plan example",
+   "product launch marketing strategy template",
+   "digital marketing for new product launch",
+   "product launch marketing plan checklist"
   ],
   "st": "Planned"
  },
@@ -11274,12 +11678,12 @@
   "cpcUsd": 0,
   "poolMatch": "insurance agency branding",
   "supporting": [
-   "insurance seo agency",
    "digital branding agency",
    "online branding agency",
-   "insurance marketing agency",
-   "insurance agency marketing",
    "ecommerce branding agency"
+  ],
+  "related": [
+   "branding and digital marketing agency"
   ],
   "st": "Planned"
  },
@@ -11299,6 +11703,7 @@
   "cpcUsd": 7.19,
   "poolMatch": "sales tax for online sellers",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11320,9 +11725,12 @@
    "best seo tools for youtube",
    "keyword research for youtube seo",
    "youtube seo research",
-   "youtube seo keyword research",
    "youtube seo keyword tool",
    "youtube seo keyword search"
+  ],
+  "related": [
+   "free youtube seo keyword search",
+   "youtube keyword research tool for video seo"
   ],
   "st": "Planned"
  },
@@ -11342,12 +11750,12 @@
   "cpcUsd": 3.27,
   "poolMatch": "content marketing costs",
   "supporting": [
-   "content marketing",
-   "content marketing content",
-   "content marketing marketing",
-   "ugc content marketing",
-   "content marketing strategy",
-   "content marketing and strategy"
+   "content writing cost",
+   "content marketing agency costs"
+  ],
+  "related": [
+   "website content writer cost",
+   "content writing cost per word"
   ],
   "st": "Planned"
  },
@@ -11366,14 +11774,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11392,6 +11794,18 @@
   "cpcUsd": 0,
   "poolMatch": "workers comp lawyer marketing",
   "supporting": [],
+  "related": [
+   "workers comp insurance for small business",
+   "best workers comp insurance for small business",
+   "workers comp for small business",
+   "general liability and workers comp insurance for small business",
+   "best workers comp for small business",
+   "workers comp for small business owners",
+   "workers comp quotes small business",
+   "workers comp cost for small business",
+   "small business workers comp insurance companies",
+   "workers comp insurance leads"
+  ],
   "st": "Planned"
  },
  {
@@ -11410,13 +11824,9 @@
   "cpcUsd": 0.63,
   "poolMatch": "web design brief",
   "supporting": [
-   "web design cost",
-   "web design fees",
-   "redesign web design",
-   "web design and redesign",
-   "web design redesign",
-   "web design pricing"
+   "web design brief template"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11435,6 +11845,7 @@
   "cpcUsd": 0,
   "poolMatch": "semrush keyword cannibalization",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11453,9 +11864,10 @@
   "cpcUsd": 5.05,
   "poolMatch": "negative keyword tool",
   "supporting": [
-   "negative keyword match types",
+   "negative keyword tool",
    "negative keyword research"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11476,6 +11888,7 @@
   "supporting": [
    "how often should i blog"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11495,10 +11908,9 @@
   "poolMatch": "ai product descriptions",
   "supporting": [
    "ai product description generator",
-   "ai product description",
-   "free ai product description generator",
-   "copy ai description"
+   "free ai product description generator"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11518,8 +11930,10 @@
   "poolMatch": "omnichannel content marketing",
   "supporting": [
    "omnichannel marketing automation platform",
+   "omnichannel content marketing",
    "omnichannel marketing budget"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11537,14 +11951,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "independent insurance agency marketing",
-  "supporting": [
-   "marketing in insurance",
-   "digital marketing agency insurance",
-   "insurance digital marketing agency",
-   "insurance agency marketing service",
-   "insurance marketing agency",
-   "insurance agency marketing"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11563,6 +11971,7 @@
   "cpcUsd": 1.93,
   "poolMatch": "marketing tax deductions",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11580,14 +11989,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "local seo for locksmiths",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11606,12 +12009,12 @@
   "cpcUsd": 1.4,
   "poolMatch": "google shopping ads cost",
   "supporting": [
-   "google sponsored ads cost",
-   "ads on google cost",
-   "google ads cost per click",
-   "google ads cost per impression",
-   "google ads impressions cost",
-   "cost per acquisition google ads"
+   "google shopping ads price",
+   "google shopping ads cost per click",
+   "google shopping ads cpc"
+  ],
+  "related": [
+   "shopping ads agency"
   ],
   "st": "Planned"
  },
@@ -11630,10 +12033,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "website maintenance checklist",
-  "supporting": [
-   "wordpress website maintenance",
-   "harga maintenance website"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11652,6 +12053,7 @@
   "cpcUsd": 0,
   "poolMatch": "hootsuite alt text",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11669,14 +12071,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "real estate attorney marketing",
-  "supporting": [
-   "real estate marketing",
-   "real estate and marketing",
-   "real marketing",
-   "real estate marketing agency",
-   "real estate digital marketing",
-   "real estate social media marketing"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11696,11 +12092,21 @@
   "poolMatch": "display ad cost",
   "supporting": [
    "google display ads agency",
+   "display ad cost",
    "google display ads cost",
-   "cost of google display ads",
-   "google display ad cost",
    "google display ads price",
-   "cpc display ads"
+   "cpc display ads",
+   "google display ads cpm"
+  ],
+  "related": [
+   "google display ads budget",
+   "average cpc for display ads",
+   "display ad conversion rate",
+   "google display ads cpc",
+   "display ads management services",
+   "average conversion rate for display ads",
+   "average cpm google display ads",
+   "google display ads conversion rate"
   ],
   "st": "Planned"
  },
@@ -11720,13 +12126,12 @@
   "cpcUsd": 5.59,
   "poolMatch": "ai to write blog posts",
   "supporting": [
-   "blog post writing",
    "use ai to write blog posts",
-   "keywords for blog posts",
-   "write blogs with ai",
-   "ai to write blogs",
-   "write blog posts with ai"
+   "ai to write blog posts",
+   "ai that writes blog posts",
+   "free ai to write blog posts"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11744,14 +12149,8 @@
   "cpcPkr": 2338,
   "cpcUsd": 8.35,
   "poolMatch": "ai for local business",
-  "supporting": [
-   "google business local",
-   "seo local business",
-   "local seo for business",
-   "seo for local business",
-   "local business marketing",
-   "local business insurance"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11770,6 +12169,7 @@
   "cpcUsd": 0,
   "poolMatch": "in house vs agency marketing",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11787,10 +12187,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "estate agent marketing",
-   "mortgage agent marketing"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11808,11 +12206,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "local seo",
-   "seo local seo",
-   "my local seo"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11833,6 +12228,7 @@
   "supporting": [
    "content refresh strategy"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11851,11 +12247,11 @@
   "cpcUsd": 1.17,
   "poolMatch": "sme cyber insurance",
   "supporting": [
-   "cyber insurance for small businesses",
+   "cyber insurance for small businesses"
+  ],
+  "related": [
    "cyber liability insurance for small business",
-   "cyber security insurance for small business",
-   "cyber security insurance for small business cost",
-   "small business cyber security insurance"
+   "cyber security insurance for small business"
   ],
   "st": "Planned"
  },
@@ -11874,14 +12270,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "small business website checklist",
-  "supporting": [
-   "website creation for small business",
-   "top website builders for small business",
-   "website design for small business",
-   "website developers for small business",
-   "small business website redesign",
-   "designing a website for small business"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11902,6 +12292,11 @@
   "supporting": [
    "customer acquisition cost in digital marketing"
   ],
+  "related": [
+   "online customer acquisition strategy",
+   "digital marketing customer acquisition",
+   "digital customer acquisition strategy"
+  ],
   "st": "Planned"
  },
  {
@@ -11920,12 +12315,26 @@
   "cpcUsd": 0,
   "poolMatch": "law firm content marketing",
   "supporting": [
-   "content marketing",
-   "content marketing content",
-   "content marketing marketing",
-   "content marketing what is",
-   "seo marketing for law firms",
-   "online marketing for law firms"
+   "online marketing for law firms",
+   "internet marketing for law firms",
+   "web marketing for law firms",
+   "personal injury law firm marketing",
+   "digital marketing for law firms",
+   "law firm digital marketing agency"
+  ],
+  "related": [
+   "email marketing for law firms",
+   "law firm seo marketing",
+   "personal injury law firm marketing agency",
+   "small law firm marketing",
+   "marketing plan for personal injury law firm",
+   "law firm marketing companies for personal injury",
+   "personal injury law firm digital marketing agency",
+   "content writing for law firms",
+   "law firm marketing plan examples",
+   "law firm marketing plan sample",
+   "law firm marketing budget",
+   "personal injury law firm digital marketing"
   ],
   "st": "Planned"
  },
@@ -11945,12 +12354,14 @@
   "cpcUsd": 0,
   "poolMatch": "youtube ads cpc",
   "supporting": [
-   "cpc youtube ads",
+   "youtube ads cpc",
+   "google ads youtube cost",
+   "average cpc youtube ads"
+  ],
+  "related": [
    "google ads keyword planner for youtube",
    "youtube ads pay per click",
-   "google ads youtube cost",
-   "average cpc youtube ads",
-   "cpc for youtube ads"
+   "ads youtube com keyword tool"
   ],
   "st": "Planned"
  },
@@ -11973,6 +12384,7 @@
    "welcome email campaign",
    "b2b welcome email"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -11996,7 +12408,21 @@
    "copy ai use",
    "copy ai writer",
    "copy ai writing",
-   "ai writing copy"
+   "ai marketing copy"
+  ],
+  "related": [
+   "copy ai free ai content generator",
+   "copy writing ai tools",
+   "ad copy ai generator",
+   "sales copy ai",
+   "google copy ai",
+   "write copy ai",
+   "copy ai software",
+   "about copy ai",
+   "1 copy ai",
+   "copy ai description",
+   "using copy ai",
+   "link https www copy ai"
   ],
   "st": "Planned"
  },
@@ -12017,11 +12443,16 @@
   "poolMatch": "growth content marketing",
   "supporting": [
    "content marketing for business growth",
-   "content marketing growth",
+   "growth content marketing",
    "content marketing industry growth",
-   "digital marketing strategy for business growth",
    "digital marketing growth strategy",
-   "growth hacking content marketing"
+   "growth hacking content marketing",
+   "growth marketing strategy template"
+  ],
+  "related": [
+   "digital marketing strategy for business growth",
+   "growth marketing proposal",
+   "online growth marketing"
   ],
   "st": "Planned"
  },
@@ -12040,14 +12471,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "lead way insurance",
-   "insurance leads",
-   "insurance broker leads",
-   "insurance lead generation",
-   "medical insurance leads",
-   "insurance leads health"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12066,9 +12491,9 @@
   "cpcUsd": 0,
   "poolMatch": "seo glossary",
   "supporting": [
-   "glossary of seo terms",
-   "seo glossary terms"
+   "glossary of seo terms"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12086,14 +12511,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12113,11 +12532,14 @@
   "poolMatch": "real estate website design cost",
   "supporting": [
    "wordpress real estate website",
-   "real estate marketing websites",
    "real estate website themes",
    "real estate website templates wordpress",
    "real estate website development cost",
-   "content writing for real estate websites"
+   "content writing for real estate websites",
+   "real estate website design cost"
+  ],
+  "related": [
+   "real estate website ada compliance"
   ],
   "st": "Planned"
  },
@@ -12137,7 +12559,15 @@
   "cpcUsd": 0,
   "poolMatch": "global merchant cash advance",
   "supporting": [
-   "merchant cash advance for small business"
+   "merchant cash advance for small business",
+   "global merchant cash advance"
+  ],
+  "related": [
+   "small business cash advance",
+   "business cash advance bad credit",
+   "small business cash advance loans",
+   "same day business cash advance",
+   "business cash advance companies"
   ],
   "st": "Planned"
  },
@@ -12157,12 +12587,26 @@
   "cpcUsd": 0,
   "poolMatch": "social media marketing packages cost",
   "supporting": [
-   "media marketing",
    "social media marketing for small business",
-   "small business and social media marketing",
-   "social media marketing in small business",
    "digital marketing in social media",
-   "social media marketing manager"
+   "social media marketing manager",
+   "social media management marketing",
+   "social media content marketing",
+   "best social media marketing companies"
+  ],
+  "related": [
+   "sprout social social media",
+   "social media mgmt",
+   "social media plans",
+   "social media management service",
+   "social media advertising for small business",
+   "businesses in social media",
+   "social media handling",
+   "social media post scheduler",
+   "social media management consultant",
+   "sample social media plan",
+   "social media plan format",
+   "ai social media manager"
   ],
   "st": "Planned"
  },
@@ -12185,6 +12629,7 @@
    "international seo keyword research",
    "local and international seo"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12202,14 +12647,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "marketing for pediatric dentist",
-  "supporting": [
-   "online marketing for dentists",
-   "internet marketing dentists",
-   "online marketing dentist",
-   "ppc marketing for dentists",
-   "email marketing for dentists",
-   "web marketing for dentists"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12228,12 +12667,15 @@
   "cpcUsd": 0,
   "poolMatch": "facebook lead ads cost",
   "supporting": [
-   "facebook ads how much",
-   "facebook ads price",
-   "facebook ads fee",
-   "remarketing on facebook ads",
-   "remarketing with facebook ads",
-   "ads price on facebook"
+   "cost per lead facebook ads",
+   "average cost per lead facebook ads",
+   "facebook lead ads cost",
+   "facebook lead ads conversion rate"
+  ],
+  "related": [
+   "facebook mortgage lead generation",
+   "facebook lead generation for financial advisors",
+   "facebook lead generation campaign cost"
   ],
   "st": "Planned"
  },
@@ -12253,6 +12695,7 @@
   "cpcUsd": 0,
   "poolMatch": "abandoned cart email mailchimp",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12270,13 +12713,9 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "ai in google ads",
-  "supporting": [
-   "google ads pricing",
-   "google ad rates",
-   "google ad fees",
-   "ads on google cost",
-   "google ads agent",
-   "agency google ads"
+  "supporting": [],
+  "related": [
+   "ai facebook ad optimization"
   ],
   "st": "Planned"
  },
@@ -12296,8 +12735,10 @@
   "cpcUsd": 0,
   "poolMatch": "dental print marketing",
   "supporting": [
-   "real estate print marketing"
+   "real estate print marketing",
+   "dental print marketing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12315,8 +12756,9 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "lender marketing"
+  "supporting": [],
+  "related": [
+   "hard money business line of credit"
   ],
   "st": "Planned"
  },
@@ -12336,13 +12778,9 @@
   "cpcUsd": 0,
   "poolMatch": "duplicate google business listing",
   "supporting": [
-   "google business my business",
-   "google listing for my business",
-   "google listing my business",
-   "my business google listing",
-   "google local business listing",
-   "google maps listing business"
+   "duplicate google listing"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12360,13 +12798,9 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "website creation for small business",
-   "top website builders for small business",
-   "website design for small business",
-   "website developers for small business",
-   "small business website redesign",
-   "designing a website for small business"
+  "supporting": [],
+  "related": [
+   "1 page marketing plan website"
   ],
   "st": "Planned"
  },
@@ -12387,10 +12821,10 @@
   "poolMatch": "b2b local seo",
   "supporting": [
    "b2b seo content strategy",
-   "local seo b2b",
-   "b2b tech seo",
-   "local seo for b2b"
+   "b2b local seo",
+   "b2b tech seo"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12410,11 +12844,24 @@
   "poolMatch": "business marketing budget",
   "supporting": [
    "marketing budget for small business",
+   "marketing budget in business plan",
+   "advertising budget for small business",
+   "business marketing budget",
+   "marketing budget for online business"
+  ],
+  "related": [
    "average marketing budget for small business",
    "typical marketing budget for small business",
-   "marketing budget in business plan",
    "average advertising budget for small business",
-   "advertising budget for small business"
+   "digital marketing budget for small business",
+   "budget direct small business insurance",
+   "social media budget for small business",
+   "small business marketing budget example",
+   "sample marketing budget for small business",
+   "example of marketing budget in business plan",
+   "marketing budget template for small business",
+   "large business have big budgets for marketing and promotion",
+   "online marketing budget for small business"
   ],
   "st": "Planned"
  },
@@ -12433,13 +12880,10 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "digital ecommerce marketing",
-   "ecommerce website costs",
-   "email marketing for ecommerce",
-   "ecommerce marketing agencies",
-   "marketing cost",
-   "ecommerce content marketing"
+  "supporting": [],
+  "related": [
+   "ecommerce site development cost",
+   "how much does monthly ecommerce seo cost"
   ],
   "st": "Planned"
  },
@@ -12458,9 +12902,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "fertility clinic marketing",
-  "supporting": [
-   "dental clinic marketing"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12480,9 +12923,9 @@
   "poolMatch": "ad scheduling",
   "supporting": [
    "ad scheduling google ads",
-   "ad scheduling facebook",
-   "ad scheduling on facebook"
+   "ad scheduling facebook"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12500,12 +12943,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "facebook groups for business",
-  "supporting": [
-   "facebooks business manager",
-   "business facebook groups",
-   "business group facebook",
-   "business group on facebook"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12524,6 +12963,7 @@
   "cpcUsd": "",
   "poolMatch": "",
   "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12543,11 +12983,15 @@
   "poolMatch": "30 60 90 day marketing plan",
   "supporting": [
    "plan 30 60 90",
-   "90 day marketing plan template",
    "30 60 90 marketing plan",
-   "marketing 30 60 90 plan",
-   "90 day marketing plan example",
-   "30 60 90 sales plan examples"
+   "30 60 90 day marketing plan examples",
+   "30 60 90 day marketing plan sample",
+   "plan 30 60 90 template",
+   "30 60 90 day marketing plan template free"
+  ],
+  "related": [
+   "30 60 90 day marketing plan template",
+   "30 60 90 marketing plan example"
   ],
   "st": "Planned"
  },
@@ -12566,14 +13010,8 @@
   "cpcPkr": "",
   "cpcUsd": "",
   "poolMatch": "",
-  "supporting": [
-   "digital marketing company",
-   "company marketing seo",
-   "performance marketing companies",
-   "online marketing company",
-   "website marketing companies",
-   "web marketing companies"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12591,14 +13029,8 @@
   "cpcPkr": 0,
   "cpcUsd": 0,
   "poolMatch": "local seo for franchises",
-  "supporting": [
-   "local seo",
-   "local seo optimization",
-   "seo local seo",
-   "local seo agency",
-   "local seo company",
-   "seo local company"
-  ],
+  "supporting": [],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12617,8 +13049,9 @@
   "cpcUsd": 0,
   "poolMatch": "wordpress online booking system",
   "supporting": [
-   "online booking wordpress"
+   "wordpress online booking system"
   ],
+  "related": [],
   "st": "Planned"
  },
  {
@@ -12637,11 +13070,13 @@
   "cpcUsd": 0,
   "poolMatch": "lsi keyword finder",
   "supporting": [
+   "lsi keyword finder",
    "lsi keyword research",
    "lsi keywords tool",
    "lsi keywords tool free",
    "lsi keyword research tool"
   ],
+  "related": [],
   "st": "Planned"
  }
 ]
