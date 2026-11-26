@@ -77,6 +77,7 @@ keyword: <primary keyword from the plan>
 - **Big numbers can be the wrong reader.** Some terms get huge volume, but most of those searchers want a login, an app or a free tool, not an article. Examples: "whatsapp business" (4.09M), "google search console" (3.35M), "ai image generator" (2.24M), "instagram reels" (mostly "download"), "youtube shorts", "image compression" and "website speed test" (mostly internet speed tests).
   - Write these as business how-to articles: what it is, how to set it up, and how to use it to get customers. Put "how to use …" variants in the H2s and FAQ.
   - Don't count on the headline volume when you forecast traffic.
+  - The plan builder counts at most 10,000 searches a month when it orders topics (`VOL_CAP` in `build-year-plan.mjs`). High-CPC, winnable topics therefore come before these giants instead of after them.
 - **Low volume is fine when the CPC is high and the buyer is the reader.** Most industry topics get 10–600 searches a month at very high CPC. Examples: "criminal defense marketing" (390 at PKR 26,932), "family law marketing" (210 at PKR 11,836) and "revenue based financing" (2,400 at PKR 25,742). Write them for authority and leads, not traffic.
 - **No data is not "no demand."** Eighteen topics returned no row, mostly "local seo for <trade>" plus a few niche terms. Keep them for topical coverage. Use the trade's own words in H2s and the FAQ, for example "salon SEO" or "Google Business Profile for salons".
 - **Check the 12-month trend:**

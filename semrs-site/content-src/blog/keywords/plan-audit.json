@@ -556,29 +556,29 @@
  {
   "n": 41,
   "cat": "SEO & AI Search",
-  "kw": "google search console",
+  "kw": "google algorithm update",
   "data": {
-   "kw": "google search console",
-   "vol": 3350000,
-   "cpc": 8.253571428571428,
-   "ci": 2,
-   "family": 13400340
+   "kw": "google algorithm update",
+   "vol": 3600,
+   "cpc": 40.18214285714286,
+   "ci": 1,
+   "family": 6080
   },
-  "score": 35944304,
+  "score": 188052,
   "weak": false
  },
  {
   "n": 42,
   "cat": "Web Design & WordPress",
-  "kw": "ssl certificate",
+  "kw": "cookie consent",
   "data": {
-   "kw": "ssl certificate",
-   "vol": 368000,
-   "cpc": 6.042857142857143,
-   "ci": 5,
-   "family": 758200
+   "kw": "cookie consent",
+   "vol": 18100,
+   "cpc": 31.821428571428573,
+   "ci": 29,
+   "family": 23500
   },
-  "score": 2890903,
+  "score": 748758,
   "weak": false
  },
  {
@@ -612,43 +612,43 @@
  {
   "n": 45,
   "cat": "Content & Social Media",
-  "kw": "instagram reels",
+  "kw": "content pillars",
   "data": {
-   "kw": "instagram reels",
-   "vol": 16600000,
-   "cpc": 1.7321428571428572,
-   "ci": 0,
-   "family": 19291000
+   "kw": "content pillar",
+   "vol": 9900,
+   "cpc": 7.560714285714286,
+   "ci": 5,
+   "family": 10300
   },
-  "score": 37379643,
+  "score": 97306,
   "weak": false
  },
  {
   "n": 46,
   "cat": "AI Marketing",
-  "kw": "ai image generator",
+  "kw": "ai customer service",
   "data": {
-   "kw": "ai image generator",
-   "vol": 2240000,
-   "cpc": 1.925,
-   "ci": 39,
-   "family": 3277000
+   "kw": "ai customer service",
+   "vol": 9900,
+   "cpc": 109.81428571428572,
+   "ci": 27,
+   "family": 23200
   },
-  "score": 4312000,
+  "score": 1413310,
   "weak": false
  },
  {
   "n": 47,
   "cat": "Digital Marketing",
-  "kw": "whatsapp business",
+  "kw": "utm parameters",
   "data": {
-   "kw": "whatsapp business",
-   "vol": 4090000,
-   "cpc": 4.267857142857143,
-   "ci": 4,
-   "family": 10620000
+   "kw": "utm parameters",
+   "vol": 12100,
+   "cpc": 19.739285714285714,
+   "ci": 10,
+   "family": 35900
   },
-  "score": 22692196,
+  "score": 310499,
   "weak": false
  },
  {
@@ -696,113 +696,113 @@
  {
   "n": 51,
   "cat": "Business Finance",
-  "kw": "business bank account",
+  "kw": "professional liability insurance",
   "data": {
-   "kw": "business bank account",
-   "vol": 74000,
-   "cpc": 79.51785714285714,
-   "ci": 45,
-   "family": 215600
+   "kw": "professional liability insurance",
+   "vol": 22200,
+   "cpc": 146.64285714285714,
+   "ci": 29,
+   "family": 65280
   },
-  "score": 5884321,
+  "score": 4232113,
   "weak": false
  },
  {
   "n": 52,
   "cat": "SEO & AI Search",
-  "kw": "rich results test",
+  "kw": "broken links",
   "data": {
-   "kw": "rich results test",
-   "vol": 60500,
-   "cpc": 12.585714285714285,
+   "kw": "broken links",
+   "vol": 27100,
+   "cpc": 8.746428571428572,
    "ci": 1,
-   "family": 98200
+   "family": 91200
   },
-  "score": 989866,
+  "score": 308137,
   "weak": false
  },
  {
   "n": 53,
   "cat": "Web Design & WordPress",
-  "kw": "image compression",
+  "kw": "uptime monitoring",
   "data": {
-   "kw": "image compression",
-   "vol": 2740000,
-   "cpc": 1.35,
-   "ci": 3,
-   "family": 2744520
+   "kw": "uptime monitoring",
+   "vol": 9900,
+   "cpc": 11.028571428571428,
+   "ci": 17,
+   "family": 12540
   },
-  "score": 4808700,
+  "score": 141938,
   "weak": false
  },
  {
   "n": 54,
   "cat": "Local SEO",
-  "kw": "apple business connect",
+  "kw": "online directories",
   "data": {
-   "kw": "apple business connect",
-   "vol": 40500,
-   "cpc": 27.34285714285714,
-   "ci": 19,
-   "family": 41040
+   "kw": "online directories",
+   "vol": 18100,
+   "cpc": 5.339285714285714,
+   "ci": 8,
+   "family": 66400
   },
-  "score": 1439601,
+  "score": 125633,
   "weak": false
  },
  {
   "n": 55,
   "cat": "PPC & Paid Ads",
-  "kw": "tiktok ads",
+  "kw": "audience targeting",
   "data": {
-   "kw": "tiktok ads",
-   "vol": 301000,
-   "cpc": 22.464285714285715,
-   "ci": 39,
-   "family": 678670
+   "kw": "audience targeting",
+   "vol": 33100,
+   "cpc": 15.185714285714285,
+   "ci": 1,
+   "family": 33890
   },
-  "score": 6761750,
+  "score": 653441,
   "weak": false
  },
  {
   "n": 56,
   "cat": "Content & Social Media",
-  "kw": "youtube shorts",
+  "kw": "short form video",
   "data": {
-   "kw": "youtube shorts",
-   "vol": 1500000,
-   "cpc": 1.7035714285714285,
-   "ci": 1,
-   "family": 2675000
+   "kw": "short form video",
+   "vol": 5400,
+   "cpc": 10.675,
+   "ci": 3,
+   "family": 17200
   },
-  "score": 3321964,
+  "score": 74939,
   "weak": false
  },
  {
   "n": 57,
   "cat": "AI Marketing",
-  "kw": "ai video generator",
+  "kw": "ai hallucinations",
   "data": {
-   "kw": "ai video generator",
-   "vol": 1500000,
-   "cpc": 1.3714285714285714,
-   "ci": 48,
-   "family": 4346000
+   "kw": "ai hallucinations",
+   "vol": 40500,
+   "cpc": 36.785714285714285,
+   "ci": 4,
+   "family": 40500
   },
-  "score": 2057143,
+  "score": 1936768,
   "weak": false
  },
  {
   "n": 58,
   "cat": "Digital Marketing",
-  "kw": "net promoter score",
+  "kw": "ab testing",
   "data": {
-   "kw": "net promoter score",
-   "vol": 74000,
-   "cpc": 12.1,
-   "ci": 15,
-   "family": 93800
+   "kw": "ab testing",
+   "vol": 27100,
+   "cpc": 15.060714285714285,
+   "ci": 14,
+   "family": 61680
   },
-  "score": 1164020,
+  "score": 530589,
   "weak": false
  },
  {
@@ -850,43 +850,43 @@
  {
   "n": 62,
   "cat": "Business Finance",
-  "kw": "professional liability insurance",
+  "kw": "business bank account",
   "data": {
-   "kw": "professional liability insurance",
-   "vol": 22200,
-   "cpc": 146.64285714285714,
-   "ci": 29,
-   "family": 65280
+   "kw": "business bank account",
+   "vol": 74000,
+   "cpc": 79.51785714285714,
+   "ci": 45,
+   "family": 215600
   },
-  "score": 4232113,
+  "score": 5884321,
   "weak": false
  },
  {
   "n": 63,
   "cat": "SEO & AI Search",
-  "kw": "google discover",
+  "kw": "answer engine optimization",
   "data": {
-   "kw": "google discover",
-   "vol": 60500,
-   "cpc": 4.171428571428572,
-   "ci": 2,
-   "family": 65000
+   "kw": "answer engine optimization",
+   "vol": 6600,
+   "cpc": 12.639285714285714,
+   "ci": 30,
+   "family": 6600
   },
-  "score": 328083,
+  "score": 108445,
   "weak": false
  },
  {
   "n": 64,
   "cat": "Web Design & WordPress",
-  "kw": "domain name",
+  "kw": "website forms",
   "data": {
-   "kw": "domain name",
-   "vol": 3350000,
-   "cpc": 8.482142857142858,
-   "ci": 48,
-   "family": 6975240
+   "kw": "website forms",
+   "vol": 9900,
+   "cpc": 7.992857142857143,
+   "ci": 7,
+   "family": 15800
   },
-  "score": 28415179,
+  "score": 102868,
   "weak": false
  },
  {
@@ -906,57 +906,57 @@
  {
   "n": 66,
   "cat": "PPC & Paid Ads",
-  "kw": "audience targeting",
+  "kw": "performance max",
   "data": {
-   "kw": "audience targeting",
-   "vol": 33100,
-   "cpc": 15.185714285714285,
-   "ci": 1,
-   "family": 33890
+   "kw": "performance max",
+   "vol": 8100,
+   "cpc": 21.96785714285714,
+   "ci": 20,
+   "family": 16910
   },
-  "score": 653441,
+  "score": 231322,
   "weak": false
  },
  {
   "n": 67,
   "cat": "Content & Social Media",
-  "kw": "hashtags",
+  "kw": "personalized email",
   "data": {
-   "kw": "hashtags",
-   "vol": 823000,
-   "cpc": 2.2785714285714285,
-   "ci": 2,
-   "family": 1034500
+   "kw": "personalized email",
+   "vol": 5400,
+   "cpc": 15.510714285714286,
+   "ci": 5,
+   "family": 5990
   },
-  "score": 2437844,
+  "score": 108885,
   "weak": false
  },
  {
   "n": 68,
   "cat": "AI Marketing",
-  "kw": "ai hallucinations",
+  "kw": "ai for accountants",
   "data": {
-   "kw": "ai hallucinations",
-   "vol": 40500,
-   "cpc": 36.785714285714285,
-   "ci": 4,
-   "family": 40500
+   "kw": "ai for accountants",
+   "vol": 22200,
+   "cpc": 18.982142857142858,
+   "ci": 31,
+   "family": 45040
   },
-  "score": 1936768,
+  "score": 547825,
   "weak": false
  },
  {
   "n": 69,
   "cat": "Digital Marketing",
-  "kw": "conversion rate optimization",
+  "kw": "loyalty program",
   "data": {
-   "kw": "conversion rate optimization",
-   "vol": 40500,
-   "cpc": 52.07142857142857,
-   "ci": 21,
-   "family": 50000
+   "kw": "loyalty program",
+   "vol": 33100,
+   "cpc": 13.528571428571428,
+   "ci": 20,
+   "family": 87300
   },
-  "score": 2741561,
+  "score": 582134,
   "weak": false
  },
  {
@@ -976,15 +976,15 @@
  {
   "n": 71,
   "cat": "SEO & AI Search",
-  "kw": "robots txt",
+  "kw": "google search console",
   "data": {
-   "kw": "robots txt",
-   "vol": 49500,
-   "cpc": 4.985714285714286,
-   "ci": 3,
-   "family": 158400
+   "kw": "google search console",
+   "vol": 3350000,
+   "cpc": 8.253571428571428,
+   "ci": 2,
+   "family": 13400340
   },
-  "score": 320831,
+  "score": 35944304,
   "weak": false
  },
  {
@@ -1018,57 +1018,57 @@
  {
   "n": 74,
   "cat": "Business Finance",
-  "kw": "llc vs sole proprietorship",
+  "kw": "invoice factoring",
   "data": {
-   "kw": "llc vs sole proprietorship",
-   "vol": 201000,
-   "cpc": 10.339285714285714,
-   "ci": 33,
-   "family": 405200
+   "kw": "invoice factoring",
+   "vol": 5400,
+   "cpc": 148.50714285714287,
+   "ci": 38,
+   "family": 8440
   },
-  "score": 2701655,
+  "score": 801939,
   "weak": false
  },
  {
   "n": 75,
   "cat": "Web Design & WordPress",
-  "kw": "privacy policy",
+  "kw": "website heatmaps",
   "data": {
-   "kw": "privacy policy",
-   "vol": 165000,
-   "cpc": 6.464285714285714,
-   "ci": 15,
-   "family": 660000
+   "kw": "website heatmaps",
+   "vol": 5400,
+   "cpc": 14.560714285714285,
+   "ci": 25,
+   "family": 12280
   },
-  "score": 1386589,
+  "score": 102216,
   "weak": false
  },
  {
   "n": 76,
   "cat": "Local SEO",
-  "kw": "online directories",
+  "kw": "local citations",
   "data": {
-   "kw": "online directories",
-   "vol": 18100,
-   "cpc": 5.339285714285714,
-   "ci": 8,
-   "family": 66400
+   "kw": "local citations",
+   "vol": 1300,
+   "cpc": 40.410714285714285,
+   "ci": 7,
+   "family": 2980
   },
-  "score": 125633,
+  "score": 68294,
   "weak": false
  },
  {
   "n": 77,
   "cat": "SEO & AI Search",
-  "kw": "google algorithm update",
+  "kw": "rich results test",
   "data": {
-   "kw": "google algorithm update",
-   "vol": 3600,
-   "cpc": 40.18214285714286,
+   "kw": "rich results test",
+   "vol": 60500,
+   "cpc": 12.585714285714285,
    "ci": 1,
-   "family": 6080
+   "family": 98200
   },
-  "score": 188052,
+  "score": 989866,
   "weak": false
  },
  {
@@ -1088,43 +1088,43 @@
  {
   "n": 79,
   "cat": "Content & Social Media",
-  "kw": "content pillars",
+  "kw": "email deliverability",
   "data": {
-   "kw": "content pillar",
-   "vol": 9900,
-   "cpc": 7.560714285714286,
-   "ci": 5,
-   "family": 10300
+   "kw": "email deliverability",
+   "vol": 3600,
+   "cpc": 54.364285714285714,
+   "ci": 25,
+   "family": 5970
   },
-  "score": 97306,
+  "score": 254425,
   "weak": false
  },
  {
   "n": 80,
   "cat": "AI Marketing",
-  "kw": "ai agents",
+  "kw": "ai for small business",
   "data": {
-   "kw": "ai agents",
-   "vol": 301000,
-   "cpc": 105.46428571428571,
-   "ci": 37,
-   "family": 913880
+   "kw": "ai for small business",
+   "vol": 5400,
+   "cpc": 49.503571428571426,
+   "ci": 20,
+   "family": 7070
   },
-  "score": 31744750,
+  "score": 347515,
   "weak": false
  },
  {
   "n": 81,
   "cat": "Digital Marketing",
-  "kw": "unique selling proposition",
+  "kw": "brand awareness",
   "data": {
-   "kw": "unique selling proposition",
-   "vol": 550000,
-   "cpc": 6.085714285714285,
-   "ci": 4,
-   "family": 562600
+   "kw": "brand awareness",
+   "vol": 18100,
+   "cpc": 12.103571428571428,
+   "ci": 3,
+   "family": 38140
   },
-  "score": 4351286,
+  "score": 284797,
   "weak": false
  },
  {
@@ -1172,29 +1172,29 @@
  {
   "n": 85,
   "cat": "Web Design & WordPress",
-  "kw": "website speed test",
+  "kw": "domain name",
   "data": {
-   "kw": "website speed test",
-   "vol": 5000000,
-   "cpc": 4.796428571428572,
-   "ci": 6,
-   "family": 15135000
+   "kw": "domain name",
+   "vol": 3350000,
+   "cpc": 8.482142857142858,
+   "ci": 48,
+   "family": 6975240
   },
-  "score": 31176786,
+  "score": 28415179,
   "weak": false
  },
  {
   "n": 86,
   "cat": "Business Finance",
-  "kw": "accounts receivable",
+  "kw": "working capital business loan",
   "data": {
-   "kw": "accounts receivable",
-   "vol": 90500,
-   "cpc": 56.167857142857144,
-   "ci": 6,
-   "family": 203940
+   "kw": "working capital business loan",
+   "vol": 2400,
+   "cpc": 183.9857142857143,
+   "ci": 19,
+   "family": 6320
   },
-  "score": 6608148,
+  "score": 574035,
   "weak": false
  },
  {
@@ -1214,71 +1214,71 @@
  {
   "n": 88,
   "cat": "Local SEO",
-  "kw": "local citations",
+  "kw": "apple business connect",
   "data": {
-   "kw": "local citations",
-   "vol": 1300,
-   "cpc": 40.410714285714285,
-   "ci": 7,
-   "family": 2980
+   "kw": "apple business connect",
+   "vol": 40500,
+   "cpc": 27.34285714285714,
+   "ci": 19,
+   "family": 41040
   },
-  "score": 68294,
+  "score": 1439601,
   "weak": false
  },
  {
   "n": 89,
   "cat": "PPC & Paid Ads",
-  "kw": "performance max",
+  "kw": "return on ad spend",
   "data": {
-   "kw": "performance max",
-   "vol": 8100,
-   "cpc": 21.96785714285714,
-   "ci": 20,
-   "family": 16910
+   "kw": "return on ad spend",
+   "vol": 1600,
+   "cpc": 67.21071428571429,
+   "ci": 7,
+   "family": 2590
   },
-  "score": 231322,
+  "score": 139798,
   "weak": false
  },
  {
   "n": 90,
   "cat": "Content & Social Media",
-  "kw": "tiktok for business",
+  "kw": "drip email",
   "data": {
-   "kw": "tiktok for business",
-   "vol": 90500,
-   "cpc": 11.553571428571429,
-   "ci": 40,
-   "family": 167380
+   "kw": "drip email",
+   "vol": 3600,
+   "cpc": 52.78214285714286,
+   "ci": 28,
+   "family": 6340
   },
-  "score": 1045598,
+  "score": 247020,
   "weak": false
  },
  {
   "n": 91,
   "cat": "AI Marketing",
-  "kw": "ai website builder",
+  "kw": "ai for law firms",
   "data": {
-   "kw": "ai website builder",
-   "vol": 110000,
-   "cpc": 12.221428571428572,
-   "ci": 49,
-   "family": 206700
+   "kw": "ai for law firms",
+   "vol": 3600,
+   "cpc": 67.95357142857142,
+   "ci": 31,
+   "family": 3830
   },
-  "score": 1344357,
+  "score": 318023,
   "weak": false
  },
  {
   "n": 92,
   "cat": "Digital Marketing",
-  "kw": "ab testing",
+  "kw": "net promoter score",
   "data": {
-   "kw": "ab testing",
-   "vol": 27100,
-   "cpc": 15.060714285714285,
-   "ci": 14,
-   "family": 61680
+   "kw": "net promoter score",
+   "vol": 74000,
+   "cpc": 12.1,
+   "ci": 15,
+   "family": 93800
   },
-  "score": 530589,
+  "score": 1164020,
   "weak": false
  },
  {
@@ -1298,15 +1298,15 @@
  {
   "n": 94,
   "cat": "SEO & AI Search",
-  "kw": "broken links",
+  "kw": "xml sitemap",
   "data": {
-   "kw": "broken links",
-   "vol": 27100,
-   "cpc": 8.746428571428572,
-   "ci": 1,
-   "family": 91200
+   "kw": "xml sitemap",
+   "vol": 14800,
+   "cpc": 5.292857142857143,
+   "ci": 5,
+   "family": 56500
   },
-  "score": 308137,
+  "score": 101835,
   "weak": false
  },
  {
@@ -1326,15 +1326,15 @@
  {
   "n": 96,
   "cat": "Web Design & WordPress",
-  "kw": "cookie consent",
+  "kw": "privacy policy",
   "data": {
-   "kw": "cookie consent",
-   "vol": 18100,
-   "cpc": 31.821428571428573,
-   "ci": 29,
-   "family": 23500
+   "kw": "privacy policy",
+   "vol": 165000,
+   "cpc": 6.464285714285714,
+   "ci": 15,
+   "family": 660000
   },
-  "score": 748758,
+  "score": 1386589,
   "weak": false
  },
  {
@@ -1368,85 +1368,85 @@
  {
   "n": 99,
   "cat": "Business Finance",
-  "kw": "profit and loss statement",
+  "kw": "short term business loan",
   "data": {
-   "kw": "profit and loss statement",
-   "vol": 60500,
-   "cpc": 11.57857142857143,
-   "ci": 24,
-   "family": 242000
+   "kw": "short term business loan",
+   "vol": 18100,
+   "cpc": 472.22857142857146,
+   "ci": 34,
+   "family": 23330
   },
-  "score": 910655,
+  "score": 8547337,
   "weak": false
  },
  {
   "n": 100,
   "cat": "SEO & AI Search",
-  "kw": "answer engine optimization",
+  "kw": "google discover",
   "data": {
-   "kw": "answer engine optimization",
-   "vol": 6600,
-   "cpc": 12.639285714285714,
-   "ci": 30,
-   "family": 6600
+   "kw": "google discover",
+   "vol": 60500,
+   "cpc": 4.171428571428572,
+   "ci": 2,
+   "family": 65000
   },
-  "score": 108445,
+  "score": 328083,
   "weak": false
  },
  {
   "n": 101,
   "cat": "PPC & Paid Ads",
-  "kw": "return on ad spend",
+  "kw": "geo targeting",
   "data": {
-   "kw": "return on ad spend",
-   "vol": 1600,
-   "cpc": 67.21071428571429,
-   "ci": 7,
-   "family": 2590
+   "kw": "geo targeting",
+   "vol": 3600,
+   "cpc": 28.707142857142856,
+   "ci": 17,
+   "family": 7600
   },
-  "score": 139798,
+  "score": 134349,
   "weak": false
  },
  {
   "n": 102,
   "cat": "Content & Social Media",
-  "kw": "short form video",
+  "kw": "email subject lines",
   "data": {
-   "kw": "short form video",
-   "vol": 5400,
-   "cpc": 10.675,
-   "ci": 3,
-   "family": 17200
+   "kw": "email subject lines",
+   "vol": 12100,
+   "cpc": 5.371428571428571,
+   "ci": 1,
+   "family": 28200
   },
-  "score": 74939,
+  "score": 84493,
   "weak": false
  },
  {
   "n": 103,
   "cat": "AI Marketing",
-  "kw": "ai customer service",
+  "kw": "ai website builder",
   "data": {
-   "kw": "ai customer service",
-   "vol": 9900,
-   "cpc": 109.81428571428572,
-   "ci": 27,
-   "family": 23200
+   "kw": "ai website builder",
+   "vol": 110000,
+   "cpc": 12.221428571428572,
+   "ci": 49,
+   "family": 206700
   },
-  "score": 1413310,
+  "score": 1344357,
   "weak": false
  },
  {
   "n": 104,
   "cat": "Digital Marketing",
-  "kw": "loyalty program",
+  "kw": "customer feedback survey",
   "data": {
-   "kw": "loyalty program",
-   "vol": 33100,
-   "cpc": 13.528571428571428,
-   "ci": 20,
-   "family": 87300
+   "kw": "customer feedback survey",
+   "vol": 2900,
+   "cpc": 40.40357142857143,
+   "ci": 19,
+   "family": 3500
   },
-  "score": 582134,
+  "score": 152321,
   "weak": false
  },
  {
@@ -1466,15 +1466,15 @@
  {
   "n": 106,
   "cat": "Web Design & WordPress",
-  "kw": "call to action",
+  "kw": "ssl certificate",
   "data": {
-   "kw": "call to action",
-   "vol": 49500,
-   "cpc": 3.982142857142857,
-   "ci": 1,
-   "family": 198000
+   "kw": "ssl certificate",
+   "vol": 368000,
+   "cpc": 6.042857142857143,
+   "ci": 5,
+   "family": 758200
   },
-  "score": 256251,
+  "score": 2890903,
   "weak": false
  },
  {
@@ -1522,85 +1522,85 @@
  {
   "n": 110,
   "cat": "SEO & AI Search",
-  "kw": "xml sitemap",
+  "kw": "robots txt",
   "data": {
-   "kw": "xml sitemap",
-   "vol": 14800,
-   "cpc": 5.292857142857143,
-   "ci": 5,
-   "family": 56500
+   "kw": "robots txt",
+   "vol": 49500,
+   "cpc": 4.985714285714286,
+   "ci": 3,
+   "family": 158400
   },
-  "score": 101835,
+  "score": 320831,
   "weak": false
  },
  {
   "n": 111,
   "cat": "Business Finance",
-  "kw": "crowdfunding",
+  "kw": "revenue based financing",
   "data": {
-   "kw": "crowdfunding",
-   "vol": 201000,
-   "cpc": 13.435714285714285,
-   "ci": 33,
-   "family": 244650
+   "kw": "revenue based financing",
+   "vol": 2400,
+   "cpc": 91.93571428571428,
+   "ci": 32,
+   "family": 2730
   },
-  "score": 3510752,
+  "score": 286839,
   "weak": false
  },
  {
   "n": 112,
   "cat": "PPC & Paid Ads",
-  "kw": "geo targeting",
+  "kw": "conversion tracking",
   "data": {
-   "kw": "geo targeting",
-   "vol": 3600,
-   "cpc": 28.707142857142856,
-   "ci": 17,
-   "family": 7600
+   "kw": "conversion tracking",
+   "vol": 2400,
+   "cpc": 39.30357142857143,
+   "ci": 15,
+   "family": 6840
   },
-  "score": 134349,
+  "score": 122627,
   "weak": false
  },
  {
   "n": 113,
   "cat": "Content & Social Media",
-  "kw": "faq page",
+  "kw": "email newsletter",
   "data": {
-   "kw": "faq page",
-   "vol": 22200,
-   "cpc": 2.7714285714285714,
-   "ci": 1,
-   "family": 25680
+   "kw": "mailchimp email newsletter",
+   "vol": 2900,
+   "cpc": 45.52857142857143,
+   "ci": 27,
+   "family": 4490
   },
-  "score": 79983,
+  "score": 171643,
   "weak": false
  },
  {
   "n": 114,
   "cat": "AI Marketing",
-  "kw": "ai for accountants",
+  "kw": "ai email marketing",
   "data": {
-   "kw": "ai for accountants",
-   "vol": 22200,
-   "cpc": 18.982142857142858,
-   "ci": 31,
-   "family": 45040
+   "kw": "ai email marketing",
+   "vol": 1300,
+   "cpc": 51.375,
+   "ci": 24,
+   "family": 3070
   },
-  "score": 547825,
+  "score": 86824,
   "weak": false
  },
  {
   "n": 115,
   "cat": "Digital Marketing",
-  "kw": "buyer persona",
+  "kw": "conversion rate optimization",
   "data": {
-   "kw": "buyer persona",
-   "vol": 49500,
-   "cpc": 7.185714285714286,
-   "ci": 6,
-   "family": 51400
+   "kw": "conversion rate optimization",
+   "vol": 40500,
+   "cpc": 52.07142857142857,
+   "ci": 21,
+   "family": 50000
   },
-  "score": 462401,
+  "score": 2741561,
   "weak": false
  },
  {
@@ -1620,29 +1620,29 @@
  {
   "n": 117,
   "cat": "Web Design & WordPress",
-  "kw": "free stock photos",
+  "kw": "website footer",
   "data": {
-   "kw": "free stock photos",
-   "vol": 74000,
-   "cpc": 1.9107142857142858,
-   "ci": 30,
-   "family": 296000
+   "kw": "website footer",
+   "vol": 9900,
+   "cpc": 4.925,
+   "ci": 3,
+   "family": 35100
   },
-  "score": 183811,
+  "score": 63385,
   "weak": false
  },
  {
   "n": 118,
   "cat": "SEO & AI Search",
-  "kw": "eeat",
+  "kw": "voice search optimization",
   "data": {
-   "kw": "eeat",
-   "vol": 22200,
-   "cpc": 2.057142857142857,
-   "ci": 0,
-   "family": 22200
+   "kw": "voice search optimization",
+   "vol": 1300,
+   "cpc": 25.564285714285713,
+   "ci": 9,
+   "family": 1350
   },
-  "score": 59369,
+  "score": 43204,
   "weak": false
  },
  {
@@ -1690,57 +1690,57 @@
  {
   "n": 122,
   "cat": "PPC & Paid Ads",
-  "kw": "conversion tracking",
+  "kw": "lookalike audiences",
   "data": {
-   "kw": "conversion tracking",
+   "kw": "lookalike audiences",
    "vol": 2400,
-   "cpc": 39.30357142857143,
-   "ci": 15,
-   "family": 6840
+   "cpc": 23.52857142857143,
+   "ci": 12,
+   "family": 3840
   },
-  "score": 122627,
+  "score": 73409,
   "weak": false
  },
  {
   "n": 123,
   "cat": "Content & Social Media",
-  "kw": "personalized email",
+  "kw": "faq page",
   "data": {
-   "kw": "personalized email",
-   "vol": 5400,
-   "cpc": 15.510714285714286,
-   "ci": 5,
-   "family": 5990
+   "kw": "faq page",
+   "vol": 22200,
+   "cpc": 2.7714285714285714,
+   "ci": 1,
+   "family": 25680
   },
-  "score": 108885,
+  "score": 79983,
   "weak": false
  },
  {
   "n": 124,
   "cat": "AI Marketing",
-  "kw": "ai logo generator",
+  "kw": "ai search engines",
   "data": {
-   "kw": "ai logo generator",
-   "vol": 135000,
-   "cpc": 2.0892857142857144,
-   "ci": 49,
-   "family": 337600
+   "kw": "ai search engines",
+   "vol": 27100,
+   "cpc": 20.132142857142856,
+   "ci": 27,
+   "family": 32290
   },
-  "score": 282054,
+  "score": 709255,
   "weak": false
  },
  {
   "n": 125,
   "cat": "Digital Marketing",
-  "kw": "utm parameters",
+  "kw": "referral program",
   "data": {
-   "kw": "utm parameters",
-   "vol": 12100,
-   "cpc": 19.739285714285714,
-   "ci": 10,
-   "family": 35900
+   "kw": "referral program",
+   "vol": 9900,
+   "cpc": 49.28214285714286,
+   "ci": 15,
+   "family": 14290
   },
-  "score": 310499,
+  "score": 634261,
   "weak": false
  },
  {
@@ -1760,43 +1760,43 @@
  {
   "n": 127,
   "cat": "Web Design & WordPress",
-  "kw": "uptime monitoring",
+  "kw": "website speed test",
   "data": {
-   "kw": "uptime monitoring",
-   "vol": 9900,
-   "cpc": 11.028571428571428,
-   "ci": 17,
-   "family": 12540
+   "kw": "website speed test",
+   "vol": 5000000,
+   "cpc": 4.796428571428572,
+   "ci": 6,
+   "family": 15135000
   },
-  "score": 141938,
+  "score": 31176786,
   "weak": false
  },
  {
   "n": 128,
   "cat": "Business Finance",
-  "kw": "invoice factoring",
+  "kw": "bookkeeping for small business",
   "data": {
-   "kw": "invoice factoring",
-   "vol": 5400,
-   "cpc": 148.50714285714287,
-   "ci": 38,
-   "family": 8440
+   "kw": "bookkeeping for small business",
+   "vol": 4400,
+   "cpc": 47.39642857142857,
+   "ci": 22,
+   "family": 17600
   },
-  "score": 801939,
+  "score": 271108,
   "weak": false
  },
  {
   "n": 129,
   "cat": "SEO & AI Search",
-  "kw": "wordpress seo",
+  "kw": "meta description",
   "data": {
-   "kw": "wordpress seo plugins",
-   "vol": 14800,
-   "cpc": 6.257142857142857,
-   "ci": 12,
-   "family": 15150
+   "kw": "meta description",
+   "vol": 12100,
+   "cpc": 5.671428571428572,
+   "ci": 5,
+   "family": 19300
   },
-  "score": 120387,
+  "score": 89212,
   "weak": false
  },
  {
@@ -1830,15 +1830,15 @@
  {
   "n": 132,
   "cat": "SEO & AI Search",
-  "kw": "llms txt",
+  "kw": "seo competitor analysis",
   "data": {
-   "kw": "llms txt",
-   "vol": 22200,
-   "cpc": 1.6607142857142858,
-   "ci": 10,
-   "family": 22200
+   "kw": "seo competitor analysis",
+   "vol": 3600,
+   "cpc": 7.8464285714285715,
+   "ci": 9,
+   "family": 7670
   },
-  "score": 47928,
+  "score": 36721,
   "weak": false
  },
  {
@@ -1858,71 +1858,71 @@
  {
   "n": 134,
   "cat": "Web Design & WordPress",
-  "kw": "website forms",
+  "kw": "contact page",
   "data": {
-   "kw": "website forms",
-   "vol": 9900,
-   "cpc": 7.992857142857143,
-   "ci": 7,
-   "family": 15800
+   "kw": "contact page",
+   "vol": 8100,
+   "cpc": 7.203571428571428,
+   "ci": 5,
+   "family": 30900
   },
-  "score": 102868,
+  "score": 75854,
   "weak": false
  },
  {
   "n": 135,
   "cat": "PPC & Paid Ads",
-  "kw": "lookalike audiences",
+  "kw": "click fraud",
   "data": {
-   "kw": "lookalike audiences",
-   "vol": 2400,
-   "cpc": 23.52857142857143,
-   "ci": 12,
-   "family": 3840
+   "kw": "click fraud",
+   "vol": 1000,
+   "cpc": 48.503571428571426,
+   "ci": 27,
+   "family": 1390
   },
-  "score": 73409,
+  "score": 63055,
   "weak": false
  },
  {
   "n": 136,
   "cat": "Content & Social Media",
-  "kw": "email deliverability",
+  "kw": "cold email",
   "data": {
-   "kw": "email deliverability",
-   "vol": 3600,
-   "cpc": 54.364285714285714,
-   "ci": 25,
-   "family": 5970
+   "kw": "cold email agency",
+   "vol": 1300,
+   "cpc": 50.28214285714286,
+   "ci": 38,
+   "family": 3540
   },
-  "score": 254425,
+  "score": 65367,
   "weak": false
  },
  {
   "n": 137,
   "cat": "AI Marketing",
-  "kw": "ai search engines",
+  "kw": "ai agents",
   "data": {
-   "kw": "ai search engines",
-   "vol": 27100,
-   "cpc": 20.132142857142856,
-   "ci": 27,
-   "family": 32290
+   "kw": "ai agents",
+   "vol": 301000,
+   "cpc": 105.46428571428571,
+   "ci": 37,
+   "family": 913880
   },
-  "score": 709255,
+  "score": 31744750,
   "weak": false
  },
  {
   "n": 138,
   "cat": "Digital Marketing",
-  "kw": "brand awareness",
+  "kw": "lead magnet",
   "data": {
-   "kw": "brand awareness",
-   "vol": 18100,
-   "cpc": 12.103571428571428,
-   "ci": 3,
-   "family": 38140
+   "kw": "lead magnet",
+   "vol": 12100,
+   "cpc": 8.207142857142857,
+   "ci": 19,
+   "family": 13580
   },
-  "score": 284797,
+  "score": 129098,
   "weak": false
  },
  {
@@ -1956,29 +1956,29 @@
  {
   "n": 141,
   "cat": "Business Finance",
-  "kw": "working capital business loan",
+  "kw": "group health insurance for small business",
   "data": {
-   "kw": "working capital business loan",
-   "vol": 2400,
-   "cpc": 183.9857142857143,
-   "ci": 19,
-   "family": 6320
+   "kw": "group health insurance for small business",
+   "vol": 6600,
+   "cpc": 163.225,
+   "ci": 23,
+   "family": 27860
   },
-  "score": 574035,
+  "score": 1400471,
   "weak": false
  },
  {
   "n": 142,
   "cat": "SEO & AI Search",
-  "kw": "meta description",
+  "kw": "wordpress seo",
   "data": {
-   "kw": "meta description",
-   "vol": 12100,
-   "cpc": 5.671428571428572,
-   "ci": 5,
-   "family": 19300
+   "kw": "wordpress seo plugins",
+   "vol": 14800,
+   "cpc": 6.257142857142857,
+   "ci": 12,
+   "family": 15150
   },
-  "score": 89212,
+  "score": 120387,
   "weak": false
  },
  {
@@ -1998,71 +1998,71 @@
  {
   "n": 144,
   "cat": "Web Design & WordPress",
-  "kw": "website heatmaps",
+  "kw": "ecommerce website design",
   "data": {
-   "kw": "website heatmaps",
-   "vol": 5400,
-   "cpc": 14.560714285714285,
-   "ci": 25,
-   "family": 12280
+   "kw": "ecommerce website homepage design",
+   "vol": 9900,
+   "cpc": 26.117857142857144,
+   "ci": 21,
+   "family": 10290
   },
-  "score": 102216,
+  "score": 336137,
   "weak": false
  },
  {
   "n": 145,
   "cat": "PPC & Paid Ads",
-  "kw": "ad testing",
+  "kw": "ppc for ecommerce",
   "data": {
-   "kw": "ad testing",
-   "vol": 18100,
-   "cpc": 10.267857142857142,
-   "ci": 12,
-   "family": 22230
+   "kw": "ecommerce ppc services",
+   "vol": 880,
+   "cpc": 131.5,
+   "ci": 14,
+   "family": 3700
   },
-  "score": 241603,
+  "score": 150436,
   "weak": false
  },
  {
   "n": 146,
   "cat": "Content & Social Media",
-  "kw": "drip email",
+  "kw": "social media policy",
   "data": {
-   "kw": "drip email",
-   "vol": 3600,
-   "cpc": 52.78214285714286,
-   "ci": 28,
-   "family": 6340
+   "kw": "social media policy",
+   "vol": 2900,
+   "cpc": 7.075,
+   "ci": 4,
+   "family": 9290
   },
-  "score": 247020,
+  "score": 26673,
   "weak": false
  },
  {
   "n": 147,
   "cat": "AI Marketing",
-  "kw": "ai translation",
+  "kw": "ai bias",
   "data": {
-   "kw": "ai translation",
-   "vol": 110000,
-   "cpc": 4.260714285714286,
-   "ci": 38,
-   "family": 253700
+   "kw": "ai bias",
+   "vol": 6600,
+   "cpc": 6.664285714285715,
+   "ci": 2,
+   "family": 11800
   },
-  "score": 468679,
+  "score": 57180,
   "weak": false
  },
  {
   "n": 148,
   "cat": "Digital Marketing",
-  "kw": "customer feedback survey",
+  "kw": "customer onboarding",
   "data": {
-   "kw": "customer feedback survey",
-   "vol": 2900,
-   "cpc": 40.40357142857143,
-   "ci": 19,
-   "family": 3500
+   "kw": "customer onboarding",
+   "vol": 2400,
+   "cpc": 25.332142857142856,
+   "ci": 14,
+   "family": 7590
   },
-  "score": 152321,
+  "score": 79036,
   "weak": false
  },
  {
@@ -2110,29 +2110,29 @@
  {
   "n": 152,
   "cat": "SEO & AI Search",
-  "kw": "voice search optimization",
+  "kw": "image seo",
   "data": {
-   "kw": "voice search optimization",
-   "vol": 1300,
-   "cpc": 25.564285714285713,
-   "ci": 9,
-   "family": 1350
+   "kw": "image seo",
+   "vol": 6600,
+   "cpc": 4.203571428571428,
+   "ci": 3,
+   "family": 14960
   },
-  "score": 43204,
+  "score": 36067,
   "weak": false
  },
  {
   "n": 153,
   "cat": "Business Finance",
-  "kw": "small business grants",
+  "kw": "business insurance for sole proprietorship",
   "data": {
-   "kw": "small business grants",
-   "vol": 60500,
-   "cpc": 9.45,
-   "ci": 39,
-   "family": 191400
+   "kw": "business insurance for sole proprietorship",
+   "vol": 2400,
+   "cpc": 69.52142857142857,
+   "ci": 15,
+   "family": 3180
   },
-  "score": 571725,
+  "score": 216907,
   "weak": false
  },
  {
@@ -2152,85 +2152,85 @@
  {
   "n": 155,
   "cat": "Web Design & WordPress",
-  "kw": "wordpress plugins",
+  "kw": "call to action",
   "data": {
-   "kw": "wordpress plugins",
-   "vol": 33100,
-   "cpc": 7.832142857142857,
-   "ci": 17,
-   "family": 64680
+   "kw": "call to action",
+   "vol": 49500,
+   "cpc": 3.982142857142857,
+   "ci": 1,
+   "family": 198000
   },
-  "score": 337017,
+  "score": 256251,
   "weak": false
  },
  {
   "n": 156,
   "cat": "SEO & AI Search",
-  "kw": "seo competitor analysis",
+  "kw": "hreflang",
   "data": {
-   "kw": "seo competitor analysis",
-   "vol": 3600,
-   "cpc": 7.8464285714285715,
-   "ci": 9,
-   "family": 7670
+   "kw": "hreflang",
+   "vol": 6600,
+   "cpc": 16.7,
+   "ci": 3,
+   "family": 10690
   },
-  "score": 36721,
+  "score": 143286,
   "weak": false
  },
  {
   "n": 157,
   "cat": "PPC & Paid Ads",
-  "kw": "click fraud",
+  "kw": "demand gen campaigns",
   "data": {
-   "kw": "click fraud",
-   "vol": 1000,
-   "cpc": 48.503571428571426,
-   "ci": 27,
-   "family": 1390
+   "kw": "demand gen campaigns",
+   "vol": 1600,
+   "cpc": 15.289285714285715,
+   "ci": 10,
+   "family": 1600
   },
-  "score": 63055,
+  "score": 31802,
   "weak": false
  },
  {
   "n": 158,
   "cat": "Content & Social Media",
-  "kw": "email subject lines",
+  "kw": "video marketing",
   "data": {
-   "kw": "email subject lines",
-   "vol": 12100,
-   "cpc": 5.371428571428571,
-   "ci": 1,
-   "family": 28200
+   "kw": "video marketing agency",
+   "vol": 1900,
+   "cpc": 120.36071428571428,
+   "ci": 27,
+   "family": 21440
   },
-  "score": 84493,
+  "score": 297291,
   "weak": false
  },
  {
   "n": 159,
   "cat": "AI Marketing",
-  "kw": "ai for small business",
+  "kw": "ai training for employees",
   "data": {
-   "kw": "ai for small business",
-   "vol": 5400,
-   "cpc": 49.503571428571426,
-   "ci": 20,
-   "family": 7070
+   "kw": "ai training for employees",
+   "vol": 590,
+   "cpc": 63.464285714285715,
+   "ci": 33,
+   "family": 590
   },
-  "score": 347515,
+  "score": 48677,
   "weak": false
  },
  {
   "n": 160,
   "cat": "Digital Marketing",
-  "kw": "referral program",
+  "kw": "buyer persona",
   "data": {
-   "kw": "referral program",
-   "vol": 9900,
-   "cpc": 49.28214285714286,
-   "ci": 15,
-   "family": 14290
+   "kw": "buyer persona",
+   "vol": 49500,
+   "cpc": 7.185714285714286,
+   "ci": 6,
+   "family": 51400
   },
-  "score": 634261,
+  "score": 462401,
   "weak": false
  },
  {
@@ -2278,15 +2278,15 @@
  {
   "n": 164,
   "cat": "Web Design & WordPress",
-  "kw": "website footer",
+  "kw": "freelance wordpress developer",
   "data": {
-   "kw": "website footer",
-   "vol": 9900,
-   "cpc": 4.925,
-   "ci": 3,
-   "family": 35100
+   "kw": "freelance wordpress developer",
+   "vol": 2400,
+   "cpc": 31.125,
+   "ci": 15,
+   "family": 2510
   },
-  "score": 63385,
+  "score": 97110,
   "weak": false
  },
  {
@@ -2306,15 +2306,15 @@
  {
   "n": 166,
   "cat": "SEO & AI Search",
-  "kw": "image seo",
+  "kw": "search intent",
   "data": {
-   "kw": "image seo",
-   "vol": 6600,
-   "cpc": 4.203571428571428,
-   "ci": 3,
-   "family": 14960
+   "kw": "search intent",
+   "vol": 2400,
+   "cpc": 9.57857142857143,
+   "ci": 4,
+   "family": 3140
   },
-  "score": 36067,
+  "score": 29885,
   "weak": false
  },
  {
@@ -2334,57 +2334,57 @@
  {
   "n": 168,
   "cat": "PPC & Paid Ads",
-  "kw": "ppc for ecommerce",
+  "kw": "google ads vs facebook ads",
   "data": {
-   "kw": "ecommerce ppc services",
-   "vol": 880,
-   "cpc": 131.5,
-   "ci": 14,
-   "family": 3700
+   "kw": "google ads vs facebook ads",
+   "vol": 1300,
+   "cpc": 18.525,
+   "ci": 10,
+   "family": 5200
   },
-  "score": 150436,
+  "score": 31307,
   "weak": false
  },
  {
   "n": 169,
   "cat": "Content & Social Media",
-  "kw": "email newsletter",
+  "kw": "email list building",
   "data": {
-   "kw": "mailchimp email newsletter",
-   "vol": 2900,
-   "cpc": 45.52857142857143,
-   "ci": 27,
-   "family": 4490
+   "kw": "email list building",
+   "vol": 590,
+   "cpc": 31.15714285714286,
+   "ci": 19,
+   "family": 630
   },
-  "score": 171643,
+  "score": 23898,
   "weak": false
  },
  {
   "n": 170,
   "cat": "AI Marketing",
-  "kw": "ai for law firms",
+  "kw": "ai for restaurants",
   "data": {
-   "kw": "ai for law firms",
+   "kw": "ai for restaurants",
    "vol": 3600,
-   "cpc": 67.95357142857142,
-   "ci": 31,
-   "family": 3830
+   "cpc": 19.27857142857143,
+   "ci": 20,
+   "family": 7490
   },
-  "score": 318023,
+  "score": 90224,
   "weak": false
  },
  {
   "n": 171,
   "cat": "Digital Marketing",
-  "kw": "lead magnet",
+  "kw": "marketing plan template",
   "data": {
-   "kw": "lead magnet",
-   "vol": 12100,
-   "cpc": 8.207142857142857,
+   "kw": "marketing plan template",
+   "vol": 9900,
+   "cpc": 37.21785714285714,
    "ci": 19,
-   "family": 13580
+   "family": 55220
   },
-  "score": 129098,
+  "score": 478994,
   "weak": false
  },
  {
@@ -2432,29 +2432,29 @@
  {
   "n": 175,
   "cat": "SEO & AI Search",
-  "kw": "hreflang",
+  "kw": "eeat",
   "data": {
-   "kw": "hreflang",
-   "vol": 6600,
-   "cpc": 16.7,
-   "ci": 3,
-   "family": 10690
+   "kw": "eeat",
+   "vol": 22200,
+   "cpc": 2.057142857142857,
+   "ci": 0,
+   "family": 22200
   },
-  "score": 143286,
+  "score": 59369,
   "weak": false
  },
  {
   "n": 176,
   "cat": "Web Design & WordPress",
-  "kw": "contact page",
+  "kw": "one page website",
   "data": {
-   "kw": "contact page",
-   "vol": 8100,
-   "cpc": 7.203571428571428,
-   "ci": 5,
-   "family": 30900
+   "kw": "one page website",
+   "vol": 5400,
+   "cpc": 18.196428571428573,
+   "ci": 44,
+   "family": 8440
   },
-  "score": 75854,
+  "score": 98261,
   "weak": false
  },
  {
@@ -2474,15 +2474,15 @@
  {
   "n": 178,
   "cat": "Business Finance",
-  "kw": "short term business loan",
+  "kw": "start up business loans",
   "data": {
-   "kw": "short term business loan",
-   "vol": 18100,
-   "cpc": 472.22857142857146,
-   "ci": 34,
-   "family": 23330
+   "kw": "start up business loans",
+   "vol": 22200,
+   "cpc": 26.689285714285713,
+   "ci": 55,
+   "family": 91950
   },
-  "score": 8547337,
+  "score": 592502,
   "weak": false
  },
  {
@@ -2502,57 +2502,57 @@
  {
   "n": 180,
   "cat": "PPC & Paid Ads",
-  "kw": "demand gen campaigns",
+  "kw": "tiktok ads",
   "data": {
-   "kw": "demand gen campaigns",
-   "vol": 1600,
-   "cpc": 15.289285714285715,
-   "ci": 10,
-   "family": 1600
+   "kw": "tiktok ads",
+   "vol": 301000,
+   "cpc": 22.464285714285715,
+   "ci": 39,
+   "family": 678670
   },
-  "score": 31802,
+  "score": 6761750,
   "weak": false
  },
  {
   "n": 181,
   "cat": "Content & Social Media",
-  "kw": "cold email",
+  "kw": "tiktok for business",
   "data": {
-   "kw": "cold email agency",
-   "vol": 1300,
-   "cpc": 50.28214285714286,
-   "ci": 38,
-   "family": 3540
+   "kw": "tiktok for business",
+   "vol": 90500,
+   "cpc": 11.553571428571429,
+   "ci": 40,
+   "family": 167380
   },
-  "score": 65367,
+  "score": 1045598,
   "weak": false
  },
  {
   "n": 182,
   "cat": "AI Marketing",
-  "kw": "ai voiceover",
+  "kw": "ai chatbot for website",
   "data": {
-   "kw": "ai voiceover",
-   "vol": 33100,
-   "cpc": 2.7214285714285715,
-   "ci": 48,
-   "family": 82700
+   "kw": "ai chatbot for website",
+   "vol": 5400,
+   "cpc": 18.175,
+   "ci": 35,
+   "family": 9420
   },
-  "score": 90079,
+  "score": 98145,
   "weak": false
  },
  {
   "n": 183,
   "cat": "Digital Marketing",
-  "kw": "customer onboarding",
+  "kw": "whatsapp business",
   "data": {
-   "kw": "customer onboarding",
-   "vol": 2400,
-   "cpc": 25.332142857142856,
-   "ci": 14,
-   "family": 7590
+   "kw": "whatsapp business",
+   "vol": 4090000,
+   "cpc": 4.267857142857143,
+   "ci": 4,
+   "family": 10620000
   },
-  "score": 79036,
+  "score": 22692196,
   "weak": false
  },
  {
@@ -2572,29 +2572,29 @@
  {
   "n": 185,
   "cat": "SEO & AI Search",
-  "kw": "search intent",
+  "kw": "301 redirect",
   "data": {
-   "kw": "search intent",
-   "vol": 2400,
-   "cpc": 9.57857142857143,
-   "ci": 4,
-   "family": 3140
+   "kw": "301 redirect",
+   "vol": 8100,
+   "cpc": 4.746428571428571,
+   "ci": 10,
+   "family": 27900
   },
-  "score": 29885,
+  "score": 49980,
   "weak": false
  },
  {
   "n": 186,
   "cat": "Web Design & WordPress",
-  "kw": "website fonts",
+  "kw": "nonprofit website design",
   "data": {
-   "kw": "website fonts",
-   "vol": 22200,
-   "cpc": 2.1285714285714286,
-   "ci": 7,
-   "family": 88800
+   "kw": "nonprofit website design",
+   "vol": 1300,
+   "cpc": 26.235714285714284,
+   "ci": 25,
+   "family": 2840
   },
-  "score": 61431,
+  "score": 44338,
   "weak": false
  },
  {
@@ -2614,15 +2614,15 @@
  {
   "n": 188,
   "cat": "SEO & AI Search",
-  "kw": "301 redirect",
+  "kw": "content audit",
   "data": {
-   "kw": "301 redirect",
-   "vol": 8100,
-   "cpc": 4.746428571428571,
-   "ci": 10,
-   "family": 27900
+   "kw": "content audit",
+   "vol": 1300,
+   "cpc": 13.060714285714285,
+   "ci": 7,
+   "family": 2470
   },
-  "score": 49980,
+  "score": 22073,
   "weak": false
  },
  {
@@ -2656,57 +2656,57 @@
  {
   "n": 191,
   "cat": "PPC & Paid Ads",
-  "kw": "google ads vs facebook ads",
+  "kw": "ad testing",
   "data": {
-   "kw": "google ads vs facebook ads",
-   "vol": 1300,
-   "cpc": 18.525,
-   "ci": 10,
-   "family": 5200
+   "kw": "ad testing",
+   "vol": 18100,
+   "cpc": 10.267857142857142,
+   "ci": 12,
+   "family": 22230
   },
-  "score": 31307,
+  "score": 241603,
   "weak": false
  },
  {
   "n": 192,
   "cat": "Content & Social Media",
-  "kw": "social media policy",
+  "kw": "youtube for business",
   "data": {
-   "kw": "social media policy",
-   "vol": 2900,
-   "cpc": 7.075,
-   "ci": 4,
-   "family": 9290
+   "kw": "youtube for business",
+   "vol": 1600,
+   "cpc": 28.067857142857143,
+   "ci": 17,
+   "family": 5390
   },
-  "score": 26673,
+  "score": 58381,
   "weak": false
  },
  {
   "n": 193,
   "cat": "AI Marketing",
-  "kw": "ai email marketing",
+  "kw": "ai transcription",
   "data": {
-   "kw": "ai email marketing",
-   "vol": 1300,
-   "cpc": 51.375,
-   "ci": 24,
-   "family": 3070
+   "kw": "ai transcription",
+   "vol": 18100,
+   "cpc": 9.175,
+   "ci": 54,
+   "family": 52400
   },
-  "score": 86824,
+  "score": 166068,
   "weak": false
  },
  {
   "n": 194,
   "cat": "Digital Marketing",
-  "kw": "marketing plan template",
+  "kw": "business networking",
   "data": {
-   "kw": "marketing plan template",
+   "kw": "business networking",
    "vol": 9900,
-   "cpc": 37.21785714285714,
-   "ci": 19,
-   "family": 55220
+   "cpc": 4.303571428571429,
+   "ci": 7,
+   "family": 20000
   },
-  "score": 478994,
+  "score": 55387,
   "weak": false
  },
  {
@@ -2726,29 +2726,29 @@
  {
   "n": 196,
   "cat": "Business Finance",
-  "kw": "start up business loans",
+  "kw": "accounts receivable",
   "data": {
-   "kw": "start up business loans",
-   "vol": 22200,
-   "cpc": 26.689285714285713,
-   "ci": 55,
-   "family": 91950
+   "kw": "accounts receivable",
+   "vol": 90500,
+   "cpc": 56.167857142857144,
+   "ci": 6,
+   "family": 203940
   },
-  "score": 592502,
+  "score": 6608148,
   "weak": false
  },
  {
   "n": 197,
   "cat": "Web Design & WordPress",
-  "kw": "ecommerce website design",
+  "kw": "self hosted wordpress",
   "data": {
-   "kw": "ecommerce website homepage design",
-   "vol": 9900,
-   "cpc": 26.117857142857144,
-   "ci": 21,
-   "family": 10290
+   "kw": "self hosted wordpress",
+   "vol": 1900,
+   "cpc": 12.914285714285715,
+   "ci": 25,
+   "family": 6030
   },
-  "score": 336137,
+  "score": 31898,
   "weak": false
  },
  {
@@ -2768,15 +2768,15 @@
  {
   "n": 199,
   "cat": "SEO & AI Search",
-  "kw": "content audit",
+  "kw": "llms txt",
   "data": {
-   "kw": "content audit",
-   "vol": 1300,
-   "cpc": 13.060714285714285,
-   "ci": 7,
-   "family": 2470
+   "kw": "llms txt",
+   "vol": 22200,
+   "cpc": 1.6607142857142858,
+   "ci": 10,
+   "family": 22200
   },
-  "score": 22073,
+  "score": 47928,
   "weak": false
  },
  {
@@ -2824,43 +2824,43 @@
  {
   "n": 203,
   "cat": "Content & Social Media",
-  "kw": "video marketing",
+  "kw": "email design",
   "data": {
-   "kw": "video marketing agency",
-   "vol": 1900,
-   "cpc": 120.36071428571428,
-   "ci": 27,
-   "family": 21440
+   "kw": "email marketing design",
+   "vol": 1600,
+   "cpc": 18.95,
+   "ci": 23,
+   "family": 3340
   },
-  "score": 297291,
+  "score": 39416,
   "weak": false
  },
  {
   "n": 204,
   "cat": "AI Marketing",
-  "kw": "ai transcription",
+  "kw": "ai sales assistant",
   "data": {
-   "kw": "ai transcription",
-   "vol": 18100,
-   "cpc": 9.175,
-   "ci": 54,
-   "family": 52400
+   "kw": "ai sales assistant",
+   "vol": 1000,
+   "cpc": 25.010714285714286,
+   "ci": 29,
+   "family": 2650
   },
-  "score": 166068,
+  "score": 32514,
   "weak": false
  },
  {
   "n": 205,
   "cat": "Digital Marketing",
-  "kw": "business networking",
+  "kw": "marketing attribution",
   "data": {
-   "kw": "business networking",
-   "vol": 9900,
-   "cpc": 4.303571428571429,
-   "ci": 7,
-   "family": 20000
+   "kw": "marketing attribution",
+   "vol": 1900,
+   "cpc": 48.69285714285714,
+   "ci": 21,
+   "family": 4670
   },
-  "score": 55387,
+  "score": 120271,
   "weak": false
  },
  {
@@ -2880,29 +2880,29 @@
  {
   "n": 207,
   "cat": "Web Design & WordPress",
-  "kw": "freelance wordpress developer",
+  "kw": "website search",
   "data": {
-   "kw": "freelance wordpress developer",
-   "vol": 2400,
-   "cpc": 31.125,
-   "ci": 15,
-   "family": 2510
+   "kw": "website keyword search",
+   "vol": 1900,
+   "cpc": 11.575,
+   "ci": 10,
+   "family": 2350
   },
-  "score": 97110,
+  "score": 28590,
   "weak": false
  },
  {
   "n": 208,
   "cat": "Business Finance",
-  "kw": "revenue based financing",
+  "kw": "loans for female business owners",
   "data": {
-   "kw": "revenue based financing",
-   "vol": 2400,
-   "cpc": 91.93571428571428,
-   "ci": 32,
-   "family": 2730
+   "kw": "loans for female business owners",
+   "vol": 6600,
+   "cpc": 49.739285714285714,
+   "ci": 35,
+   "family": 13520
   },
-  "score": 286839,
+  "score": 328279,
   "weak": false
  },
  {
@@ -2964,15 +2964,15 @@
  {
   "n": 213,
   "cat": "Web Design & WordPress",
-  "kw": "one page website",
+  "kw": "live chat for website",
   "data": {
-   "kw": "one page website",
-   "vol": 5400,
-   "cpc": 18.196428571428573,
-   "ci": 44,
-   "family": 8440
+   "kw": "live chat for website",
+   "vol": 1600,
+   "cpc": 17.84642857142857,
+   "ci": 34,
+   "family": 3360
   },
-  "score": 98261,
+  "score": 28554,
   "weak": false
  },
  {
@@ -2992,43 +2992,43 @@
  {
   "n": 215,
   "cat": "Content & Social Media",
-  "kw": "email list building",
+  "kw": "email open rate",
   "data": {
-   "kw": "email list building",
-   "vol": 590,
-   "cpc": 31.15714285714286,
-   "ci": 19,
-   "family": 630
+   "kw": "email open rate",
+   "vol": 880,
+   "cpc": 16.085714285714285,
+   "ci": 11,
+   "family": 3520
   },
-  "score": 23898,
+  "score": 18402,
   "weak": false
  },
  {
   "n": 216,
   "cat": "AI Marketing",
-  "kw": "ai bias",
+  "kw": "ai phone answering",
   "data": {
-   "kw": "ai bias",
-   "vol": 6600,
-   "cpc": 6.664285714285715,
-   "ci": 2,
-   "family": 11800
+   "kw": "ai phone answering",
+   "vol": 3600,
+   "cpc": 60.41428571428571,
+   "ci": 49,
+   "family": 4320
   },
-  "score": 57180,
+  "score": 217491,
   "weak": false
  },
  {
   "n": 217,
   "cat": "Digital Marketing",
-  "kw": "marketing attribution",
+  "kw": "competitor analysis",
   "data": {
-   "kw": "marketing attribution",
-   "vol": 1900,
-   "cpc": 48.69285714285714,
-   "ci": 21,
-   "family": 4670
+   "kw": "seo competitor analysis",
+   "vol": 3600,
+   "cpc": 32.042857142857144,
+   "ci": 9,
+   "family": 23960
   },
-  "score": 120271,
+  "score": 149961,
   "weak": false
  },
  {
@@ -3062,15 +3062,15 @@
  {
   "n": 220,
   "cat": "Business Finance",
-  "kw": "bookkeeping for small business",
+  "kw": "profit and loss statement",
   "data": {
-   "kw": "bookkeeping for small business",
-   "vol": 4400,
-   "cpc": 47.39642857142857,
-   "ci": 22,
-   "family": 17600
+   "kw": "profit and loss statement",
+   "vol": 60500,
+   "cpc": 11.57857142857143,
+   "ci": 24,
+   "family": 242000
   },
-  "score": 271108,
+  "score": 910655,
   "weak": false
  },
  {
@@ -3118,15 +3118,15 @@
  {
   "n": 224,
   "cat": "Web Design & WordPress",
-  "kw": "nonprofit website design",
+  "kw": "about us page",
   "data": {
-   "kw": "nonprofit website design",
-   "vol": 1300,
-   "cpc": 26.235714285714284,
-   "ci": 25,
-   "family": 2840
+   "kw": "about us page",
+   "vol": 6600,
+   "cpc": 3.3107142857142855,
+   "ci": 6,
+   "family": 19800
   },
-  "score": 44338,
+  "score": 28406,
   "weak": false
  },
  {
@@ -3146,43 +3146,43 @@
  {
   "n": 226,
   "cat": "Content & Social Media",
-  "kw": "youtube for business",
+  "kw": "podcast marketing",
   "data": {
-   "kw": "youtube for business",
+   "kw": "podcast marketing",
    "vol": 1600,
-   "cpc": 28.067857142857143,
-   "ci": 17,
-   "family": 5390
+   "cpc": 8.835714285714285,
+   "ci": 22,
+   "family": 6400
   },
-  "score": 58381,
+  "score": 18378,
   "weak": false
  },
  {
   "n": 227,
   "cat": "AI Marketing",
-  "kw": "ai content detection",
+  "kw": "ai voiceover",
   "data": {
-   "kw": "ai content detection",
-   "vol": 74000,
-   "cpc": 1.2392857142857143,
-   "ci": 29,
-   "family": 110200
+   "kw": "ai voiceover",
+   "vol": 33100,
+   "cpc": 2.7214285714285715,
+   "ci": 48,
+   "family": 82700
   },
-  "score": 119219,
+  "score": 90079,
   "weak": false
  },
  {
   "n": 228,
   "cat": "Digital Marketing",
-  "kw": "competitor analysis",
+  "kw": "customer testimonials",
   "data": {
-   "kw": "seo competitor analysis",
-   "vol": 3600,
-   "cpc": 32.042857142857144,
-   "ci": 9,
-   "family": 23960
+   "kw": "customer testimonials",
+   "vol": 2900,
+   "cpc": 38.31428571428572,
+   "ci": 3,
+   "family": 4490
   },
-  "score": 149961,
+  "score": 144445,
   "weak": false
  },
  {
@@ -3244,29 +3244,29 @@
  {
   "n": 233,
   "cat": "Business Finance",
-  "kw": "group health insurance for small business",
+  "kw": "business insurance cost",
   "data": {
-   "kw": "group health insurance for small business",
-   "vol": 6600,
-   "cpc": 163.225,
-   "ci": 23,
-   "family": 27860
+   "kw": "small business insurance costs",
+   "vol": 2400,
+   "cpc": 130.68214285714285,
+   "ci": 6,
+   "family": 13890
   },
-  "score": 1400471,
+  "score": 407728,
   "weak": false
  },
  {
   "n": 234,
   "cat": "Web Design & WordPress",
-  "kw": "website color scheme",
+  "kw": "website fonts",
   "data": {
-   "kw": "website color scheme",
+   "kw": "website fonts",
    "vol": 22200,
-   "cpc": 1.2607142857142857,
-   "ci": 10,
-   "family": 71000
+   "cpc": 2.1285714285714286,
+   "ci": 7,
+   "family": 88800
   },
-  "score": 36384,
+  "score": 61431,
   "weak": false
  },
  {
@@ -3300,43 +3300,43 @@
  {
   "n": 237,
   "cat": "Content & Social Media",
-  "kw": "email design",
+  "kw": "best time to post on social media",
   "data": {
-   "kw": "email marketing design",
-   "vol": 1600,
-   "cpc": 18.95,
-   "ci": 23,
-   "family": 3340
+   "kw": "best time to post on social media",
+   "vol": 3600,
+   "cpc": 3.8785714285714286,
+   "ci": 7,
+   "family": 14400
   },
-  "score": 39416,
+  "score": 18152,
   "weak": false
  },
  {
   "n": 238,
   "cat": "AI Marketing",
-  "kw": "ai training for employees",
+  "kw": "ai logo generator",
   "data": {
-   "kw": "ai training for employees",
-   "vol": 590,
-   "cpc": 63.464285714285715,
-   "ci": 33,
-   "family": 590
+   "kw": "ai logo generator",
+   "vol": 135000,
+   "cpc": 2.0892857142857144,
+   "ci": 49,
+   "family": 337600
   },
-  "score": 48677,
+  "score": 282054,
   "weak": false
  },
  {
   "n": 239,
   "cat": "Digital Marketing",
-  "kw": "customer testimonials",
+  "kw": "marketing for startups",
   "data": {
-   "kw": "customer testimonials",
-   "vol": 2900,
-   "cpc": 38.31428571428572,
-   "ci": 3,
-   "family": 4490
+   "kw": "marketing agency for startups",
+   "vol": 1000,
+   "cpc": 21.728571428571428,
+   "ci": 30,
+   "family": 3490
   },
-  "score": 144445,
+  "score": 28247,
   "weak": false
  },
  {
@@ -3398,29 +3398,29 @@
  {
   "n": 244,
   "cat": "Web Design & WordPress",
-  "kw": "self hosted wordpress",
+  "kw": "wordpress plugins",
   "data": {
-   "kw": "self hosted wordpress",
-   "vol": 1900,
-   "cpc": 12.914285714285715,
-   "ci": 25,
-   "family": 6030
+   "kw": "wordpress plugins",
+   "vol": 33100,
+   "cpc": 7.832142857142857,
+   "ci": 17,
+   "family": 64680
   },
-  "score": 31898,
+  "score": 337017,
   "weak": false
  },
  {
   "n": 245,
   "cat": "Business Finance",
-  "kw": "business insurance for sole proprietorship",
+  "kw": "home based business insurance",
   "data": {
-   "kw": "business insurance for sole proprietorship",
+   "kw": "insurance for home based business",
    "vol": 2400,
-   "cpc": 69.52142857142857,
-   "ci": 15,
-   "family": 3180
+   "cpc": 46.91428571428571,
+   "ci": 13,
+   "family": 5370
   },
-  "score": 216907,
+  "score": 146373,
   "weak": false
  },
  {
@@ -3454,43 +3454,43 @@
  {
   "n": 248,
   "cat": "Content & Social Media",
-  "kw": "email open rate",
+  "kw": "brand voice",
   "data": {
-   "kw": "email open rate",
-   "vol": 880,
-   "cpc": 16.085714285714285,
-   "ci": 11,
-   "family": 3520
+   "kw": "brand voice",
+   "vol": 3600,
+   "cpc": 7.560714285714286,
+   "ci": 6,
+   "family": 6320
   },
-  "score": 18402,
+  "score": 35384,
   "weak": false
  },
  {
   "n": 249,
   "cat": "AI Marketing",
-  "kw": "ai for restaurants",
+  "kw": "ai image generator",
   "data": {
-   "kw": "ai for restaurants",
-   "vol": 3600,
-   "cpc": 19.27857142857143,
-   "ci": 20,
-   "family": 7490
+   "kw": "ai image generator",
+   "vol": 2240000,
+   "cpc": 1.925,
+   "ci": 39,
+   "family": 3277000
   },
-  "score": 90224,
+  "score": 4312000,
   "weak": false
  },
  {
   "n": 250,
   "cat": "Digital Marketing",
-  "kw": "marketing for startups",
+  "kw": "ecommerce marketing",
   "data": {
-   "kw": "marketing agency for startups",
-   "vol": 1000,
-   "cpc": 21.728571428571428,
-   "ci": 30,
-   "family": 3490
+   "kw": "digital ecommerce marketing",
+   "vol": 3600,
+   "cpc": 58.93571428571428,
+   "ci": 28,
+   "family": 11350
   },
-  "score": 28247,
+  "score": 275819,
   "weak": false
  },
  {
@@ -3552,15 +3552,15 @@
  {
   "n": 255,
   "cat": "Web Design & WordPress",
-  "kw": "website search",
+  "kw": "free stock photos",
   "data": {
-   "kw": "website keyword search",
-   "vol": 1900,
-   "cpc": 11.575,
-   "ci": 10,
-   "family": 2350
+   "kw": "free stock photos",
+   "vol": 74000,
+   "cpc": 1.9107142857142858,
+   "ci": 30,
+   "family": 296000
   },
-  "score": 28590,
+  "score": 183811,
   "weak": false
  },
  {
@@ -3580,15 +3580,15 @@
  {
   "n": 257,
   "cat": "Business Finance",
-  "kw": "break even analysis",
+  "kw": "llc vs sole proprietorship",
   "data": {
-   "kw": "break even analysis",
-   "vol": 22200,
-   "cpc": 5.746428571428571,
-   "ci": 2,
-   "family": 70200
+   "kw": "llc vs sole proprietorship",
+   "vol": 201000,
+   "cpc": 10.339285714285714,
+   "ci": 33,
+   "family": 405200
   },
-  "score": 165842,
+  "score": 2701655,
   "weak": false
  },
  {
@@ -3608,43 +3608,43 @@
  {
   "n": 259,
   "cat": "Content & Social Media",
-  "kw": "podcast marketing",
+  "kw": "newsletter ideas",
   "data": {
-   "kw": "podcast marketing",
-   "vol": 1600,
-   "cpc": 8.835714285714285,
-   "ci": 22,
-   "family": 6400
+   "kw": "newsletter ideas",
+   "vol": 2900,
+   "cpc": 4.617857142857143,
+   "ci": 9,
+   "family": 5240
   },
-  "score": 18378,
+  "score": 17409,
   "weak": false
  },
  {
   "n": 260,
   "cat": "AI Marketing",
-  "kw": "ai chatbot for website",
+  "kw": "ai for real estate agents",
   "data": {
-   "kw": "ai chatbot for website",
-   "vol": 5400,
-   "cpc": 18.175,
-   "ci": 35,
-   "family": 9420
+   "kw": "ai for real estate agents",
+   "vol": 1000,
+   "cpc": 14.725,
+   "ci": 28,
+   "family": 1880
   },
-  "score": 98145,
+  "score": 19143,
   "weak": false
  },
  {
   "n": 261,
   "cat": "Digital Marketing",
-  "kw": "ecommerce marketing",
+  "kw": "marketing funnel",
   "data": {
-   "kw": "digital ecommerce marketing",
-   "vol": 3600,
-   "cpc": 58.93571428571428,
-   "ci": 28,
-   "family": 11350
+   "kw": "email marketing funnels",
+   "vol": 590,
+   "cpc": 49.18571428571428,
+   "ci": 18,
+   "family": 930
   },
-  "score": 275819,
+  "score": 37725,
   "weak": false
  },
  {
@@ -3720,15 +3720,15 @@
  {
   "n": 267,
   "cat": "Web Design & WordPress",
-  "kw": "live chat for website",
+  "kw": "wordpress hacked",
   "data": {
-   "kw": "live chat for website",
-   "vol": 1600,
-   "cpc": 17.84642857142857,
-   "ci": 34,
-   "family": 3360
+   "kw": "wordpress hacked",
+   "vol": 2400,
+   "cpc": 7.45,
+   "ci": 11,
+   "family": 3060
   },
-  "score": 28554,
+  "score": 23244,
   "weak": false
  },
  {
@@ -3762,43 +3762,43 @@
  {
   "n": 270,
   "cat": "Content & Social Media",
-  "kw": "best time to post on social media",
+  "kw": "b2b content marketing",
   "data": {
-   "kw": "best time to post on social media",
-   "vol": 3600,
-   "cpc": 3.8785714285714286,
+   "kw": "b2b content marketing agencies",
+   "vol": 590,
+   "cpc": 15.475,
    "ci": 7,
-   "family": 14400
+   "family": 3590
   },
-  "score": 18152,
+  "score": 11869,
   "weak": false
  },
  {
   "n": 271,
   "cat": "AI Marketing",
-  "kw": "ai sales assistant",
+  "kw": "ai copyright",
   "data": {
-   "kw": "ai sales assistant",
-   "vol": 1000,
-   "cpc": 25.010714285714286,
-   "ci": 29,
-   "family": 2650
+   "kw": "ai copyright",
+   "vol": 2400,
+   "cpc": 6.371428571428571,
+   "ci": 1,
+   "family": 4840
   },
-  "score": 32514,
+  "score": 19879,
   "weak": false
  },
  {
   "n": 272,
   "cat": "Digital Marketing",
-  "kw": "marketing funnel",
+  "kw": "event marketing",
   "data": {
-   "kw": "email marketing funnels",
-   "vol": 590,
-   "cpc": 49.18571428571428,
-   "ci": 18,
-   "family": 930
+   "kw": "email marketing for events",
+   "vol": 390,
+   "cpc": 24.725,
+   "ci": 14,
+   "family": 1910
   },
-  "score": 37725,
+  "score": 12536,
   "weak": false
  },
  {
@@ -3818,15 +3818,15 @@
  {
   "n": 274,
   "cat": "Business Finance",
-  "kw": "loans for female business owners",
+  "kw": "small business grants",
   "data": {
-   "kw": "loans for female business owners",
-   "vol": 6600,
-   "cpc": 49.739285714285714,
-   "ci": 35,
-   "family": 13520
+   "kw": "small business grants",
+   "vol": 60500,
+   "cpc": 9.45,
+   "ci": 39,
+   "family": 191400
   },
-  "score": 328279,
+  "score": 571725,
   "weak": false
  },
  {
@@ -3860,15 +3860,15 @@
  {
   "n": 277,
   "cat": "Web Design & WordPress",
-  "kw": "about us page",
+  "kw": "website copywriting",
   "data": {
-   "kw": "about us page",
-   "vol": 6600,
-   "cpc": 3.3107142857142855,
-   "ci": 6,
-   "family": 19800
+   "kw": "website copywriting services",
+   "vol": 1300,
+   "cpc": 84.73214285714286,
+   "ci": 4,
+   "family": 2140
   },
-  "score": 28406,
+  "score": 143197,
   "weak": false
  },
  {
@@ -3916,43 +3916,43 @@
  {
   "n": 281,
   "cat": "Content & Social Media",
-  "kw": "brand voice",
+  "kw": "instagram reels",
   "data": {
-   "kw": "brand voice",
-   "vol": 3600,
-   "cpc": 7.560714285714286,
-   "ci": 6,
-   "family": 6320
+   "kw": "instagram reels",
+   "vol": 16600000,
+   "cpc": 1.7321428571428572,
+   "ci": 0,
+   "family": 19291000
   },
-  "score": 35384,
+  "score": 37379643,
   "weak": false
  },
  {
   "n": 282,
   "cat": "AI Marketing",
-  "kw": "ai phone answering",
+  "kw": "ai personalization",
   "data": {
-   "kw": "ai phone answering",
-   "vol": 3600,
-   "cpc": 60.41428571428571,
-   "ci": 49,
-   "family": 4320
+   "kw": "ai personalization",
+   "vol": 1000,
+   "cpc": 11.492857142857142,
+   "ci": 21,
+   "family": 2260
   },
-  "score": 217491,
+  "score": 14941,
   "weak": false
  },
  {
   "n": 283,
   "cat": "Digital Marketing",
-  "kw": "event marketing",
+  "kw": "marketing for service businesses",
   "data": {
-   "kw": "email marketing for events",
-   "vol": 390,
-   "cpc": 24.725,
-   "ci": 14,
-   "family": 1910
+   "kw": "marketing for service businesses",
+   "vol": 590,
+   "cpc": 40.70357142857143,
+   "ci": 10,
+   "family": 1440
   },
-  "score": 12536,
+  "score": 31220,
   "weak": false
  },
  {
@@ -3986,29 +3986,29 @@
  {
   "n": 286,
   "cat": "Web Design & WordPress",
-  "kw": "wordpress hacked",
+  "kw": "wordpress maintenance",
   "data": {
-   "kw": "wordpress hacked",
-   "vol": 2400,
-   "cpc": 7.45,
-   "ci": 11,
-   "family": 3060
+   "kw": "wordpress maintenance",
+   "vol": 1900,
+   "cpc": 40.56428571428572,
+   "ci": 31,
+   "family": 11150
   },
-  "score": 23244,
+  "score": 100194,
   "weak": false
  },
  {
   "n": 287,
   "cat": "Business Finance",
-  "kw": "business insurance cost",
+  "kw": "cash flow management",
   "data": {
-   "kw": "small business insurance costs",
-   "vol": 2400,
-   "cpc": 130.68214285714285,
-   "ci": 6,
-   "family": 13890
+   "kw": "cash flow management",
+   "vol": 18100,
+   "cpc": 15.892857142857142,
+   "ci": 13,
+   "family": 31300
   },
-  "score": 407728,
+  "score": 373959,
   "weak": false
  },
  {
@@ -4070,43 +4070,43 @@
  {
   "n": 292,
   "cat": "Content & Social Media",
-  "kw": "newsletter ideas",
+  "kw": "linkedin personal branding",
   "data": {
-   "kw": "newsletter ideas",
-   "vol": 2900,
-   "cpc": 4.617857142857143,
-   "ci": 9,
-   "family": 5240
+   "kw": "linkedin personal branding",
+   "vol": 1600,
+   "cpc": 3.467857142857143,
+   "ci": 12,
+   "family": 1650
   },
-  "score": 17409,
+  "score": 7213,
   "weak": false
  },
  {
   "n": 293,
   "cat": "AI Marketing",
-  "kw": "ai for real estate agents",
+  "kw": "ai video generator",
   "data": {
-   "kw": "ai for real estate agents",
-   "vol": 1000,
-   "cpc": 14.725,
-   "ci": 28,
-   "family": 1880
+   "kw": "ai video generator",
+   "vol": 1500000,
+   "cpc": 1.3714285714285714,
+   "ci": 48,
+   "family": 4346000
   },
-  "score": 19143,
+  "score": 2057143,
   "weak": false
  },
  {
   "n": 294,
   "cat": "Digital Marketing",
-  "kw": "marketing for service businesses",
+  "kw": "unique selling proposition",
   "data": {
-   "kw": "marketing for service businesses",
-   "vol": 590,
-   "cpc": 40.70357142857143,
-   "ci": 10,
-   "family": 1440
+   "kw": "unique selling proposition",
+   "vol": 550000,
+   "cpc": 6.085714285714285,
+   "ci": 4,
+   "family": 562600
   },
-  "score": 31220,
+  "score": 4351286,
   "weak": false
  },
  {
@@ -4140,15 +4140,15 @@
  {
   "n": 297,
   "cat": "Web Design & WordPress",
-  "kw": "website copywriting",
+  "kw": "website color scheme",
   "data": {
-   "kw": "website copywriting services",
-   "vol": 1300,
-   "cpc": 84.73214285714286,
-   "ci": 4,
-   "family": 2140
+   "kw": "website color scheme",
+   "vol": 22200,
+   "cpc": 1.2607142857142857,
+   "ci": 10,
+   "family": 71000
   },
-  "score": 143197,
+  "score": 36384,
   "weak": false
  },
  {
@@ -4196,15 +4196,15 @@
  {
   "n": 301,
   "cat": "Business Finance",
-  "kw": "home based business insurance",
+  "kw": "break even analysis",
   "data": {
-   "kw": "insurance for home based business",
-   "vol": 2400,
-   "cpc": 46.91428571428571,
-   "ci": 13,
-   "family": 5370
+   "kw": "break even analysis",
+   "vol": 22200,
+   "cpc": 5.746428571428571,
+   "ci": 2,
+   "family": 70200
   },
-  "score": 146373,
+  "score": 165842,
   "weak": false
  },
  {
@@ -4224,15 +4224,15 @@
  {
   "n": 303,
   "cat": "Web Design & WordPress",
-  "kw": "wordpress maintenance",
+  "kw": "blog design",
   "data": {
-   "kw": "wordpress maintenance",
-   "vol": 1900,
-   "cpc": 40.56428571428572,
-   "ci": 31,
-   "family": 11150
+   "kw": "blog design",
+   "vol": 4400,
+   "cpc": 2.914285714285714,
+   "ci": 8,
+   "family": 10300
   },
-  "score": 100194,
+  "score": 16670,
   "weak": false
  },
  {
@@ -4266,29 +4266,29 @@
  {
   "n": 306,
   "cat": "Content & Social Media",
-  "kw": "b2b content marketing",
+  "kw": "social media calendar",
   "data": {
-   "kw": "b2b content marketing agencies",
-   "vol": 590,
-   "cpc": 15.475,
-   "ci": 7,
-   "family": 3590
+   "kw": "social media plan calendar",
+   "vol": 480,
+   "cpc": 36.15714285714286,
+   "ci": 80,
+   "family": 820
   },
-  "score": 11869,
+  "score": 13884,
   "weak": false
  },
  {
   "n": 307,
   "cat": "AI Marketing",
-  "kw": "ai copyright",
+  "kw": "ai translation",
   "data": {
-   "kw": "ai copyright",
-   "vol": 2400,
-   "cpc": 6.371428571428571,
-   "ci": 1,
-   "family": 4840
+   "kw": "ai translation",
+   "vol": 110000,
+   "cpc": 4.260714285714286,
+   "ci": 38,
+   "family": 253700
   },
-  "score": 19879,
+  "score": 468679,
   "weak": false
  },
  {
@@ -4364,29 +4364,29 @@
  {
   "n": 313,
   "cat": "Business Finance",
-  "kw": "cash flow management",
+  "kw": "sba microloan",
   "data": {
-   "kw": "cash flow management",
-   "vol": 18100,
-   "cpc": 15.892857142857142,
-   "ci": 13,
-   "family": 31300
+   "kw": "sba microloan",
+   "vol": 1900,
+   "cpc": 40.357142857142854,
+   "ci": 68,
+   "family": 2570
   },
-  "score": 373959,
+  "score": 61343,
   "weak": false
  },
  {
   "n": 314,
   "cat": "Web Design & WordPress",
-  "kw": "blog design",
+  "kw": "website navigation",
   "data": {
-   "kw": "blog design",
+   "kw": "website navigation",
    "vol": 4400,
-   "cpc": 2.914285714285714,
-   "ci": 8,
-   "family": 10300
+   "cpc": 2.1357142857142857,
+   "ci": 2,
+   "family": 11420
   },
-  "score": 16670,
+  "score": 12216,
   "weak": false
  },
  {
@@ -4420,29 +4420,29 @@
  {
   "n": 317,
   "cat": "Content & Social Media",
-  "kw": "linkedin personal branding",
+  "kw": "content calendar",
   "data": {
-   "kw": "linkedin personal branding",
-   "vol": 1600,
-   "cpc": 3.467857142857143,
-   "ci": 12,
-   "family": 1650
+   "kw": "marketing content calendar",
+   "vol": 480,
+   "cpc": 12.910714285714286,
+   "ci": 41,
+   "family": 790
   },
-  "score": 7213,
+  "score": 6197,
   "weak": false
  },
  {
   "n": 318,
   "cat": "AI Marketing",
-  "kw": "ai personalization",
+  "kw": "marketing automation workflows",
   "data": {
-   "kw": "ai personalization",
-   "vol": 1000,
-   "cpc": 11.492857142857142,
-   "ci": 21,
-   "family": 2260
+   "kw": "marketing automation workflows",
+   "vol": 480,
+   "cpc": 60.04642857142857,
+   "ci": 17,
+   "family": 660
   },
-  "score": 14941,
+  "score": 37469,
   "weak": false
  },
  {
@@ -4504,15 +4504,15 @@
  {
   "n": 323,
   "cat": "Web Design & WordPress",
-  "kw": "website navigation",
+  "kw": "homepage design",
   "data": {
-   "kw": "website navigation",
-   "vol": 4400,
-   "cpc": 2.1357142857142857,
-   "ci": 2,
-   "family": 11420
+   "kw": "homepage design",
+   "vol": 22200,
+   "cpc": 4.732142857142857,
+   "ci": 17,
+   "family": 44400
   },
-  "score": 12216,
+  "score": 136570,
   "weak": false
  },
  {
@@ -4546,15 +4546,15 @@
  {
   "n": 326,
   "cat": "Business Finance",
-  "kw": "sba microloan",
+  "kw": "crowdfunding",
   "data": {
-   "kw": "sba microloan",
-   "vol": 1900,
-   "cpc": 40.357142857142854,
-   "ci": 68,
-   "family": 2570
+   "kw": "crowdfunding",
+   "vol": 201000,
+   "cpc": 13.435714285714285,
+   "ci": 33,
+   "family": 244650
   },
-  "score": 61343,
+  "score": 3510752,
   "weak": false
  },
  {
@@ -4588,29 +4588,29 @@
  {
   "n": 329,
   "cat": "Content & Social Media",
-  "kw": "social media calendar",
+  "kw": "blog post ideas",
   "data": {
-   "kw": "social media plan calendar",
-   "vol": 480,
-   "cpc": 36.15714285714286,
-   "ci": 80,
-   "family": 820
+   "kw": "blog post ideas",
+   "vol": 590,
+   "cpc": 6.335714285714285,
+   "ci": 4,
+   "family": 760
   },
-  "score": 13884,
+  "score": 4859,
   "weak": false
  },
  {
   "n": 330,
   "cat": "AI Marketing",
-  "kw": "marketing automation workflows",
+  "kw": "ai marketing strategy",
   "data": {
-   "kw": "marketing automation workflows",
-   "vol": 480,
-   "cpc": 60.04642857142857,
-   "ci": 17,
-   "family": 660
+   "kw": "ai marketing strategy",
+   "vol": 720,
+   "cpc": 17.242857142857144,
+   "ci": 14,
+   "family": 860
   },
-  "score": 37469,
+  "score": 16139,
   "weak": false
  },
  {
@@ -4644,15 +4644,15 @@
  {
   "n": 333,
   "cat": "Web Design & WordPress",
-  "kw": "homepage design",
+  "kw": "wordpress security",
   "data": {
-   "kw": "homepage design",
-   "vol": 22200,
-   "cpc": 4.732142857142857,
+   "kw": "wordpress security",
+   "vol": 5400,
+   "cpc": 10.157142857142857,
    "ci": 17,
-   "family": 44400
+   "family": 10680
   },
-  "score": 136570,
+  "score": 71303,
   "weak": false
  },
  {
@@ -4722,29 +4722,29 @@
  {
   "n": 339,
   "cat": "Content & Social Media",
-  "kw": "content calendar",
+  "kw": "email segmentation",
   "data": {
-   "kw": "marketing content calendar",
+   "kw": "email segmentation",
    "vol": 480,
-   "cpc": 12.910714285714286,
-   "ci": 41,
-   "family": 790
+   "cpc": 48.525,
+   "ci": 13,
+   "family": 1070
   },
-  "score": 6197,
+  "score": 30280,
   "weak": false
  },
  {
   "n": 340,
   "cat": "AI Marketing",
-  "kw": "ai marketing strategy",
+  "kw": "ai data privacy",
   "data": {
-   "kw": "ai marketing strategy",
-   "vol": 720,
-   "cpc": 17.242857142857144,
-   "ci": 14,
-   "family": 860
+   "kw": "ai data privacy",
+   "vol": 480,
+   "cpc": 40.760714285714286,
+   "ci": 21,
+   "family": 1180
   },
-  "score": 16139,
+  "score": 25435,
   "weak": false
  },
  {
@@ -4806,15 +4806,15 @@
  {
   "n": 345,
   "cat": "Web Design & WordPress",
-  "kw": "wordpress security",
+  "kw": "wordpress backup",
   "data": {
-   "kw": "wordpress security",
-   "vol": 5400,
-   "cpc": 10.157142857142857,
+   "kw": "wordpress backup",
+   "vol": 3600,
+   "cpc": 3.2214285714285715,
    "ci": 17,
-   "family": 10680
+   "family": 10800
   },
-  "score": 71303,
+  "score": 15076,
   "weak": false
  },
  {
@@ -4856,29 +4856,29 @@
  {
   "n": 349,
   "cat": "Content & Social Media",
-  "kw": "blog post ideas",
+  "kw": "guest blogging",
   "data": {
-   "kw": "blog post ideas",
-   "vol": 590,
-   "cpc": 6.335714285714285,
-   "ci": 4,
-   "family": 760
+   "kw": "guest blogging",
+   "vol": 1000,
+   "cpc": 3.5964285714285715,
+   "ci": 9,
+   "family": 2350
   },
-  "score": 4859,
+  "score": 4675,
   "weak": false
  },
  {
   "n": 350,
   "cat": "AI Marketing",
-  "kw": "ai data privacy",
+  "kw": "ai content detection",
   "data": {
-   "kw": "ai data privacy",
-   "vol": 480,
-   "cpc": 40.760714285714286,
-   "ci": 21,
-   "family": 1180
+   "kw": "ai content detection",
+   "vol": 74000,
+   "cpc": 1.2392857142857143,
+   "ci": 29,
+   "family": 110200
   },
-  "score": 25435,
+  "score": 119219,
   "weak": false
  },
  {
@@ -4954,15 +4954,15 @@
  {
   "n": 356,
   "cat": "Web Design & WordPress",
-  "kw": "wordpress backup",
+  "kw": "wordpress themes",
   "data": {
-   "kw": "wordpress backup",
-   "vol": 3600,
-   "cpc": 3.2214285714285715,
-   "ci": 17,
-   "family": 10800
+   "kw": "wordpress website themes",
+   "vol": 5400,
+   "cpc": 40.135714285714286,
+   "ci": 71,
+   "family": 38440
   },
-  "score": 15076,
+  "score": 173386,
   "weak": false
  },
  {
@@ -5024,15 +5024,15 @@
  {
   "n": 361,
   "cat": "Content & Social Media",
-  "kw": "email segmentation",
+  "kw": "influencer marketing",
   "data": {
-   "kw": "email segmentation",
-   "vol": 480,
-   "cpc": 48.525,
-   "ci": 13,
-   "family": 1070
+   "kw": "digital influencer marketing",
+   "vol": 260,
+   "cpc": 17.660714285714285,
+   "ci": 15,
+   "family": 2030
   },
-  "score": 30280,
+  "score": 5969,
   "weak": false
  },
  {
@@ -5094,15 +5094,15 @@
  {
   "n": 366,
   "cat": "Web Design & WordPress",
-  "kw": "wordpress themes",
+  "kw": "move wordpress site",
   "data": {
-   "kw": "wordpress website themes",
-   "vol": 5400,
-   "cpc": 40.135714285714286,
-   "ci": 71,
-   "family": 38440
+   "kw": "move wordpress site",
+   "vol": 880,
+   "cpc": 16.164285714285715,
+   "ci": 40,
+   "family": 2740
   },
-  "score": 173386,
+  "score": 14225,
   "weak": false
  },
  {
@@ -5178,15 +5178,15 @@
  {
   "n": 372,
   "cat": "Content & Social Media",
-  "kw": "guest blogging",
+  "kw": "copywriting formulas",
   "data": {
-   "kw": "guest blogging",
-   "vol": 1000,
-   "cpc": 3.5964285714285715,
-   "ci": 9,
-   "family": 2350
+   "kw": "copywriting formulas",
+   "vol": 480,
+   "cpc": 3.95,
+   "ci": 2,
+   "family": 960
   },
-  "score": 4675,
+  "score": 2465,
   "weak": false
  },
  {
@@ -5234,15 +5234,15 @@
  {
   "n": 376,
   "cat": "Web Design & WordPress",
-  "kw": "move wordpress site",
+  "kw": "wordpress updates",
   "data": {
-   "kw": "move wordpress site",
-   "vol": 880,
-   "cpc": 16.164285714285715,
-   "ci": 40,
-   "family": 2740
+   "kw": "wordpress updates",
+   "vol": 2400,
+   "cpc": 2.335714285714286,
+   "ci": 4,
+   "family": 8100
   },
-  "score": 14225,
+  "score": 7287,
   "weak": false
  },
  {
@@ -5318,15 +5318,15 @@
  {
   "n": 382,
   "cat": "Web Design & WordPress",
-  "kw": "wordpress updates",
+  "kw": "wordpress speed optimization",
   "data": {
-   "kw": "wordpress updates",
-   "vol": 2400,
-   "cpc": 2.335714285714286,
-   "ci": 4,
-   "family": 8100
+   "kw": "wordpress speed optimization",
+   "vol": 590,
+   "cpc": 8.35,
+   "ci": 15,
+   "family": 1420
   },
-  "score": 7287,
+  "score": 6404,
   "weak": false
  },
  {
@@ -5346,15 +5346,15 @@
  {
   "n": 384,
   "cat": "Content & Social Media",
-  "kw": "influencer marketing",
+  "kw": "content distribution",
   "data": {
-   "kw": "digital influencer marketing",
-   "vol": 260,
-   "cpc": 17.660714285714285,
-   "ci": 15,
-   "family": 2030
+   "kw": "content distribution strategy",
+   "vol": 210,
+   "cpc": 8.514285714285714,
+   "ci": 3,
+   "family": 450
   },
-  "score": 5969,
+  "score": 2324,
   "weak": false
  },
  {
@@ -5472,15 +5472,15 @@
  {
   "n": 393,
   "cat": "Web Design & WordPress",
-  "kw": "wordpress speed optimization",
+  "kw": "image compression",
   "data": {
-   "kw": "wordpress speed optimization",
-   "vol": 590,
-   "cpc": 8.35,
-   "ci": 15,
-   "family": 1420
+   "kw": "image compression",
+   "vol": 2740000,
+   "cpc": 1.35,
+   "ci": 3,
+   "family": 2744520
   },
-  "score": 6404,
+  "score": 4808700,
   "weak": false
  },
  {
@@ -5500,15 +5500,15 @@
  {
   "n": 395,
   "cat": "Content & Social Media",
-  "kw": "copywriting formulas",
+  "kw": "hashtags",
   "data": {
-   "kw": "copywriting formulas",
-   "vol": 480,
-   "cpc": 3.95,
+   "kw": "hashtags",
+   "vol": 823000,
+   "cpc": 2.2785714285714285,
    "ci": 2,
-   "family": 960
+   "family": 1034500
   },
-  "score": 2465,
+  "score": 2437844,
   "weak": false
  },
  {
@@ -5654,15 +5654,15 @@
  {
   "n": 406,
   "cat": "Content & Social Media",
-  "kw": "content distribution",
+  "kw": "social media crisis",
   "data": {
-   "kw": "content distribution strategy",
-   "vol": 210,
-   "cpc": 8.514285714285714,
-   "ci": 3,
-   "family": 450
+   "kw": "social media crisis",
+   "vol": 320,
+   "cpc": 3.632142857142857,
+   "ci": 2,
+   "family": 850
   },
-  "score": 2324,
+  "score": 1511,
   "weak": false
  },
  {
@@ -5802,15 +5802,15 @@
  {
   "n": 417,
   "cat": "Content & Social Media",
-  "kw": "social media crisis",
+  "kw": "youtube shorts",
   "data": {
-   "kw": "social media crisis",
-   "vol": 320,
-   "cpc": 3.632142857142857,
-   "ci": 2,
-   "family": 850
+   "kw": "youtube shorts",
+   "vol": 1500000,
+   "cpc": 1.7035714285714285,
+   "ci": 1,
+   "family": 2675000
   },
-  "score": 1511,
+  "score": 3321964,
   "weak": false
  },
  {

@@ -14,6 +14,7 @@ const DIR = path.join('content-src', 'blog', 'keywords');
 const START = Date.UTC(2026, 11, 27); // the day after the last scheduled December post
 const ONE_A_DAY = 182; // days at one article a day (about six months)
 const TWO_A_DAY = 183; // then days at two a day
+const VOL_CAP = 10000; // searches a month counted for ordering (see the value line below)
 const TIMES = { one: ['14:00'], two: ['14:00', '21:00'] }; // UTC (9 am and 4 pm US Eastern)
 
 const CAT_ID = { 'SEO & AI Search': 293, 'Local SEO': 26, 'PPC & Paid Ads': 27, 'Web Design & WordPress': 24, 'Content & Social Media': 294, 'AI Marketing': 296, 'Digital Marketing': 1, 'Marketing Costs & ROI': 292, 'Industry Marketing (Finance & Insurance)': 25, 'Industry Marketing (Legal & Health)': 298, 'Business Finance': 297 };
@@ -59,7 +60,9 @@ for (const t of topics) {
 	if (!m) m = pool.filter((p) => tt.every((x) => p.t.includes(x)) && p.t.length <= tt.length + 1).sort((a, b) => b.vol - a.vol)[0] || null;
 	t.vol = m ? m.vol : ''; t.comp = m ? m.comp : ''; t.cpcPkr = m ? m.cpc : ''; t.matched = m ? m.kw : '';
 	// Value for ordering: monthly ad value (volume x CPC), lifted for low ad competition so winnable topics come first.
-	t.value = m ? m.vol * m.cpc * (m.ci <= 33 ? 1.3 : m.ci <= 66 ? 1 : 0.8) : 0;
+	// Volume is capped at VOL_CAP: above that, most searchers want an app, login or free tool (whatsapp business,
+	// google search console, ai image generator), so the raw number says little about readers for an article.
+	t.value = m ? Math.min(m.vol, VOL_CAP) * m.cpc * (m.ci <= 33 ? 1.3 : m.ci <= 66 ? 1 : 0.8) : 0;
 	t.supporting = pool.filter((p) => p.fit === 'Yes' && !focusSet.has(p.kw) && !BRAND.test(p.kw) && p.kw !== t.matched && (jac(tt, p.t) >= 0.5 || tt.every((x) => p.t.includes(x))))
 		.sort((a, b) => b.vol - a.vol).map((p) => p.kw).filter((k, i, a) => a.indexOf(k) === i).slice(0, 6);
 }
