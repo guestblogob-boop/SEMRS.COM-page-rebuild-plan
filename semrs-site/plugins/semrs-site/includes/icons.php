@@ -159,6 +159,9 @@ function semrs_site_page_icon_map() {
  * @return string
  */
 function semrs_site_url_icon_key( $url ) {
+	if ( 0 === stripos( (string) $url, 'mailto:' ) ) {
+		return 'mail'; // Email links (e.g. admin@semrs.com in the footer).
+	}
 	$path = (string) wp_parse_url( $url, PHP_URL_PATH );
 	$host = wp_parse_url( $url, PHP_URL_HOST );
 	if ( $host && wp_parse_url( home_url(), PHP_URL_HOST ) !== $host ) {
@@ -259,14 +262,15 @@ add_action(
 	}
 );
 
-// Menus: categories anywhere, services, tools and pages in dropdowns (top bar and footer menu stay text only; footer columns get icons below).
+// Menus: categories anywhere, services, tools and pages in dropdowns and in the footer menu (bottom bar); the top bar stays text only. Footer columns get icons below.
 add_filter(
 	'nav_menu_item_title',
 	function ( $title, $item, $args, $depth ) {
 		if ( 'taxonomy' === $item->type && 'category' === $item->object ) {
 			$icon = semrs_site_category_icon( (int) $item->object_id );
 		} else {
-			$icon = $depth > 0 ? semrs_site_icon( semrs_site_url_icon_key( $item->url ) ) : '';
+			$footer = is_object( $args ) && isset( $args->theme_location ) && 'footer' === $args->theme_location;
+			$icon   = $depth > 0 || $footer ? semrs_site_icon( semrs_site_url_icon_key( $item->url ) ) : '';
 		}
 		return $icon ? $icon . '<span class="semrs-cat-name">' . $title . '</span>' : $title;
 	},
